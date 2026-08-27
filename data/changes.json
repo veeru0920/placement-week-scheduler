@@ -1,0 +1,1075 @@
+[
+  {
+    "interview_id": "I0032",
+    "student_id": "S018",
+    "company_id": "C04",
+    "affected_by_disruption": true,
+    "change": "RESCHEDULED",
+    "changed_fields": [
+      "start_time",
+      "end_time",
+      "room_id"
+    ],
+    "old_start": "09:30",
+    "old_end": "10:00",
+    "new_start": "14:00",
+    "new_end": "14:30",
+    "old_room": "R01",
+    "new_room": "R08",
+    "old_panel": "P-C04-1",
+    "new_panel": "P-C04-1"
+  },
+  {
+    "interview_id": "I1067",
+    "student_id": "S470",
+    "company_id": "C04",
+    "affected_by_disruption": true,
+    "change": "RESCHEDULED",
+    "changed_fields": [
+      "start_time",
+      "end_time",
+      "room_id",
+      "panel_id"
+    ],
+    "old_start": "09:30",
+    "old_end": "10:00",
+    "new_start": "16:30",
+    "new_end": "17:00",
+    "old_room": "R02",
+    "new_room": "R06",
+    "old_panel": "P-C04-2",
+    "new_panel": "P-C04-1"
+  },
+  {
+    "interview_id": "I1598",
+    "student_id": "S681",
+    "company_id": "C04",
+    "affected_by_disruption": true,
+    "change": "RESCHEDULED",
+    "changed_fields": [
+      "start_time",
+      "end_time",
+      "room_id"
+    ],
+    "old_start": "09:30",
+    "old_end": "10:00",
+    "new_start": "13:30",
+    "new_end": "14:00",
+    "old_room": "R07",
+    "new_room": "R17",
+    "old_panel": "P-C04-3",
+    "new_panel": "P-C04-3"
+  },
+  {
+    "interview_id": "I1663",
+    "student_id": "S720",
+    "company_id": "C04",
+    "affected_by_disruption": true,
+    "change": "RESCHEDULED",
+    "changed_fields": [
+      "start_time",
+      "end_time",
+      "room_id",
+      "panel_id"
+    ],
+    "old_start": "09:30",
+    "old_end": "10:00",
+    "new_start": "13:30",
+    "new_end": "14:00",
+    "old_room": "R08",
+    "new_room": "R18",
+    "old_panel": "P-C04-4",
+    "new_panel": "P-C04-5"
+  },
+  {
+    "interview_id": "I1744",
+    "student_id": "S763",
+    "company_id": "C04",
+    "affected_by_disruption": true,
+    "change": "RESCHEDULED",
+    "changed_fields": [
+      "start_time",
+      "end_time",
+      "room_id"
+    ],
+    "old_start": "09:30",
+    "old_end": "10:00",
+    "new_start": "14:00",
+    "new_end": "14:30",
+    "old_room": "R09",
+    "new_room": "R19",
+    "old_panel": "P-C04-5",
+    "new_panel": "P-C04-5"
+  },
+  {
+    "interview_id": "I1797",
+    "student_id": "S782",
+    "company_id": "C04",
+    "affected_by_disruption": true,
+    "change": "RESCHEDULED",
+    "changed_fields": [
+      "start_time",
+      "end_time",
+      "room_id"
+    ],
+    "old_start": "09:30",
+    "old_end": "10:00",
+    "new_start": "13:30",
+    "new_end": "14:00",
+    "old_room": "R10",
+    "new_room": "R20",
+    "old_panel": "P-C04-6",
+    "new_panel": "P-C04-6"
+  },
+  {
+    "interview_id": "I0455",
+    "student_id": "S213",
+    "company_id": "C04",
+    "affected_by_disruption": true,
+    "change": "RESCHEDULED",
+    "changed_fields": [
+      "start_time",
+      "end_time"
+    ],
+    "old_start": "10:00",
+    "old_end": "10:30",
+    "new_start": "13:30",
+    "new_end": "14:00",
+    "old_room": "R11",
+    "new_room": "R11",
+    "old_panel": "P-C04-1",
+    "new_panel": "P-C04-1"
+  },
+  {
+    "interview_id": "I0952",
+    "student_id": "S418",
+    "company_id": "C04",
+    "affected_by_disruption": true,
+    "change": "RESCHEDULED",
+    "changed_fields": [
+      "start_time",
+      "end_time",
+      "room_id"
+    ],
+    "old_start": "10:00",
+    "old_end": "10:30",
+    "new_start": "13:30",
+    "new_end": "14:00",
+    "old_room": "R12",
+    "new_room": "R10",
+    "old_panel": "P-C04-2",
+    "new_panel": "P-C04-2"
+  },
+  {
+    "interview_id": "I1535",
+    "student_id": "S644",
+    "company_id": "C04",
+    "affected_by_disruption": true,
+    "change": "RESCHEDULED",
+    "changed_fields": [
+      "start_time",
+      "end_time",
+      "room_id",
+      "panel_id"
+    ],
+    "old_start": "10:00",
+    "old_end": "10:30",
+    "new_start": "14:00",
+    "new_end": "14:30",
+    "old_room": "R16",
+    "new_room": "R17",
+    "old_panel": "P-C04-3",
+    "new_panel": "P-C04-4"
+  },
+  {
+    "interview_id": "I1559",
+    "student_id": "S663",
+    "company_id": "C04",
+    "affected_by_disruption": true,
+    "change": "RESCHEDULED",
+    "changed_fields": [
+      "start_time",
+      "end_time",
+      "room_id",
+      "panel_id"
+    ],
+    "old_start": "10:00",
+    "old_end": "10:30",
+    "new_start": "16:00",
+    "new_end": "16:30",
+    "old_room": "R17",
+    "new_room": "R18",
+    "old_panel": "P-C04-4",
+    "new_panel": "P-C04-6"
+  },
+  {
+    "interview_id": "I1786",
+    "student_id": "S779",
+    "company_id": "C04",
+    "affected_by_disruption": true,
+    "change": "RESCHEDULED",
+    "changed_fields": [
+      "start_time",
+      "end_time",
+      "room_id",
+      "panel_id"
+    ],
+    "old_start": "10:00",
+    "old_end": "10:30",
+    "new_start": "14:00",
+    "new_end": "14:30",
+    "old_room": "R19",
+    "new_room": "R20",
+    "old_panel": "P-C04-5",
+    "new_panel": "P-C04-6"
+  },
+  {
+    "interview_id": "I0346",
+    "student_id": "S157",
+    "company_id": "C04",
+    "affected_by_disruption": true,
+    "change": "RESCHEDULED",
+    "changed_fields": [
+      "start_time",
+      "end_time",
+      "room_id",
+      "panel_id"
+    ],
+    "old_start": "10:30",
+    "old_end": "11:00",
+    "new_start": "14:00",
+    "new_end": "14:30",
+    "old_room": "R09",
+    "new_room": "R12",
+    "old_panel": "P-C04-1",
+    "new_panel": "P-C04-2"
+  },
+  {
+    "interview_id": "I0526",
+    "student_id": "S236",
+    "company_id": "C04",
+    "affected_by_disruption": true,
+    "change": "RESCHEDULED",
+    "changed_fields": [
+      "start_time",
+      "end_time",
+      "room_id"
+    ],
+    "old_start": "10:30",
+    "old_end": "11:00",
+    "new_start": "16:00",
+    "new_end": "16:30",
+    "old_room": "R11",
+    "new_room": "R06",
+    "old_panel": "P-C04-2",
+    "new_panel": "P-C04-2"
+  },
+  {
+    "interview_id": "I0674",
+    "student_id": "S292",
+    "company_id": "C04",
+    "affected_by_disruption": true,
+    "change": "RESCHEDULED",
+    "changed_fields": [
+      "start_time",
+      "end_time",
+      "room_id"
+    ],
+    "old_start": "10:30",
+    "old_end": "11:00",
+    "new_start": "14:00",
+    "new_end": "14:30",
+    "old_room": "R13",
+    "new_room": "R16",
+    "old_panel": "P-C04-3",
+    "new_panel": "P-C04-3"
+  },
+  {
+    "interview_id": "I0973",
+    "student_id": "S424",
+    "company_id": "C04",
+    "affected_by_disruption": true,
+    "change": "RESCHEDULED",
+    "changed_fields": [
+      "start_time",
+      "end_time",
+      "room_id"
+    ],
+    "old_start": "10:30",
+    "old_end": "11:00",
+    "new_start": "13:30",
+    "new_end": "14:00",
+    "old_room": "R14",
+    "new_room": "R13",
+    "old_panel": "P-C04-4",
+    "new_panel": "P-C04-4"
+  },
+  {
+    "interview_id": "I1277",
+    "student_id": "S547",
+    "company_id": "C04",
+    "affected_by_disruption": true,
+    "change": "RESCHEDULED",
+    "changed_fields": [
+      "start_time",
+      "end_time"
+    ],
+    "old_start": "10:30",
+    "old_end": "11:00",
+    "new_start": "16:30",
+    "new_end": "17:00",
+    "old_room": "R16",
+    "new_room": "R16",
+    "old_panel": "P-C04-5",
+    "new_panel": "P-C04-5"
+  },
+  {
+    "interview_id": "I1832",
+    "student_id": "S797",
+    "company_id": "C04",
+    "affected_by_disruption": true,
+    "change": "RESCHEDULED",
+    "changed_fields": [
+      "start_time",
+      "end_time",
+      "room_id",
+      "panel_id"
+    ],
+    "old_start": "10:30",
+    "old_end": "11:00",
+    "new_start": "15:00",
+    "new_end": "15:30",
+    "old_room": "R20",
+    "new_room": "R11",
+    "old_panel": "P-C04-6",
+    "new_panel": "P-C04-2"
+  },
+  {
+    "interview_id": "I0124",
+    "student_id": "S059",
+    "company_id": "C04",
+    "affected_by_disruption": false,
+    "change": "UNSCHEDULED",
+    "old_start": "13:30",
+    "old_end": "14:00",
+    "reason": "Could not fit within constraints"
+  },
+  {
+    "interview_id": "I0176",
+    "student_id": "S080",
+    "company_id": "C04",
+    "affected_by_disruption": false,
+    "change": "UNSCHEDULED",
+    "old_start": "13:30",
+    "old_end": "14:00",
+    "reason": "Could not fit within constraints"
+  },
+  {
+    "interview_id": "I0385",
+    "student_id": "S177",
+    "company_id": "C04",
+    "affected_by_disruption": false,
+    "change": "UNSCHEDULED",
+    "old_start": "13:30",
+    "old_end": "14:00",
+    "reason": "Could not fit within constraints"
+  },
+  {
+    "interview_id": "I0949",
+    "student_id": "S417",
+    "company_id": "C04",
+    "affected_by_disruption": false,
+    "change": "UNSCHEDULED",
+    "old_start": "13:30",
+    "old_end": "14:00",
+    "reason": "Could not fit within constraints"
+  },
+  {
+    "interview_id": "I1215",
+    "student_id": "S529",
+    "company_id": "C04",
+    "affected_by_disruption": false,
+    "change": "UNSCHEDULED",
+    "old_start": "13:30",
+    "old_end": "14:00",
+    "reason": "Could not fit within constraints"
+  },
+  {
+    "interview_id": "I1682",
+    "student_id": "S730",
+    "company_id": "C04",
+    "affected_by_disruption": false,
+    "change": "UNSCHEDULED",
+    "old_start": "13:30",
+    "old_end": "14:00",
+    "reason": "Could not fit within constraints"
+  },
+  {
+    "interview_id": "I0420",
+    "student_id": "S192",
+    "company_id": "C01",
+    "affected_by_disruption": false,
+    "change": "RESCHEDULED",
+    "changed_fields": [
+      "room_id"
+    ],
+    "old_start": "14:00",
+    "old_end": "14:45",
+    "new_start": "14:00",
+    "new_end": "14:45",
+    "old_room": "R08",
+    "new_room": "R14",
+    "old_panel": "P-C01-4",
+    "new_panel": "P-C01-4"
+  },
+  {
+    "interview_id": "I0357",
+    "student_id": "S162",
+    "company_id": "C04",
+    "affected_by_disruption": false,
+    "change": "UNSCHEDULED",
+    "old_start": "14:00",
+    "old_end": "14:30",
+    "reason": "Could not fit within constraints"
+  },
+  {
+    "interview_id": "I0595",
+    "student_id": "S263",
+    "company_id": "C02",
+    "affected_by_disruption": false,
+    "change": "RESCHEDULED",
+    "changed_fields": [
+      "room_id"
+    ],
+    "old_start": "14:00",
+    "old_end": "14:30",
+    "new_start": "14:00",
+    "new_end": "14:30",
+    "old_room": "R14",
+    "new_room": "R15",
+    "old_panel": "P-C02-3",
+    "new_panel": "P-C02-3"
+  },
+  {
+    "interview_id": "I0613",
+    "student_id": "S266",
+    "company_id": "C04",
+    "affected_by_disruption": false,
+    "change": "UNSCHEDULED",
+    "old_start": "14:00",
+    "old_end": "14:30",
+    "reason": "Could not fit within constraints"
+  },
+  {
+    "interview_id": "I1163",
+    "student_id": "S508",
+    "company_id": "C04",
+    "affected_by_disruption": false,
+    "change": "UNSCHEDULED",
+    "old_start": "14:00",
+    "old_end": "14:30",
+    "reason": "Could not fit within constraints"
+  },
+  {
+    "interview_id": "I1227",
+    "student_id": "S532",
+    "company_id": "C04",
+    "affected_by_disruption": false,
+    "change": "UNSCHEDULED",
+    "old_start": "14:00",
+    "old_end": "14:30",
+    "reason": "Could not fit within constraints"
+  },
+  {
+    "interview_id": "I1589",
+    "student_id": "S677",
+    "company_id": "C04",
+    "affected_by_disruption": false,
+    "change": "UNSCHEDULED",
+    "old_start": "14:00",
+    "old_end": "14:30",
+    "reason": "Could not fit within constraints"
+  },
+  {
+    "interview_id": "I1607",
+    "student_id": "S687",
+    "company_id": "C04",
+    "affected_by_disruption": false,
+    "change": "UNSCHEDULED",
+    "old_start": "14:00",
+    "old_end": "14:30",
+    "reason": "Could not fit within constraints"
+  },
+  {
+    "interview_id": "I0822",
+    "student_id": "S355",
+    "company_id": "C01",
+    "affected_by_disruption": false,
+    "change": "RESCHEDULED",
+    "changed_fields": [
+      "room_id"
+    ],
+    "old_start": "14:30",
+    "old_end": "15:15",
+    "new_start": "14:30",
+    "new_end": "15:15",
+    "old_room": "R04",
+    "new_room": "R05",
+    "old_panel": "P-C01-1",
+    "new_panel": "P-C01-1"
+  },
+  {
+    "interview_id": "I0935",
+    "student_id": "S412",
+    "company_id": "C05",
+    "affected_by_disruption": false,
+    "change": "RESCHEDULED",
+    "changed_fields": [
+      "room_id"
+    ],
+    "old_start": "14:30",
+    "old_end": "15:15",
+    "new_start": "14:30",
+    "new_end": "15:15",
+    "old_room": "R05",
+    "new_room": "R06",
+    "old_panel": "P-C05-4",
+    "new_panel": "P-C05-4"
+  },
+  {
+    "interview_id": "I1105",
+    "student_id": "S489",
+    "company_id": "C01",
+    "affected_by_disruption": false,
+    "change": "RESCHEDULED",
+    "changed_fields": [
+      "room_id"
+    ],
+    "old_start": "14:30",
+    "old_end": "15:15",
+    "new_start": "14:30",
+    "new_end": "15:15",
+    "old_room": "R06",
+    "new_room": "R07",
+    "old_panel": "P-C01-2",
+    "new_panel": "P-C01-2"
+  },
+  {
+    "interview_id": "I1591",
+    "student_id": "S678",
+    "company_id": "C01",
+    "affected_by_disruption": false,
+    "change": "RESCHEDULED",
+    "changed_fields": [
+      "room_id"
+    ],
+    "old_start": "14:30",
+    "old_end": "15:15",
+    "new_start": "14:30",
+    "new_end": "15:15",
+    "old_room": "R07",
+    "new_room": "R08",
+    "old_panel": "P-C01-3",
+    "new_panel": "P-C01-3"
+  },
+  {
+    "interview_id": "I0667",
+    "student_id": "S289",
+    "company_id": "C04",
+    "affected_by_disruption": false,
+    "change": "RESCHEDULED",
+    "changed_fields": [
+      "room_id"
+    ],
+    "old_start": "14:30",
+    "old_end": "15:00",
+    "new_start": "14:30",
+    "new_end": "15:00",
+    "old_room": "R14",
+    "new_room": "R04",
+    "old_panel": "P-C04-4",
+    "new_panel": "P-C04-4"
+  },
+  {
+    "interview_id": "I0815",
+    "student_id": "S353",
+    "company_id": "C01",
+    "affected_by_disruption": false,
+    "change": "RESCHEDULED",
+    "changed_fields": [
+      "room_id"
+    ],
+    "old_start": "14:45",
+    "old_end": "15:30",
+    "new_start": "14:45",
+    "new_end": "15:30",
+    "old_room": "R08",
+    "new_room": "R09",
+    "old_panel": "P-C01-4",
+    "new_panel": "P-C01-4"
+  },
+  {
+    "interview_id": "I1752",
+    "student_id": "S766",
+    "company_id": "C03",
+    "affected_by_disruption": false,
+    "change": "RESCHEDULED",
+    "changed_fields": [
+      "room_id"
+    ],
+    "old_start": "14:45",
+    "old_end": "15:15",
+    "new_start": "14:45",
+    "new_end": "15:15",
+    "old_room": "R09",
+    "new_room": "R14",
+    "old_panel": "P-C03-2",
+    "new_panel": "P-C03-2"
+  },
+  {
+    "interview_id": "I0236",
+    "student_id": "S105",
+    "company_id": "C04",
+    "affected_by_disruption": false,
+    "change": "UNSCHEDULED",
+    "old_start": "15:00",
+    "old_end": "15:30",
+    "reason": "Could not fit within constraints"
+  },
+  {
+    "interview_id": "I0563",
+    "student_id": "S251",
+    "company_id": "C04",
+    "affected_by_disruption": false,
+    "change": "RESCHEDULED",
+    "changed_fields": [
+      "room_id"
+    ],
+    "old_start": "15:00",
+    "old_end": "15:30",
+    "new_start": "15:00",
+    "new_end": "15:30",
+    "old_room": "R14",
+    "new_room": "R04",
+    "old_panel": "P-C04-3",
+    "new_panel": "P-C04-3"
+  },
+  {
+    "interview_id": "I1256",
+    "student_id": "S540",
+    "company_id": "C05",
+    "affected_by_disruption": false,
+    "change": "RESCHEDULED",
+    "changed_fields": [
+      "room_id"
+    ],
+    "old_start": "15:15",
+    "old_end": "16:00",
+    "new_start": "15:15",
+    "new_end": "16:00",
+    "old_room": "R03",
+    "new_room": "R05",
+    "old_panel": "P-C05-2",
+    "new_panel": "P-C05-2"
+  },
+  {
+    "interview_id": "I1311",
+    "student_id": "S556",
+    "company_id": "C05",
+    "affected_by_disruption": false,
+    "change": "RESCHEDULED",
+    "changed_fields": [
+      "room_id"
+    ],
+    "old_start": "15:15",
+    "old_end": "16:00",
+    "new_start": "15:15",
+    "new_end": "16:00",
+    "old_room": "R04",
+    "new_room": "R06",
+    "old_panel": "P-C05-3",
+    "new_panel": "P-C05-3"
+  },
+  {
+    "interview_id": "I1430",
+    "student_id": "S595",
+    "company_id": "C01",
+    "affected_by_disruption": false,
+    "change": "RESCHEDULED",
+    "changed_fields": [
+      "room_id"
+    ],
+    "old_start": "15:15",
+    "old_end": "16:00",
+    "new_start": "15:15",
+    "new_end": "16:00",
+    "old_room": "R05",
+    "new_room": "R08",
+    "old_panel": "P-C01-2",
+    "new_panel": "P-C01-2"
+  },
+  {
+    "interview_id": "I1626",
+    "student_id": "S702",
+    "company_id": "C01",
+    "affected_by_disruption": false,
+    "change": "RESCHEDULED",
+    "changed_fields": [
+      "room_id"
+    ],
+    "old_start": "15:15",
+    "old_end": "16:00",
+    "new_start": "15:15",
+    "new_end": "16:00",
+    "old_room": "R06",
+    "new_room": "R14",
+    "old_panel": "P-C01-3",
+    "new_panel": "P-C01-3"
+  },
+  {
+    "interview_id": "I1202",
+    "student_id": "S524",
+    "company_id": "C03",
+    "affected_by_disruption": false,
+    "change": "RESCHEDULED",
+    "changed_fields": [
+      "room_id"
+    ],
+    "old_start": "15:15",
+    "old_end": "15:45",
+    "new_start": "15:15",
+    "new_end": "15:45",
+    "old_room": "R09",
+    "new_room": "R03",
+    "old_panel": "P-C03-3",
+    "new_panel": "P-C03-3"
+  },
+  {
+    "interview_id": "I0513",
+    "student_id": "S231",
+    "company_id": "C05",
+    "affected_by_disruption": false,
+    "change": "RESCHEDULED",
+    "changed_fields": [
+      "room_id"
+    ],
+    "old_start": "15:30",
+    "old_end": "16:15",
+    "new_start": "15:30",
+    "new_end": "16:15",
+    "old_room": "R08",
+    "new_room": "R04",
+    "old_panel": "P-C05-4",
+    "new_panel": "P-C05-4"
+  },
+  {
+    "interview_id": "I0701",
+    "student_id": "S306",
+    "company_id": "C02",
+    "affected_by_disruption": false,
+    "change": "RESCHEDULED",
+    "changed_fields": [
+      "room_id"
+    ],
+    "old_start": "15:30",
+    "old_end": "16:00",
+    "new_start": "15:30",
+    "new_end": "16:00",
+    "old_room": "R14",
+    "new_room": "R09",
+    "old_panel": "P-C02-2",
+    "new_panel": "P-C02-2"
+  },
+  {
+    "interview_id": "I1608",
+    "student_id": "S691",
+    "company_id": "C03",
+    "affected_by_disruption": false,
+    "change": "RESCHEDULED",
+    "changed_fields": [
+      "room_id"
+    ],
+    "old_start": "15:45",
+    "old_end": "16:15",
+    "new_start": "15:45",
+    "new_end": "16:15",
+    "old_room": "R09",
+    "new_room": "R03",
+    "old_panel": "P-C03-2",
+    "new_panel": "P-C03-2"
+  },
+  {
+    "interview_id": "I0212",
+    "student_id": "S094",
+    "company_id": "C05",
+    "affected_by_disruption": false,
+    "change": "RESCHEDULED",
+    "changed_fields": [
+      "room_id"
+    ],
+    "old_start": "16:00",
+    "old_end": "16:45",
+    "new_start": "16:00",
+    "new_end": "16:45",
+    "old_room": "R03",
+    "new_room": "R05",
+    "old_panel": "P-C05-2",
+    "new_panel": "P-C05-2"
+  },
+  {
+    "interview_id": "I0871",
+    "student_id": "S382",
+    "company_id": "C05",
+    "affected_by_disruption": false,
+    "change": "RESCHEDULED",
+    "changed_fields": [
+      "room_id"
+    ],
+    "old_start": "16:00",
+    "old_end": "16:45",
+    "new_start": "16:00",
+    "new_end": "16:45",
+    "old_room": "R04",
+    "new_room": "R08",
+    "old_panel": "P-C05-3",
+    "new_panel": "P-C05-3"
+  },
+  {
+    "interview_id": "I1168",
+    "student_id": "S510",
+    "company_id": "C01",
+    "affected_by_disruption": false,
+    "change": "RESCHEDULED",
+    "changed_fields": [
+      "room_id"
+    ],
+    "old_start": "16:00",
+    "old_end": "16:45",
+    "new_start": "16:00",
+    "new_end": "16:45",
+    "old_room": "R05",
+    "new_room": "R09",
+    "old_panel": "P-C01-2",
+    "new_panel": "P-C01-2"
+  },
+  {
+    "interview_id": "I1649",
+    "student_id": "S713",
+    "company_id": "C01",
+    "affected_by_disruption": false,
+    "change": "RESCHEDULED",
+    "changed_fields": [
+      "room_id"
+    ],
+    "old_start": "16:00",
+    "old_end": "16:45",
+    "new_start": "16:00",
+    "new_end": "16:45",
+    "old_room": "R06",
+    "new_room": "R19",
+    "old_panel": "P-C01-3",
+    "new_panel": "P-C01-3"
+  },
+  {
+    "interview_id": "I0998",
+    "student_id": "S433",
+    "company_id": "C04",
+    "affected_by_disruption": false,
+    "change": "RESCHEDULED",
+    "changed_fields": [
+      "panel_id"
+    ],
+    "old_start": "16:00",
+    "old_end": "16:30",
+    "new_start": "16:00",
+    "new_end": "16:30",
+    "old_room": "R12",
+    "new_room": "R12",
+    "old_panel": "P-C04-2",
+    "new_panel": "P-C04-3"
+  },
+  {
+    "interview_id": "I1073",
+    "student_id": "S471",
+    "company_id": "C04",
+    "affected_by_disruption": false,
+    "change": "RESCHEDULED",
+    "changed_fields": [
+      "panel_id"
+    ],
+    "old_start": "16:00",
+    "old_end": "16:30",
+    "new_start": "16:00",
+    "new_end": "16:30",
+    "old_room": "R13",
+    "new_room": "R13",
+    "old_panel": "P-C04-3",
+    "new_panel": "P-C04-4"
+  },
+  {
+    "interview_id": "I1279",
+    "student_id": "S548",
+    "company_id": "C04",
+    "affected_by_disruption": false,
+    "change": "RESCHEDULED",
+    "changed_fields": [
+      "panel_id"
+    ],
+    "old_start": "16:00",
+    "old_end": "16:30",
+    "new_start": "16:00",
+    "new_end": "16:30",
+    "old_room": "R14",
+    "new_room": "R14",
+    "old_panel": "P-C04-4",
+    "new_panel": "P-C04-5"
+  },
+  {
+    "interview_id": "I1465",
+    "student_id": "S609",
+    "company_id": "C04",
+    "affected_by_disruption": false,
+    "change": "UNSCHEDULED",
+    "old_start": "16:00",
+    "old_end": "16:30",
+    "reason": "Could not fit within constraints"
+  },
+  {
+    "interview_id": "I1712",
+    "student_id": "S750",
+    "company_id": "C02",
+    "affected_by_disruption": false,
+    "change": "RESCHEDULED",
+    "changed_fields": [
+      "room_id"
+    ],
+    "old_start": "16:00",
+    "old_end": "16:30",
+    "new_start": "16:00",
+    "new_end": "16:30",
+    "old_room": "R19",
+    "new_room": "R20",
+    "old_panel": "P-C02-4",
+    "new_panel": "P-C02-4"
+  },
+  {
+    "interview_id": "I1718",
+    "student_id": "S752",
+    "company_id": "C04",
+    "affected_by_disruption": false,
+    "change": "UNSCHEDULED",
+    "old_start": "16:00",
+    "old_end": "16:30",
+    "reason": "Could not fit within constraints"
+  },
+  {
+    "interview_id": "I0025",
+    "student_id": "S015",
+    "company_id": "C05",
+    "affected_by_disruption": false,
+    "change": "RESCHEDULED",
+    "changed_fields": [
+      "room_id"
+    ],
+    "old_start": "16:15",
+    "old_end": "17:00",
+    "new_start": "16:15",
+    "new_end": "17:00",
+    "old_room": "R08",
+    "new_room": "R03",
+    "old_panel": "P-C05-4",
+    "new_panel": "P-C05-4"
+  },
+  {
+    "interview_id": "I0906",
+    "student_id": "S400",
+    "company_id": "C03",
+    "affected_by_disruption": false,
+    "change": "RESCHEDULED",
+    "changed_fields": [
+      "room_id"
+    ],
+    "old_start": "16:15",
+    "old_end": "16:45",
+    "new_start": "16:15",
+    "new_end": "16:45",
+    "old_room": "R09",
+    "new_room": "R04",
+    "old_panel": "P-C03-2",
+    "new_panel": "P-C03-2"
+  },
+  {
+    "interview_id": "I0512",
+    "student_id": "S231",
+    "company_id": "C04",
+    "affected_by_disruption": false,
+    "change": "UNSCHEDULED",
+    "old_start": "16:30",
+    "old_end": "17:00",
+    "reason": "Could not fit within constraints"
+  },
+  {
+    "interview_id": "I1353",
+    "student_id": "S567",
+    "company_id": "C04",
+    "affected_by_disruption": false,
+    "change": "RESCHEDULED",
+    "changed_fields": [
+      "room_id"
+    ],
+    "old_start": "16:30",
+    "old_end": "17:00",
+    "new_start": "16:30",
+    "new_end": "17:00",
+    "old_room": "R16",
+    "new_room": "R10",
+    "old_panel": "P-C04-4",
+    "new_panel": "P-C04-4"
+  },
+  {
+    "interview_id": "I1418",
+    "student_id": "S591",
+    "company_id": "C04",
+    "affected_by_disruption": false,
+    "change": "RESCHEDULED",
+    "changed_fields": [
+      "panel_id"
+    ],
+    "old_start": "16:30",
+    "old_end": "17:00",
+    "new_start": "16:30",
+    "new_end": "17:00",
+    "old_room": "R17",
+    "new_room": "R17",
+    "old_panel": "P-C04-5",
+    "new_panel": "P-C04-6"
+  },
+  {
+    "interview_id": "I1756",
+    "student_id": "S767",
+    "company_id": "C02",
+    "affected_by_disruption": false,
+    "change": "RESCHEDULED",
+    "changed_fields": [
+      "room_id"
+    ],
+    "old_start": "16:30",
+    "old_end": "17:00",
+    "new_start": "16:30",
+    "new_end": "17:00",
+    "old_room": "R19",
+    "new_room": "R20",
+    "old_panel": "P-C02-4",
+    "new_panel": "P-C02-4"
+  },
+  {
+    "interview_id": "I1779",
+    "student_id": "S773",
+    "company_id": "C04",
+    "affected_by_disruption": false,
+    "change": "UNSCHEDULED",
+    "old_start": "16:30",
+    "old_end": "17:00",
+    "reason": "Could not fit within constraints"
+  }
+]

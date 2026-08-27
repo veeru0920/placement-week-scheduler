@@ -1,0 +1,8050 @@
+[
+  {
+    "student_id": "S001",
+    "name": "Aryan Maharaj",
+    "branch": "CSE",
+    "cgpa": 8.22,
+    "shortlisted_companies": [
+      "C09"
+    ]
+  },
+  {
+    "student_id": "S002",
+    "name": "Udant Dewan",
+    "branch": "ISE",
+    "cgpa": 8.49,
+    "shortlisted_companies": [
+      "C09"
+    ]
+  },
+  {
+    "student_id": "S003",
+    "name": "Gagan Sami",
+    "branch": "CIVIL",
+    "cgpa": 7.27,
+    "shortlisted_companies": [
+      "C04"
+    ]
+  },
+  {
+    "student_id": "S004",
+    "name": "Ayushman Chander",
+    "branch": "CIVIL",
+    "cgpa": 6.86,
+    "shortlisted_companies": [
+      "C09"
+    ]
+  },
+  {
+    "student_id": "S005",
+    "name": "Viraj Tiwari",
+    "branch": "CSE",
+    "cgpa": 9.03,
+    "shortlisted_companies": [
+      "C03",
+      "C05",
+      "C06",
+      "C08",
+      "C34"
+    ]
+  },
+  {
+    "student_id": "S006",
+    "name": "Rushil Saini",
+    "branch": "CSE",
+    "cgpa": 8.1,
+    "shortlisted_companies": [
+      "C01"
+    ]
+  },
+  {
+    "student_id": "S007",
+    "name": "Saumya Mall",
+    "branch": "ISE",
+    "cgpa": 6.46,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S008",
+    "name": "Nathaniel Sami",
+    "branch": "ME",
+    "cgpa": 7.29,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S009",
+    "name": "Arunima Dugal",
+    "branch": "ISE",
+    "cgpa": 6.44,
+    "shortlisted_companies": [
+      "C07"
+    ]
+  },
+  {
+    "student_id": "S010",
+    "name": "Gayathri Chaudry",
+    "branch": "CIVIL",
+    "cgpa": 8.42,
+    "shortlisted_companies": [
+      "C06",
+      "C35"
+    ]
+  },
+  {
+    "student_id": "S011",
+    "name": "Lajita Chatterjee",
+    "branch": "ISE",
+    "cgpa": 8.0,
+    "shortlisted_companies": [
+      "C09",
+      "C24"
+    ]
+  },
+  {
+    "student_id": "S012",
+    "name": "Hemangini Lalla",
+    "branch": "ECE",
+    "cgpa": 7.8,
+    "shortlisted_companies": [
+      "C09",
+      "C17",
+      "C21",
+      "C33"
+    ]
+  },
+  {
+    "student_id": "S013",
+    "name": "Tripti Yadav",
+    "branch": "CSE",
+    "cgpa": 8.71,
+    "shortlisted_companies": [
+      "C03",
+      "C05"
+    ]
+  },
+  {
+    "student_id": "S014",
+    "name": "Kritika Brar",
+    "branch": "ISE",
+    "cgpa": 8.54,
+    "shortlisted_companies": [
+      "C02",
+      "C04",
+      "C10"
+    ]
+  },
+  {
+    "student_id": "S015",
+    "name": "Janaki Handa",
+    "branch": "ECE",
+    "cgpa": 8.37,
+    "shortlisted_companies": [
+      "C05",
+      "C28"
+    ]
+  },
+  {
+    "student_id": "S016",
+    "name": "Chakradev Kari",
+    "branch": "ISE",
+    "cgpa": 7.41,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S017",
+    "name": "Fariq Kaul",
+    "branch": "ECE",
+    "cgpa": 9.39,
+    "shortlisted_companies": [
+      "C05",
+      "C07",
+      "C18",
+      "C31",
+      "C32"
+    ]
+  },
+  {
+    "student_id": "S018",
+    "name": "Lajita Mall",
+    "branch": "EEE",
+    "cgpa": 6.86,
+    "shortlisted_companies": [
+      "C04"
+    ]
+  },
+  {
+    "student_id": "S019",
+    "name": "Janya Gaba",
+    "branch": "ECE",
+    "cgpa": 6.83,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S020",
+    "name": "Isha Kadakia",
+    "branch": "CSE",
+    "cgpa": 8.13,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S021",
+    "name": "Ekbal Garg",
+    "branch": "ME",
+    "cgpa": 8.46,
+    "shortlisted_companies": [
+      "C02",
+      "C15",
+      "C29"
+    ]
+  },
+  {
+    "student_id": "S022",
+    "name": "Nihal Shere",
+    "branch": "EEE",
+    "cgpa": 6.95,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S023",
+    "name": "Anamika Kanda",
+    "branch": "ECE",
+    "cgpa": 6.75,
+    "shortlisted_companies": [
+      "C07"
+    ]
+  },
+  {
+    "student_id": "S024",
+    "name": "Daksh Karnik",
+    "branch": "ME",
+    "cgpa": 8.77,
+    "shortlisted_companies": [
+      "C06",
+      "C10",
+      "C11",
+      "C32"
+    ]
+  },
+  {
+    "student_id": "S025",
+    "name": "Diya Rattan",
+    "branch": "ECE",
+    "cgpa": 9.0,
+    "shortlisted_companies": [
+      "C01",
+      "C02",
+      "C04",
+      "C06",
+      "C08",
+      "C15",
+      "C21",
+      "C25",
+      "C31"
+    ]
+  },
+  {
+    "student_id": "S026",
+    "name": "Dominic Kakar",
+    "branch": "CIVIL",
+    "cgpa": 8.07,
+    "shortlisted_companies": [
+      "C06",
+      "C08",
+      "C21"
+    ]
+  },
+  {
+    "student_id": "S027",
+    "name": "Simon Tata",
+    "branch": "CIVIL",
+    "cgpa": 6.71,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S028",
+    "name": "Tara Dhar",
+    "branch": "ECE",
+    "cgpa": 7.28,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S029",
+    "name": "Liam Koshy",
+    "branch": "ISE",
+    "cgpa": 9.64,
+    "shortlisted_companies": [
+      "C03",
+      "C04",
+      "C17",
+      "C19",
+      "C32"
+    ]
+  },
+  {
+    "student_id": "S030",
+    "name": "Priya Rastogi",
+    "branch": "EEE",
+    "cgpa": 8.92,
+    "shortlisted_companies": [
+      "C03",
+      "C12",
+      "C22"
+    ]
+  },
+  {
+    "student_id": "S031",
+    "name": "Theodore Devi",
+    "branch": "CIVIL",
+    "cgpa": 7.41,
+    "shortlisted_companies": [
+      "C07"
+    ]
+  },
+  {
+    "student_id": "S032",
+    "name": "Gavin Batta",
+    "branch": "ISE",
+    "cgpa": 8.79,
+    "shortlisted_companies": [
+      "C01",
+      "C03",
+      "C10",
+      "C34"
+    ]
+  },
+  {
+    "student_id": "S033",
+    "name": "Michael Dutta",
+    "branch": "ISE",
+    "cgpa": 7.63,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S034",
+    "name": "Devansh Rajan",
+    "branch": "CIVIL",
+    "cgpa": 8.3,
+    "shortlisted_companies": [
+      "C05",
+      "C06",
+      "C10",
+      "C11"
+    ]
+  },
+  {
+    "student_id": "S035",
+    "name": "Upadhriti Wadhwa",
+    "branch": "CIVIL",
+    "cgpa": 9.25,
+    "shortlisted_companies": [
+      "C01",
+      "C02",
+      "C04",
+      "C05",
+      "C16",
+      "C27"
+    ]
+  },
+  {
+    "student_id": "S036",
+    "name": "Advay Contractor",
+    "branch": "CIVIL",
+    "cgpa": 6.72,
+    "shortlisted_companies": [
+      "C01"
+    ]
+  },
+  {
+    "student_id": "S037",
+    "name": "Harini Choudhury",
+    "branch": "CIVIL",
+    "cgpa": 7.11,
+    "shortlisted_companies": [
+      "C09"
+    ]
+  },
+  {
+    "student_id": "S038",
+    "name": "Radhika Dugar",
+    "branch": "EEE",
+    "cgpa": 7.33,
+    "shortlisted_companies": [
+      "C06"
+    ]
+  },
+  {
+    "student_id": "S039",
+    "name": "Aarush Lall",
+    "branch": "CIVIL",
+    "cgpa": 7.65,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S040",
+    "name": "Yashica Cherian",
+    "branch": "ISE",
+    "cgpa": 8.34,
+    "shortlisted_companies": [
+      "C09"
+    ]
+  },
+  {
+    "student_id": "S041",
+    "name": "Yashica Issac",
+    "branch": "CSE",
+    "cgpa": 8.33,
+    "shortlisted_companies": [
+      "C01",
+      "C18",
+      "C35"
+    ]
+  },
+  {
+    "student_id": "S042",
+    "name": "Kashvi Edwin",
+    "branch": "CSE",
+    "cgpa": 7.28,
+    "shortlisted_companies": [
+      "C13"
+    ]
+  },
+  {
+    "student_id": "S043",
+    "name": "Ekiya Suresh",
+    "branch": "EEE",
+    "cgpa": 8.69,
+    "shortlisted_companies": [
+      "C01",
+      "C06",
+      "C08",
+      "C14"
+    ]
+  },
+  {
+    "student_id": "S044",
+    "name": "Isaac Patil",
+    "branch": "ISE",
+    "cgpa": 7.39,
+    "shortlisted_companies": [
+      "C04"
+    ]
+  },
+  {
+    "student_id": "S045",
+    "name": "Wriddhish Bhardwaj",
+    "branch": "ME",
+    "cgpa": 9.13,
+    "shortlisted_companies": [
+      "C03",
+      "C04",
+      "C06",
+      "C10",
+      "C23"
+    ]
+  },
+  {
+    "student_id": "S046",
+    "name": "Farhan Chada",
+    "branch": "ECE",
+    "cgpa": 8.96,
+    "shortlisted_companies": [
+      "C03",
+      "C14",
+      "C22"
+    ]
+  },
+  {
+    "student_id": "S047",
+    "name": "Ekapad Walia",
+    "branch": "EEE",
+    "cgpa": 7.24,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S048",
+    "name": "Kabir Soman",
+    "branch": "CIVIL",
+    "cgpa": 7.69,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S049",
+    "name": "Alka Wable",
+    "branch": "ECE",
+    "cgpa": 7.82,
+    "shortlisted_companies": [
+      "C05",
+      "C17"
+    ]
+  },
+  {
+    "student_id": "S050",
+    "name": "Siddharth Zacharia",
+    "branch": "CIVIL",
+    "cgpa": 7.0,
+    "shortlisted_companies": [
+      "C09",
+      "C10"
+    ]
+  },
+  {
+    "student_id": "S051",
+    "name": "Devika Rastogi",
+    "branch": "ECE",
+    "cgpa": 8.04,
+    "shortlisted_companies": [
+      "C15",
+      "C22"
+    ]
+  },
+  {
+    "student_id": "S052",
+    "name": "Raksha Varughese",
+    "branch": "EEE",
+    "cgpa": 8.51,
+    "shortlisted_companies": [
+      "C02",
+      "C04",
+      "C10",
+      "C11",
+      "C14",
+      "C20"
+    ]
+  },
+  {
+    "student_id": "S053",
+    "name": "Jai Kota",
+    "branch": "EEE",
+    "cgpa": 9.05,
+    "shortlisted_companies": [
+      "C04",
+      "C05",
+      "C07",
+      "C09",
+      "C10",
+      "C11",
+      "C13",
+      "C22"
+    ]
+  },
+  {
+    "student_id": "S054",
+    "name": "Devansh Nigam",
+    "branch": "ISE",
+    "cgpa": 7.61,
+    "shortlisted_companies": [
+      "C05"
+    ]
+  },
+  {
+    "student_id": "S055",
+    "name": "Victor Kannan",
+    "branch": "CSE",
+    "cgpa": 7.92,
+    "shortlisted_companies": [
+      "C06",
+      "C10"
+    ]
+  },
+  {
+    "student_id": "S056",
+    "name": "Ekavir Bhargava",
+    "branch": "CSE",
+    "cgpa": 8.53,
+    "shortlisted_companies": [
+      "C04",
+      "C18"
+    ]
+  },
+  {
+    "student_id": "S057",
+    "name": "Ekansh Balay",
+    "branch": "ISE",
+    "cgpa": 7.05,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S058",
+    "name": "Ekavir Varkey",
+    "branch": "EEE",
+    "cgpa": 8.65,
+    "shortlisted_companies": [
+      "C12",
+      "C13"
+    ]
+  },
+  {
+    "student_id": "S059",
+    "name": "Arya Sunder",
+    "branch": "EEE",
+    "cgpa": 8.12,
+    "shortlisted_companies": [
+      "C04",
+      "C12",
+      "C19"
+    ]
+  },
+  {
+    "student_id": "S060",
+    "name": "Kevin Solanki",
+    "branch": "EEE",
+    "cgpa": 7.66,
+    "shortlisted_companies": [
+      "C06",
+      "C13"
+    ]
+  },
+  {
+    "student_id": "S061",
+    "name": "Urvashi Ray",
+    "branch": "ME",
+    "cgpa": 7.96,
+    "shortlisted_companies": [
+      "C01",
+      "C18"
+    ]
+  },
+  {
+    "student_id": "S062",
+    "name": "Girindra Chatterjee",
+    "branch": "CSE",
+    "cgpa": 8.89,
+    "shortlisted_companies": [
+      "C07",
+      "C08",
+      "C09",
+      "C13"
+    ]
+  },
+  {
+    "student_id": "S063",
+    "name": "Irya Sampath",
+    "branch": "CSE",
+    "cgpa": 8.32,
+    "shortlisted_companies": [
+      "C01",
+      "C06",
+      "C10"
+    ]
+  },
+  {
+    "student_id": "S064",
+    "name": "Unni Bhagat",
+    "branch": "ME",
+    "cgpa": 8.33,
+    "shortlisted_companies": [
+      "C05",
+      "C09",
+      "C10",
+      "C15",
+      "C20"
+    ]
+  },
+  {
+    "student_id": "S065",
+    "name": "Darsh Rau",
+    "branch": "CIVIL",
+    "cgpa": 8.52,
+    "shortlisted_companies": [
+      "C06"
+    ]
+  },
+  {
+    "student_id": "S066",
+    "name": "Ikbal Kothari",
+    "branch": "ECE",
+    "cgpa": 7.57,
+    "shortlisted_companies": [
+      "C14"
+    ]
+  },
+  {
+    "student_id": "S067",
+    "name": "Ranveer Yadav",
+    "branch": "EEE",
+    "cgpa": 7.77,
+    "shortlisted_companies": [
+      "C06",
+      "C10"
+    ]
+  },
+  {
+    "student_id": "S068",
+    "name": "Logan Sami",
+    "branch": "CIVIL",
+    "cgpa": 6.15,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S069",
+    "name": "Arya Shere",
+    "branch": "ECE",
+    "cgpa": 8.95,
+    "shortlisted_companies": [
+      "C01",
+      "C22"
+    ]
+  },
+  {
+    "student_id": "S070",
+    "name": "Faqid Savant",
+    "branch": "ISE",
+    "cgpa": 9.5,
+    "shortlisted_companies": [
+      "C06",
+      "C12",
+      "C21"
+    ]
+  },
+  {
+    "student_id": "S071",
+    "name": "Chandresh Zachariah",
+    "branch": "CSE",
+    "cgpa": 7.92,
+    "shortlisted_companies": [
+      "C01",
+      "C09",
+      "C18"
+    ]
+  },
+  {
+    "student_id": "S072",
+    "name": "Girik Khalsa",
+    "branch": "ECE",
+    "cgpa": 8.93,
+    "shortlisted_companies": [
+      "C03",
+      "C06",
+      "C10"
+    ]
+  },
+  {
+    "student_id": "S073",
+    "name": "Niharika Sunder",
+    "branch": "ME",
+    "cgpa": 8.82,
+    "shortlisted_companies": [
+      "C09"
+    ]
+  },
+  {
+    "student_id": "S074",
+    "name": "Tanay Rattan",
+    "branch": "ISE",
+    "cgpa": 8.14,
+    "shortlisted_companies": [
+      "C04",
+      "C06",
+      "C09",
+      "C19"
+    ]
+  },
+  {
+    "student_id": "S075",
+    "name": "Nitesh Raghavan",
+    "branch": "ISE",
+    "cgpa": 7.64,
+    "shortlisted_companies": [
+      "C03",
+      "C06"
+    ]
+  },
+  {
+    "student_id": "S076",
+    "name": "Madhavi Lanka",
+    "branch": "ME",
+    "cgpa": 7.99,
+    "shortlisted_companies": [
+      "C07",
+      "C18"
+    ]
+  },
+  {
+    "student_id": "S077",
+    "name": "Bhavika Sampath",
+    "branch": "ME",
+    "cgpa": 9.15,
+    "shortlisted_companies": [
+      "C09",
+      "C11",
+      "C30",
+      "C33",
+      "C34"
+    ]
+  },
+  {
+    "student_id": "S078",
+    "name": "Mohammed Gupta",
+    "branch": "CSE",
+    "cgpa": 7.53,
+    "shortlisted_companies": [
+      "C03",
+      "C13"
+    ]
+  },
+  {
+    "student_id": "S079",
+    "name": "Teerth Bhardwaj",
+    "branch": "ECE",
+    "cgpa": 6.9,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S080",
+    "name": "Dipta Bhandari",
+    "branch": "ECE",
+    "cgpa": 8.97,
+    "shortlisted_companies": [
+      "C01",
+      "C02",
+      "C04",
+      "C06",
+      "C08"
+    ]
+  },
+  {
+    "student_id": "S081",
+    "name": "Vansha Thakkar",
+    "branch": "ISE",
+    "cgpa": 7.31,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S082",
+    "name": "Dakshesh Trivedi",
+    "branch": "CSE",
+    "cgpa": 8.96,
+    "shortlisted_companies": [
+      "C01",
+      "C07",
+      "C10",
+      "C13",
+      "C27"
+    ]
+  },
+  {
+    "student_id": "S083",
+    "name": "Quincy Biswas",
+    "branch": "EEE",
+    "cgpa": 6.79,
+    "shortlisted_companies": [
+      "C07"
+    ]
+  },
+  {
+    "student_id": "S084",
+    "name": "Wahab Raval",
+    "branch": "ME",
+    "cgpa": 8.73,
+    "shortlisted_companies": [
+      "C07",
+      "C08",
+      "C15",
+      "C35"
+    ]
+  },
+  {
+    "student_id": "S085",
+    "name": "Yatin Baral",
+    "branch": "ISE",
+    "cgpa": 8.56,
+    "shortlisted_companies": [
+      "C02",
+      "C08",
+      "C10",
+      "C34"
+    ]
+  },
+  {
+    "student_id": "S086",
+    "name": "Oni Virk",
+    "branch": "ME",
+    "cgpa": 8.27,
+    "shortlisted_companies": [
+      "C06",
+      "C08",
+      "C12",
+      "C35"
+    ]
+  },
+  {
+    "student_id": "S087",
+    "name": "Advika Jayaraman",
+    "branch": "ME",
+    "cgpa": 7.09,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S088",
+    "name": "William Lanka",
+    "branch": "EEE",
+    "cgpa": 8.94,
+    "shortlisted_companies": [
+      "C02",
+      "C04"
+    ]
+  },
+  {
+    "student_id": "S089",
+    "name": "Karan Mital",
+    "branch": "ME",
+    "cgpa": 9.44,
+    "shortlisted_companies": [
+      "C03",
+      "C08",
+      "C20",
+      "C23",
+      "C24",
+      "C30"
+    ]
+  },
+  {
+    "student_id": "S090",
+    "name": "Diya Bora",
+    "branch": "CIVIL",
+    "cgpa": 8.53,
+    "shortlisted_companies": [
+      "C01",
+      "C06",
+      "C08",
+      "C09",
+      "C16",
+      "C33"
+    ]
+  },
+  {
+    "student_id": "S091",
+    "name": "Tara Chaudhry",
+    "branch": "ECE",
+    "cgpa": 7.2,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S092",
+    "name": "Tanay Toor",
+    "branch": "CIVIL",
+    "cgpa": 7.69,
+    "shortlisted_companies": [
+      "C02"
+    ]
+  },
+  {
+    "student_id": "S093",
+    "name": "Kevin Palla",
+    "branch": "EEE",
+    "cgpa": 8.24,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S094",
+    "name": "Yash Pingle",
+    "branch": "EEE",
+    "cgpa": 9.06,
+    "shortlisted_companies": [
+      "C05",
+      "C09",
+      "C10",
+      "C13",
+      "C20",
+      "C27",
+      "C29"
+    ]
+  },
+  {
+    "student_id": "S095",
+    "name": "Nakul Sarma",
+    "branch": "ISE",
+    "cgpa": 6.93,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S096",
+    "name": "Abhiram Mistry",
+    "branch": "CSE",
+    "cgpa": 6.68,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S097",
+    "name": "Krish Lalla",
+    "branch": "ISE",
+    "cgpa": 8.1,
+    "shortlisted_companies": [
+      "C09"
+    ]
+  },
+  {
+    "student_id": "S098",
+    "name": "Hredhaan Dugal",
+    "branch": "CSE",
+    "cgpa": 8.1,
+    "shortlisted_companies": [
+      "C08",
+      "C09",
+      "C19"
+    ]
+  },
+  {
+    "student_id": "S099",
+    "name": "Baghyawati Kade",
+    "branch": "CIVIL",
+    "cgpa": 6.71,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S100",
+    "name": "Samar Lalla",
+    "branch": "CSE",
+    "cgpa": 6.65,
+    "shortlisted_companies": [
+      "C10"
+    ]
+  },
+  {
+    "student_id": "S101",
+    "name": "Zayan Behl",
+    "branch": "ECE",
+    "cgpa": 9.09,
+    "shortlisted_companies": [
+      "C01",
+      "C03",
+      "C05",
+      "C07",
+      "C10",
+      "C14",
+      "C15"
+    ]
+  },
+  {
+    "student_id": "S102",
+    "name": "Pallavi Malhotra",
+    "branch": "ISE",
+    "cgpa": 6.71,
+    "shortlisted_companies": [
+      "C09"
+    ]
+  },
+  {
+    "student_id": "S103",
+    "name": "Aarush Nath",
+    "branch": "EEE",
+    "cgpa": 7.42,
+    "shortlisted_companies": [
+      "C08"
+    ]
+  },
+  {
+    "student_id": "S104",
+    "name": "Adweta Edwin",
+    "branch": "ISE",
+    "cgpa": 7.24,
+    "shortlisted_companies": [
+      "C07"
+    ]
+  },
+  {
+    "student_id": "S105",
+    "name": "Prisha Andra",
+    "branch": "ME",
+    "cgpa": 8.44,
+    "shortlisted_companies": [
+      "C02",
+      "C03",
+      "C04",
+      "C18"
+    ]
+  },
+  {
+    "student_id": "S106",
+    "name": "Faqid Dixit",
+    "branch": "ISE",
+    "cgpa": 8.07,
+    "shortlisted_companies": [
+      "C01",
+      "C02",
+      "C35"
+    ]
+  },
+  {
+    "student_id": "S107",
+    "name": "Kala Divan",
+    "branch": "EEE",
+    "cgpa": 8.62,
+    "shortlisted_companies": [
+      "C01",
+      "C06",
+      "C08",
+      "C09",
+      "C16"
+    ]
+  },
+  {
+    "student_id": "S108",
+    "name": "Joshua Barman",
+    "branch": "CSE",
+    "cgpa": 7.17,
+    "shortlisted_companies": [
+      "C02"
+    ]
+  },
+  {
+    "student_id": "S109",
+    "name": "Janya Baral",
+    "branch": "ECE",
+    "cgpa": 8.27,
+    "shortlisted_companies": [
+      "C15",
+      "C17",
+      "C31"
+    ]
+  },
+  {
+    "student_id": "S110",
+    "name": "Shivansh Krish",
+    "branch": "EEE",
+    "cgpa": 7.75,
+    "shortlisted_companies": [
+      "C09",
+      "C13"
+    ]
+  },
+  {
+    "student_id": "S111",
+    "name": "Irya Ray",
+    "branch": "CSE",
+    "cgpa": 8.91,
+    "shortlisted_companies": [
+      "C06",
+      "C09",
+      "C18",
+      "C21"
+    ]
+  },
+  {
+    "student_id": "S112",
+    "name": "Warjas Gaba",
+    "branch": "CIVIL",
+    "cgpa": 8.3,
+    "shortlisted_companies": [
+      "C11"
+    ]
+  },
+  {
+    "student_id": "S113",
+    "name": "Nitara Bakshi",
+    "branch": "EEE",
+    "cgpa": 6.84,
+    "shortlisted_companies": [
+      "C20"
+    ]
+  },
+  {
+    "student_id": "S114",
+    "name": "Gaurangi Sabharwal",
+    "branch": "CSE",
+    "cgpa": 8.45,
+    "shortlisted_companies": [
+      "C03",
+      "C04"
+    ]
+  },
+  {
+    "student_id": "S115",
+    "name": "Amara Dutta",
+    "branch": "ISE",
+    "cgpa": 7.34,
+    "shortlisted_companies": [
+      "C05",
+      "C07"
+    ]
+  },
+  {
+    "student_id": "S116",
+    "name": "Lavanya Barad",
+    "branch": "ISE",
+    "cgpa": 7.98,
+    "shortlisted_companies": [
+      "C02"
+    ]
+  },
+  {
+    "student_id": "S117",
+    "name": "Tristan Iyengar",
+    "branch": "ECE",
+    "cgpa": 7.74,
+    "shortlisted_companies": [
+      "C12"
+    ]
+  },
+  {
+    "student_id": "S118",
+    "name": "Inaya Mody",
+    "branch": "CSE",
+    "cgpa": 7.83,
+    "shortlisted_companies": [
+      "C06",
+      "C08",
+      "C18"
+    ]
+  },
+  {
+    "student_id": "S119",
+    "name": "Udant Bajwa",
+    "branch": "ME",
+    "cgpa": 7.79,
+    "shortlisted_companies": [
+      "C04",
+      "C12",
+      "C15"
+    ]
+  },
+  {
+    "student_id": "S120",
+    "name": "Mohini Narasimhan",
+    "branch": "CIVIL",
+    "cgpa": 6.84,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S121",
+    "name": "Ekaraj Mallick",
+    "branch": "CSE",
+    "cgpa": 9.92,
+    "shortlisted_companies": [
+      "C01",
+      "C03",
+      "C07",
+      "C09",
+      "C13",
+      "C18",
+      "C19",
+      "C27",
+      "C34"
+    ]
+  },
+  {
+    "student_id": "S122",
+    "name": "Yashodhara Ratta",
+    "branch": "ISE",
+    "cgpa": 9.48,
+    "shortlisted_companies": [
+      "C01",
+      "C03",
+      "C06",
+      "C08",
+      "C09",
+      "C10"
+    ]
+  },
+  {
+    "student_id": "S123",
+    "name": "Ayaan D’Alia",
+    "branch": "EEE",
+    "cgpa": 7.09,
+    "shortlisted_companies": [
+      "C01"
+    ]
+  },
+  {
+    "student_id": "S124",
+    "name": "Pranav Lanka",
+    "branch": "EEE",
+    "cgpa": 7.86,
+    "shortlisted_companies": [
+      "C12",
+      "C13"
+    ]
+  },
+  {
+    "student_id": "S125",
+    "name": "Ikbal Saraf",
+    "branch": "ISE",
+    "cgpa": 9.07,
+    "shortlisted_companies": [
+      "C02",
+      "C08",
+      "C09"
+    ]
+  },
+  {
+    "student_id": "S126",
+    "name": "Dipta Sarin",
+    "branch": "EEE",
+    "cgpa": 7.65,
+    "shortlisted_companies": [
+      "C07",
+      "C14"
+    ]
+  },
+  {
+    "student_id": "S127",
+    "name": "Lekha Gupta",
+    "branch": "EEE",
+    "cgpa": 7.38,
+    "shortlisted_companies": [
+      "C16"
+    ]
+  },
+  {
+    "student_id": "S128",
+    "name": "Chaitanya Sarin",
+    "branch": "CIVIL",
+    "cgpa": 7.43,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S129",
+    "name": "Zinal Yohannan",
+    "branch": "ME",
+    "cgpa": 9.39,
+    "shortlisted_companies": [
+      "C01",
+      "C02",
+      "C06",
+      "C08",
+      "C11",
+      "C23",
+      "C24",
+      "C28"
+    ]
+  },
+  {
+    "student_id": "S130",
+    "name": "Januja Sankar",
+    "branch": "EEE",
+    "cgpa": 8.28,
+    "shortlisted_companies": [
+      "C05",
+      "C10",
+      "C23"
+    ]
+  },
+  {
+    "student_id": "S131",
+    "name": "Ganga Murthy",
+    "branch": "ECE",
+    "cgpa": 7.06,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S132",
+    "name": "Charita Tripathi",
+    "branch": "CSE",
+    "cgpa": 7.25,
+    "shortlisted_companies": [
+      "C08"
+    ]
+  },
+  {
+    "student_id": "S133",
+    "name": "Nilima Narain",
+    "branch": "ME",
+    "cgpa": 8.08,
+    "shortlisted_companies": [
+      "C10",
+      "C15",
+      "C20",
+      "C28"
+    ]
+  },
+  {
+    "student_id": "S134",
+    "name": "Chakrika Datta",
+    "branch": "ECE",
+    "cgpa": 6.66,
+    "shortlisted_companies": [
+      "C07"
+    ]
+  },
+  {
+    "student_id": "S135",
+    "name": "Osha Raghavan",
+    "branch": "ME",
+    "cgpa": 6.64,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S136",
+    "name": "Charvi Ravi",
+    "branch": "ME",
+    "cgpa": 7.85,
+    "shortlisted_companies": [
+      "C15"
+    ]
+  },
+  {
+    "student_id": "S137",
+    "name": "Daksha Mangat",
+    "branch": "ME",
+    "cgpa": 7.06,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S138",
+    "name": "Qushi Nagy",
+    "branch": "ISE",
+    "cgpa": 6.76,
+    "shortlisted_companies": [
+      "C06"
+    ]
+  },
+  {
+    "student_id": "S139",
+    "name": "Riya Sathe",
+    "branch": "CSE",
+    "cgpa": 6.7,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S140",
+    "name": "Yasti Solanki",
+    "branch": "ISE",
+    "cgpa": 8.31,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S141",
+    "name": "Frado Mander",
+    "branch": "ME",
+    "cgpa": 7.71,
+    "shortlisted_companies": [
+      "C02",
+      "C05"
+    ]
+  },
+  {
+    "student_id": "S142",
+    "name": "Girik Keer",
+    "branch": "ME",
+    "cgpa": 7.33,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S143",
+    "name": "Umang Issac",
+    "branch": "CSE",
+    "cgpa": 6.53,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S144",
+    "name": "Aryan Batra",
+    "branch": "ME",
+    "cgpa": 7.74,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S145",
+    "name": "Vaishnavi Bora",
+    "branch": "ECE",
+    "cgpa": 8.04,
+    "shortlisted_companies": [
+      "C04"
+    ]
+  },
+  {
+    "student_id": "S146",
+    "name": "Oeshi Hayer",
+    "branch": "ISE",
+    "cgpa": 9.24,
+    "shortlisted_companies": [
+      "C17",
+      "C19"
+    ]
+  },
+  {
+    "student_id": "S147",
+    "name": "Warda Ratta",
+    "branch": "ECE",
+    "cgpa": 8.3,
+    "shortlisted_companies": [
+      "C04",
+      "C06",
+      "C10",
+      "C15",
+      "C25"
+    ]
+  },
+  {
+    "student_id": "S148",
+    "name": "Manbir Ahluwalia",
+    "branch": "EEE",
+    "cgpa": 7.31,
+    "shortlisted_companies": [
+      "C05"
+    ]
+  },
+  {
+    "student_id": "S149",
+    "name": "Pavani Kanda",
+    "branch": "CIVIL",
+    "cgpa": 6.97,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S150",
+    "name": "Zarna Shetty",
+    "branch": "ECE",
+    "cgpa": 7.47,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S151",
+    "name": "Zaid Dara",
+    "branch": "CSE",
+    "cgpa": 9.21,
+    "shortlisted_companies": [
+      "C01",
+      "C02",
+      "C03",
+      "C04",
+      "C05",
+      "C08",
+      "C18",
+      "C26"
+    ]
+  },
+  {
+    "student_id": "S152",
+    "name": "Kiaan Shetty",
+    "branch": "ME",
+    "cgpa": 6.26,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S153",
+    "name": "Saanvi Thaman",
+    "branch": "CSE",
+    "cgpa": 9.88,
+    "shortlisted_companies": [
+      "C02",
+      "C03",
+      "C07",
+      "C18",
+      "C26"
+    ]
+  },
+  {
+    "student_id": "S154",
+    "name": "Sanaya Dutt",
+    "branch": "ISE",
+    "cgpa": 6.73,
+    "shortlisted_companies": [
+      "C01"
+    ]
+  },
+  {
+    "student_id": "S155",
+    "name": "Shivani Lad",
+    "branch": "ISE",
+    "cgpa": 7.91,
+    "shortlisted_companies": [
+      "C17"
+    ]
+  },
+  {
+    "student_id": "S156",
+    "name": "Aradhana Verma",
+    "branch": "CSE",
+    "cgpa": 9.23,
+    "shortlisted_companies": [
+      "C05",
+      "C08",
+      "C09",
+      "C18",
+      "C27"
+    ]
+  },
+  {
+    "student_id": "S157",
+    "name": "William Maharaj",
+    "branch": "ECE",
+    "cgpa": 8.97,
+    "shortlisted_companies": [
+      "C02",
+      "C03",
+      "C04",
+      "C06",
+      "C07",
+      "C14"
+    ]
+  },
+  {
+    "student_id": "S158",
+    "name": "Faras Mangal",
+    "branch": "EEE",
+    "cgpa": 7.43,
+    "shortlisted_companies": [
+      "C08",
+      "C13"
+    ]
+  },
+  {
+    "student_id": "S159",
+    "name": "Anita Nayak",
+    "branch": "CIVIL",
+    "cgpa": 8.79,
+    "shortlisted_companies": [
+      "C12",
+      "C31"
+    ]
+  },
+  {
+    "student_id": "S160",
+    "name": "Faris Devi",
+    "branch": "CIVIL",
+    "cgpa": 7.48,
+    "shortlisted_companies": [
+      "C10"
+    ]
+  },
+  {
+    "student_id": "S161",
+    "name": "Vihaan Rajagopal",
+    "branch": "CIVIL",
+    "cgpa": 7.96,
+    "shortlisted_companies": [
+      "C16"
+    ]
+  },
+  {
+    "student_id": "S162",
+    "name": "Tanish Bhatt",
+    "branch": "ECE",
+    "cgpa": 8.73,
+    "shortlisted_companies": [
+      "C02",
+      "C04"
+    ]
+  },
+  {
+    "student_id": "S163",
+    "name": "Nikita Narayanan",
+    "branch": "CSE",
+    "cgpa": 9.23,
+    "shortlisted_companies": [
+      "C09",
+      "C12",
+      "C13",
+      "C14",
+      "C34"
+    ]
+  },
+  {
+    "student_id": "S164",
+    "name": "Ojasvi Bhatia",
+    "branch": "ISE",
+    "cgpa": 9.27,
+    "shortlisted_companies": [
+      "C01",
+      "C02",
+      "C05",
+      "C06",
+      "C08"
+    ]
+  },
+  {
+    "student_id": "S165",
+    "name": "Osha Ramachandran",
+    "branch": "CSE",
+    "cgpa": 7.38,
+    "shortlisted_companies": [
+      "C09"
+    ]
+  },
+  {
+    "student_id": "S166",
+    "name": "Lajita Sood",
+    "branch": "ISE",
+    "cgpa": 8.49,
+    "shortlisted_companies": [
+      "C24",
+      "C33"
+    ]
+  },
+  {
+    "student_id": "S167",
+    "name": "Indira Misra",
+    "branch": "ME",
+    "cgpa": 7.4,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S168",
+    "name": "Oni Yohannan",
+    "branch": "ECE",
+    "cgpa": 7.23,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S169",
+    "name": "Vinaya Kanda",
+    "branch": "CIVIL",
+    "cgpa": 7.21,
+    "shortlisted_companies": [
+      "C06"
+    ]
+  },
+  {
+    "student_id": "S170",
+    "name": "Rajata Sunder",
+    "branch": "ME",
+    "cgpa": 8.86,
+    "shortlisted_companies": [
+      "C03",
+      "C08",
+      "C23",
+      "C32"
+    ]
+  },
+  {
+    "student_id": "S171",
+    "name": "Lopa Nayar",
+    "branch": "CSE",
+    "cgpa": 7.88,
+    "shortlisted_companies": [
+      "C07",
+      "C08",
+      "C14"
+    ]
+  },
+  {
+    "student_id": "S172",
+    "name": "Noah Sibal",
+    "branch": "EEE",
+    "cgpa": 6.82,
+    "shortlisted_companies": [
+      "C04"
+    ]
+  },
+  {
+    "student_id": "S173",
+    "name": "Avi Ramesh",
+    "branch": "CSE",
+    "cgpa": 8.77,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S174",
+    "name": "Fiyaz Sangha",
+    "branch": "ISE",
+    "cgpa": 6.16,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S175",
+    "name": "Triya Gopal",
+    "branch": "ECE",
+    "cgpa": 8.21,
+    "shortlisted_companies": [
+      "C04",
+      "C05",
+      "C18",
+      "C22"
+    ]
+  },
+  {
+    "student_id": "S176",
+    "name": "Abha Raghavan",
+    "branch": "EEE",
+    "cgpa": 7.08,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S177",
+    "name": "Siddharth Sha",
+    "branch": "EEE",
+    "cgpa": 8.01,
+    "shortlisted_companies": [
+      "C01",
+      "C04",
+      "C13"
+    ]
+  },
+  {
+    "student_id": "S178",
+    "name": "Geetika Raghavan",
+    "branch": "CSE",
+    "cgpa": 8.03,
+    "shortlisted_companies": [
+      "C08",
+      "C19",
+      "C21"
+    ]
+  },
+  {
+    "student_id": "S179",
+    "name": "Oviya Krishnan",
+    "branch": "CIVIL",
+    "cgpa": 6.74,
+    "shortlisted_companies": [
+      "C06",
+      "C09"
+    ]
+  },
+  {
+    "student_id": "S180",
+    "name": "Upma Bahl",
+    "branch": "ME",
+    "cgpa": 9.08,
+    "shortlisted_companies": [
+      "C02",
+      "C05",
+      "C07",
+      "C24",
+      "C30"
+    ]
+  },
+  {
+    "student_id": "S181",
+    "name": "Inaya Kapur",
+    "branch": "ECE",
+    "cgpa": 6.51,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S182",
+    "name": "Banjeet Balasubramanian",
+    "branch": "ISE",
+    "cgpa": 8.08,
+    "shortlisted_companies": [
+      "C03",
+      "C07",
+      "C10",
+      "C19"
+    ]
+  },
+  {
+    "student_id": "S183",
+    "name": "Ryan Bahri",
+    "branch": "CSE",
+    "cgpa": 7.76,
+    "shortlisted_companies": [
+      "C08"
+    ]
+  },
+  {
+    "student_id": "S184",
+    "name": "William Date",
+    "branch": "CSE",
+    "cgpa": 7.49,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S185",
+    "name": "Ishwar Kamdar",
+    "branch": "ISE",
+    "cgpa": 9.06,
+    "shortlisted_companies": [
+      "C02",
+      "C03",
+      "C09",
+      "C34"
+    ]
+  },
+  {
+    "student_id": "S186",
+    "name": "Aahana Pillay",
+    "branch": "CIVIL",
+    "cgpa": 8.33,
+    "shortlisted_companies": [
+      "C03",
+      "C04",
+      "C16",
+      "C25"
+    ]
+  },
+  {
+    "student_id": "S187",
+    "name": "Ishwar Gade",
+    "branch": "ME",
+    "cgpa": 6.86,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S188",
+    "name": "Hritik Bal",
+    "branch": "EEE",
+    "cgpa": 8.99,
+    "shortlisted_companies": [
+      "C03",
+      "C07",
+      "C12",
+      "C16"
+    ]
+  },
+  {
+    "student_id": "S189",
+    "name": "Keya Ranganathan",
+    "branch": "CIVIL",
+    "cgpa": 9.52,
+    "shortlisted_companies": [
+      "C04",
+      "C05",
+      "C08"
+    ]
+  },
+  {
+    "student_id": "S190",
+    "name": "Faqid Kibe",
+    "branch": "ISE",
+    "cgpa": 7.05,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S191",
+    "name": "Charvi Dara",
+    "branch": "ISE",
+    "cgpa": 8.91,
+    "shortlisted_companies": [
+      "C01",
+      "C04",
+      "C07"
+    ]
+  },
+  {
+    "student_id": "S192",
+    "name": "Idika Walia",
+    "branch": "CSE",
+    "cgpa": 8.98,
+    "shortlisted_companies": [
+      "C01",
+      "C02",
+      "C05",
+      "C06",
+      "C10",
+      "C34"
+    ]
+  },
+  {
+    "student_id": "S193",
+    "name": "Kamala Biswas",
+    "branch": "ECE",
+    "cgpa": 7.14,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S194",
+    "name": "Advik Salvi",
+    "branch": "EEE",
+    "cgpa": 8.62,
+    "shortlisted_companies": [
+      "C01",
+      "C02",
+      "C05",
+      "C08",
+      "C09",
+      "C11",
+      "C22"
+    ]
+  },
+  {
+    "student_id": "S195",
+    "name": "Hitesh Sant",
+    "branch": "CIVIL",
+    "cgpa": 8.68,
+    "shortlisted_companies": [
+      "C08",
+      "C26"
+    ]
+  },
+  {
+    "student_id": "S196",
+    "name": "Tripti Dua",
+    "branch": "ECE",
+    "cgpa": 8.71,
+    "shortlisted_companies": [
+      "C10"
+    ]
+  },
+  {
+    "student_id": "S197",
+    "name": "Patrick Vig",
+    "branch": "CIVIL",
+    "cgpa": 7.07,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S198",
+    "name": "Veda Shroff",
+    "branch": "CSE",
+    "cgpa": 6.88,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S199",
+    "name": "Amrita Naidu",
+    "branch": "ISE",
+    "cgpa": 8.88,
+    "shortlisted_companies": [
+      "C12",
+      "C21"
+    ]
+  },
+  {
+    "student_id": "S200",
+    "name": "Gabriel Mallick",
+    "branch": "EEE",
+    "cgpa": 7.2,
+    "shortlisted_companies": [
+      "C06"
+    ]
+  },
+  {
+    "student_id": "S201",
+    "name": "Yagnesh Shetty",
+    "branch": "ISE",
+    "cgpa": 7.59,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S202",
+    "name": "Gayathri Balakrishnan",
+    "branch": "CIVIL",
+    "cgpa": 7.27,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S203",
+    "name": "Ekta Gopal",
+    "branch": "ECE",
+    "cgpa": 7.18,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S204",
+    "name": "Simon Pant",
+    "branch": "CSE",
+    "cgpa": 7.42,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S205",
+    "name": "Harini Mammen",
+    "branch": "ECE",
+    "cgpa": 9.46,
+    "shortlisted_companies": [
+      "C03",
+      "C05",
+      "C06",
+      "C14",
+      "C15",
+      "C18",
+      "C21",
+      "C25",
+      "C31"
+    ]
+  },
+  {
+    "student_id": "S206",
+    "name": "Advaith Varughese",
+    "branch": "ME",
+    "cgpa": 7.59,
+    "shortlisted_companies": [
+      "C01",
+      "C10"
+    ]
+  },
+  {
+    "student_id": "S207",
+    "name": "Frederick Khurana",
+    "branch": "ME",
+    "cgpa": 7.7,
+    "shortlisted_companies": [
+      "C09",
+      "C33"
+    ]
+  },
+  {
+    "student_id": "S208",
+    "name": "Vrinda Khosla",
+    "branch": "CSE",
+    "cgpa": 7.54,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S209",
+    "name": "Vritti Sem",
+    "branch": "ECE",
+    "cgpa": 6.91,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S210",
+    "name": "Girik Menon",
+    "branch": "ECE",
+    "cgpa": 7.13,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S211",
+    "name": "Nidhi Kohli",
+    "branch": "ME",
+    "cgpa": 6.52,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S212",
+    "name": "Jyoti Solanki",
+    "branch": "CIVIL",
+    "cgpa": 7.77,
+    "shortlisted_companies": [
+      "C08",
+      "C20"
+    ]
+  },
+  {
+    "student_id": "S213",
+    "name": "Pavani Narayanan",
+    "branch": "EEE",
+    "cgpa": 8.63,
+    "shortlisted_companies": [
+      "C02",
+      "C04",
+      "C10",
+      "C12"
+    ]
+  },
+  {
+    "student_id": "S214",
+    "name": "Sudiksha Madan",
+    "branch": "ME",
+    "cgpa": 8.14,
+    "shortlisted_companies": [
+      "C03",
+      "C24",
+      "C35"
+    ]
+  },
+  {
+    "student_id": "S215",
+    "name": "Zayan Kashyap",
+    "branch": "ME",
+    "cgpa": 6.91,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S216",
+    "name": "Reyansh Mutti",
+    "branch": "CSE",
+    "cgpa": 7.17,
+    "shortlisted_companies": [
+      "C04",
+      "C09",
+      "C21"
+    ]
+  },
+  {
+    "student_id": "S217",
+    "name": "Qasim Handa",
+    "branch": "CSE",
+    "cgpa": 8.4,
+    "shortlisted_companies": [
+      "C06",
+      "C10",
+      "C12",
+      "C13"
+    ]
+  },
+  {
+    "student_id": "S218",
+    "name": "Veda Malhotra",
+    "branch": "ME",
+    "cgpa": 7.94,
+    "shortlisted_companies": [
+      "C01",
+      "C08",
+      "C10"
+    ]
+  },
+  {
+    "student_id": "S219",
+    "name": "Harish Hari",
+    "branch": "CIVIL",
+    "cgpa": 8.34,
+    "shortlisted_companies": [
+      "C01",
+      "C24",
+      "C31"
+    ]
+  },
+  {
+    "student_id": "S220",
+    "name": "Utkarsh Patel",
+    "branch": "ISE",
+    "cgpa": 8.48,
+    "shortlisted_companies": [
+      "C06",
+      "C09",
+      "C10",
+      "C12"
+    ]
+  },
+  {
+    "student_id": "S221",
+    "name": "Chasmum Atwal",
+    "branch": "CSE",
+    "cgpa": 7.62,
+    "shortlisted_companies": [
+      "C08"
+    ]
+  },
+  {
+    "student_id": "S222",
+    "name": "Anusha Bath",
+    "branch": "ECE",
+    "cgpa": 9.33,
+    "shortlisted_companies": [
+      "C02",
+      "C03",
+      "C07",
+      "C17",
+      "C18",
+      "C22"
+    ]
+  },
+  {
+    "student_id": "S223",
+    "name": "Brinda Date",
+    "branch": "CIVIL",
+    "cgpa": 8.18,
+    "shortlisted_companies": [
+      "C02",
+      "C16"
+    ]
+  },
+  {
+    "student_id": "S224",
+    "name": "Harshil Arora",
+    "branch": "CIVIL",
+    "cgpa": 8.84,
+    "shortlisted_companies": [
+      "C01",
+      "C02",
+      "C07",
+      "C09",
+      "C11",
+      "C16",
+      "C20",
+      "C21",
+      "C25",
+      "C34"
+    ]
+  },
+  {
+    "student_id": "S225",
+    "name": "Upasna Srinivas",
+    "branch": "ME",
+    "cgpa": 9.06,
+    "shortlisted_companies": [
+      "C02",
+      "C08",
+      "C18"
+    ]
+  },
+  {
+    "student_id": "S226",
+    "name": "Harini Gour",
+    "branch": "EEE",
+    "cgpa": 7.49,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S227",
+    "name": "Zayyan Sridhar",
+    "branch": "CIVIL",
+    "cgpa": 7.53,
+    "shortlisted_companies": [
+      "C05",
+      "C07"
+    ]
+  },
+  {
+    "student_id": "S228",
+    "name": "Dhruv Rattan",
+    "branch": "ISE",
+    "cgpa": 7.46,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S229",
+    "name": "Ethan Bera",
+    "branch": "CIVIL",
+    "cgpa": 7.18,
+    "shortlisted_companies": [
+      "C04"
+    ]
+  },
+  {
+    "student_id": "S230",
+    "name": "Manthan Modi",
+    "branch": "CIVIL",
+    "cgpa": 9.28,
+    "shortlisted_companies": [
+      "C01",
+      "C02",
+      "C03",
+      "C08",
+      "C11",
+      "C24",
+      "C33"
+    ]
+  },
+  {
+    "student_id": "S231",
+    "name": "Yuvraj Dani",
+    "branch": "ISE",
+    "cgpa": 8.51,
+    "shortlisted_companies": [
+      "C01",
+      "C03",
+      "C04",
+      "C05",
+      "C07"
+    ]
+  },
+  {
+    "student_id": "S232",
+    "name": "Upkaar Virk",
+    "branch": "ECE",
+    "cgpa": 8.16,
+    "shortlisted_companies": [
+      "C04",
+      "C05",
+      "C14",
+      "C17",
+      "C25"
+    ]
+  },
+  {
+    "student_id": "S233",
+    "name": "Shravya Savant",
+    "branch": "CSE",
+    "cgpa": 7.71,
+    "shortlisted_companies": [
+      "C08",
+      "C09"
+    ]
+  },
+  {
+    "student_id": "S234",
+    "name": "Pushti Mody",
+    "branch": "ISE",
+    "cgpa": 7.48,
+    "shortlisted_companies": [
+      "C08"
+    ]
+  },
+  {
+    "student_id": "S235",
+    "name": "Hardik Johal",
+    "branch": "ME",
+    "cgpa": 7.76,
+    "shortlisted_companies": [
+      "C02",
+      "C06"
+    ]
+  },
+  {
+    "student_id": "S236",
+    "name": "Aishani Bumb",
+    "branch": "ECE",
+    "cgpa": 8.14,
+    "shortlisted_companies": [
+      "C02",
+      "C04",
+      "C17"
+    ]
+  },
+  {
+    "student_id": "S237",
+    "name": "Wriddhish Ghose",
+    "branch": "EEE",
+    "cgpa": 7.83,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S238",
+    "name": "Naksh Agate",
+    "branch": "ME",
+    "cgpa": 8.31,
+    "shortlisted_companies": [
+      "C03",
+      "C04",
+      "C07",
+      "C18",
+      "C28"
+    ]
+  },
+  {
+    "student_id": "S239",
+    "name": "Shravya Singhal",
+    "branch": "CIVIL",
+    "cgpa": 7.85,
+    "shortlisted_companies": [
+      "C09"
+    ]
+  },
+  {
+    "student_id": "S240",
+    "name": "Bachittar Kata",
+    "branch": "CSE",
+    "cgpa": 7.11,
+    "shortlisted_companies": [
+      "C01",
+      "C09"
+    ]
+  },
+  {
+    "student_id": "S241",
+    "name": "Barkha Setty",
+    "branch": "CIVIL",
+    "cgpa": 7.43,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S242",
+    "name": "Vivaan Lalla",
+    "branch": "ECE",
+    "cgpa": 8.2,
+    "shortlisted_companies": [
+      "C01"
+    ]
+  },
+  {
+    "student_id": "S243",
+    "name": "Pavani Contractor",
+    "branch": "ISE",
+    "cgpa": 6.82,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S244",
+    "name": "Manthan Lata",
+    "branch": "ISE",
+    "cgpa": 8.3,
+    "shortlisted_companies": [
+      "C01",
+      "C03",
+      "C06",
+      "C10",
+      "C21"
+    ]
+  },
+  {
+    "student_id": "S245",
+    "name": "Ekbal Bhasin",
+    "branch": "ISE",
+    "cgpa": 8.7,
+    "shortlisted_companies": [
+      "C02",
+      "C06",
+      "C10",
+      "C17",
+      "C24",
+      "C34"
+    ]
+  },
+  {
+    "student_id": "S246",
+    "name": "Damyanti Mani",
+    "branch": "ISE",
+    "cgpa": 6.42,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S247",
+    "name": "Jeet Sidhu",
+    "branch": "ME",
+    "cgpa": 9.62,
+    "shortlisted_companies": [
+      "C02",
+      "C03",
+      "C05",
+      "C07",
+      "C18",
+      "C26"
+    ]
+  },
+  {
+    "student_id": "S248",
+    "name": "Neha Magar",
+    "branch": "CSE",
+    "cgpa": 8.85,
+    "shortlisted_companies": [
+      "C04",
+      "C06",
+      "C13"
+    ]
+  },
+  {
+    "student_id": "S249",
+    "name": "Raksha Buch",
+    "branch": "CIVIL",
+    "cgpa": 7.81,
+    "shortlisted_companies": [
+      "C05",
+      "C08",
+      "C12"
+    ]
+  },
+  {
+    "student_id": "S250",
+    "name": "Rachana Naidu",
+    "branch": "CIVIL",
+    "cgpa": 8.07,
+    "shortlisted_companies": [
+      "C04",
+      "C06",
+      "C09"
+    ]
+  },
+  {
+    "student_id": "S251",
+    "name": "Atharv Chand",
+    "branch": "EEE",
+    "cgpa": 8.37,
+    "shortlisted_companies": [
+      "C04",
+      "C07",
+      "C09"
+    ]
+  },
+  {
+    "student_id": "S252",
+    "name": "Ansh Luthra",
+    "branch": "ISE",
+    "cgpa": 7.7,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S253",
+    "name": "Parth Singhal",
+    "branch": "CSE",
+    "cgpa": 8.26,
+    "shortlisted_companies": [
+      "C05",
+      "C08",
+      "C21"
+    ]
+  },
+  {
+    "student_id": "S254",
+    "name": "Arunima Golla",
+    "branch": "CSE",
+    "cgpa": 9.03,
+    "shortlisted_companies": [
+      "C02",
+      "C06",
+      "C08",
+      "C10",
+      "C12",
+      "C34"
+    ]
+  },
+  {
+    "student_id": "S255",
+    "name": "Vyanjana Chand",
+    "branch": "ISE",
+    "cgpa": 8.6,
+    "shortlisted_companies": [
+      "C01",
+      "C02",
+      "C05",
+      "C09",
+      "C12",
+      "C17",
+      "C32"
+    ]
+  },
+  {
+    "student_id": "S256",
+    "name": "Ijaya Rege",
+    "branch": "CIVIL",
+    "cgpa": 7.13,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S257",
+    "name": "Ekani Cheema",
+    "branch": "CSE",
+    "cgpa": 7.94,
+    "shortlisted_companies": [
+      "C07",
+      "C14"
+    ]
+  },
+  {
+    "student_id": "S258",
+    "name": "Forum Sabharwal",
+    "branch": "CSE",
+    "cgpa": 8.03,
+    "shortlisted_companies": [
+      "C02",
+      "C35"
+    ]
+  },
+  {
+    "student_id": "S259",
+    "name": "Bhavya Rattan",
+    "branch": "EEE",
+    "cgpa": 7.81,
+    "shortlisted_companies": [
+      "C07",
+      "C11",
+      "C19",
+      "C20"
+    ]
+  },
+  {
+    "student_id": "S260",
+    "name": "Suhani Chakrabarti",
+    "branch": "ME",
+    "cgpa": 8.29,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S261",
+    "name": "Zayyan Naik",
+    "branch": "EEE",
+    "cgpa": 8.11,
+    "shortlisted_companies": [
+      "C04",
+      "C06",
+      "C23"
+    ]
+  },
+  {
+    "student_id": "S262",
+    "name": "Netra Varkey",
+    "branch": "CIVIL",
+    "cgpa": 8.15,
+    "shortlisted_companies": [
+      "C06",
+      "C07"
+    ]
+  },
+  {
+    "student_id": "S263",
+    "name": "Turvi Sachdev",
+    "branch": "EEE",
+    "cgpa": 9.03,
+    "shortlisted_companies": [
+      "C02",
+      "C03",
+      "C07",
+      "C09",
+      "C19",
+      "C27"
+    ]
+  },
+  {
+    "student_id": "S264",
+    "name": "Raghav Vasa",
+    "branch": "ME",
+    "cgpa": 8.78,
+    "shortlisted_companies": [
+      "C01",
+      "C02",
+      "C03",
+      "C04",
+      "C11",
+      "C23",
+      "C30"
+    ]
+  },
+  {
+    "student_id": "S265",
+    "name": "Wishi Sathe",
+    "branch": "ISE",
+    "cgpa": 7.79,
+    "shortlisted_companies": [
+      "C12",
+      "C17",
+      "C35"
+    ]
+  },
+  {
+    "student_id": "S266",
+    "name": "Samar Loke",
+    "branch": "EEE",
+    "cgpa": 8.5,
+    "shortlisted_companies": [
+      "C02",
+      "C03",
+      "C04",
+      "C06",
+      "C09",
+      "C19"
+    ]
+  },
+  {
+    "student_id": "S267",
+    "name": "Bhavna Sarma",
+    "branch": "ISE",
+    "cgpa": 7.8,
+    "shortlisted_companies": [
+      "C03"
+    ]
+  },
+  {
+    "student_id": "S268",
+    "name": "Jairaj Balakrishnan",
+    "branch": "ECE",
+    "cgpa": 8.81,
+    "shortlisted_companies": [
+      "C05"
+    ]
+  },
+  {
+    "student_id": "S269",
+    "name": "Nathan Mukhopadhyay",
+    "branch": "ME",
+    "cgpa": 8.56,
+    "shortlisted_companies": [
+      "C01",
+      "C04",
+      "C11",
+      "C15",
+      "C28"
+    ]
+  },
+  {
+    "student_id": "S270",
+    "name": "Nikita Chander",
+    "branch": "ISE",
+    "cgpa": 7.87,
+    "shortlisted_companies": [
+      "C02",
+      "C03"
+    ]
+  },
+  {
+    "student_id": "S271",
+    "name": "Ishaan Shenoy",
+    "branch": "CSE",
+    "cgpa": 7.41,
+    "shortlisted_companies": [
+      "C03",
+      "C07"
+    ]
+  },
+  {
+    "student_id": "S272",
+    "name": "Mitesh Tara",
+    "branch": "ISE",
+    "cgpa": 8.41,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S273",
+    "name": "Yashodhara Mahajan",
+    "branch": "ECE",
+    "cgpa": 7.4,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S274",
+    "name": "Vasudha Sodhi",
+    "branch": "CSE",
+    "cgpa": 9.03,
+    "shortlisted_companies": [
+      "C13"
+    ]
+  },
+  {
+    "student_id": "S275",
+    "name": "Tanmayi Dhillon",
+    "branch": "ISE",
+    "cgpa": 7.0,
+    "shortlisted_companies": [
+      "C01",
+      "C07"
+    ]
+  },
+  {
+    "student_id": "S276",
+    "name": "Rayaan Trivedi",
+    "branch": "ISE",
+    "cgpa": 7.66,
+    "shortlisted_companies": [
+      "C05",
+      "C09"
+    ]
+  },
+  {
+    "student_id": "S277",
+    "name": "Ekaraj Majumdar",
+    "branch": "CSE",
+    "cgpa": 8.39,
+    "shortlisted_companies": [
+      "C06"
+    ]
+  },
+  {
+    "student_id": "S278",
+    "name": "Harini Tripathi",
+    "branch": "ECE",
+    "cgpa": 7.73,
+    "shortlisted_companies": [
+      "C02",
+      "C03",
+      "C08",
+      "C17",
+      "C25"
+    ]
+  },
+  {
+    "student_id": "S279",
+    "name": "Aarnav Mandal",
+    "branch": "EEE",
+    "cgpa": 7.99,
+    "shortlisted_companies": [
+      "C10",
+      "C35"
+    ]
+  },
+  {
+    "student_id": "S280",
+    "name": "Vrishti Dixit",
+    "branch": "EEE",
+    "cgpa": 6.67,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S281",
+    "name": "Veda Pai",
+    "branch": "ME",
+    "cgpa": 7.67,
+    "shortlisted_companies": [
+      "C02"
+    ]
+  },
+  {
+    "student_id": "S282",
+    "name": "Krishna Shah",
+    "branch": "CSE",
+    "cgpa": 9.31,
+    "shortlisted_companies": [
+      "C02",
+      "C14",
+      "C18",
+      "C21",
+      "C26"
+    ]
+  },
+  {
+    "student_id": "S283",
+    "name": "Ranbir Khare",
+    "branch": "ME",
+    "cgpa": 8.88,
+    "shortlisted_companies": [
+      "C05",
+      "C06",
+      "C10",
+      "C11",
+      "C15",
+      "C18"
+    ]
+  },
+  {
+    "student_id": "S284",
+    "name": "Vivaan Roy",
+    "branch": "CSE",
+    "cgpa": 7.65,
+    "shortlisted_companies": [
+      "C05",
+      "C06",
+      "C10"
+    ]
+  },
+  {
+    "student_id": "S285",
+    "name": "Eesha Solanki",
+    "branch": "ECE",
+    "cgpa": 9.29,
+    "shortlisted_companies": [
+      "C15"
+    ]
+  },
+  {
+    "student_id": "S286",
+    "name": "Libni Doshi",
+    "branch": "EEE",
+    "cgpa": 8.53,
+    "shortlisted_companies": [
+      "C03",
+      "C08",
+      "C09",
+      "C12",
+      "C19",
+      "C22",
+      "C35"
+    ]
+  },
+  {
+    "student_id": "S287",
+    "name": "Balhaar Date",
+    "branch": "CIVIL",
+    "cgpa": 7.98,
+    "shortlisted_companies": [
+      "C16"
+    ]
+  },
+  {
+    "student_id": "S288",
+    "name": "Harish Sarraf",
+    "branch": "ME",
+    "cgpa": 8.0,
+    "shortlisted_companies": [
+      "C02"
+    ]
+  },
+  {
+    "student_id": "S289",
+    "name": "Tanmayi Aurora",
+    "branch": "EEE",
+    "cgpa": 9.05,
+    "shortlisted_companies": [
+      "C03",
+      "C04",
+      "C09",
+      "C10",
+      "C13",
+      "C16"
+    ]
+  },
+  {
+    "student_id": "S290",
+    "name": "Nimrat Dubey",
+    "branch": "EEE",
+    "cgpa": 7.26,
+    "shortlisted_companies": [
+      "C07"
+    ]
+  },
+  {
+    "student_id": "S291",
+    "name": "Upasna Lanka",
+    "branch": "EEE",
+    "cgpa": 7.87,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S292",
+    "name": "Mitali Buch",
+    "branch": "CIVIL",
+    "cgpa": 7.56,
+    "shortlisted_companies": [
+      "C01",
+      "C04",
+      "C08"
+    ]
+  },
+  {
+    "student_id": "S293",
+    "name": "Lajita Nadig",
+    "branch": "CIVIL",
+    "cgpa": 8.67,
+    "shortlisted_companies": [
+      "C01",
+      "C11",
+      "C22"
+    ]
+  },
+  {
+    "student_id": "S294",
+    "name": "Balendra Biswas",
+    "branch": "EEE",
+    "cgpa": 7.09,
+    "shortlisted_companies": [
+      "C06"
+    ]
+  },
+  {
+    "student_id": "S295",
+    "name": "Bhavna Karan",
+    "branch": "ME",
+    "cgpa": 9.16,
+    "shortlisted_companies": [
+      "C03",
+      "C07",
+      "C08",
+      "C10",
+      "C15",
+      "C20",
+      "C23",
+      "C30",
+      "C32"
+    ]
+  },
+  {
+    "student_id": "S296",
+    "name": "Radha Chaudhari",
+    "branch": "EEE",
+    "cgpa": 7.98,
+    "shortlisted_companies": [
+      "C04"
+    ]
+  },
+  {
+    "student_id": "S297",
+    "name": "Sachi Ganesan",
+    "branch": "CIVIL",
+    "cgpa": 8.1,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S298",
+    "name": "Ayush Batra",
+    "branch": "CIVIL",
+    "cgpa": 6.44,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S299",
+    "name": "Daksh Memon",
+    "branch": "EEE",
+    "cgpa": 7.76,
+    "shortlisted_companies": [
+      "C14"
+    ]
+  },
+  {
+    "student_id": "S300",
+    "name": "Kavya Sankar",
+    "branch": "ECE",
+    "cgpa": 7.14,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S301",
+    "name": "Yash Wali",
+    "branch": "ISE",
+    "cgpa": 7.65,
+    "shortlisted_companies": [
+      "C08"
+    ]
+  },
+  {
+    "student_id": "S302",
+    "name": "Pranit Garde",
+    "branch": "ECE",
+    "cgpa": 7.81,
+    "shortlisted_companies": [
+      "C10"
+    ]
+  },
+  {
+    "student_id": "S303",
+    "name": "Farhan Raja",
+    "branch": "EEE",
+    "cgpa": 8.55,
+    "shortlisted_companies": [
+      "C02",
+      "C03",
+      "C06",
+      "C09"
+    ]
+  },
+  {
+    "student_id": "S304",
+    "name": "Widisha Dhar",
+    "branch": "EEE",
+    "cgpa": 7.42,
+    "shortlisted_companies": [
+      "C07"
+    ]
+  },
+  {
+    "student_id": "S305",
+    "name": "Triya Kumar",
+    "branch": "CSE",
+    "cgpa": 7.35,
+    "shortlisted_companies": [
+      "C06",
+      "C08",
+      "C13"
+    ]
+  },
+  {
+    "student_id": "S306",
+    "name": "Aadhya Andra",
+    "branch": "CIVIL",
+    "cgpa": 7.84,
+    "shortlisted_companies": [
+      "C02",
+      "C09",
+      "C20"
+    ]
+  },
+  {
+    "student_id": "S307",
+    "name": "Bhavna Dugar",
+    "branch": "ECE",
+    "cgpa": 7.99,
+    "shortlisted_companies": [
+      "C08",
+      "C15"
+    ]
+  },
+  {
+    "student_id": "S308",
+    "name": "Riya Pai",
+    "branch": "CSE",
+    "cgpa": 7.27,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S309",
+    "name": "Panini Krishna",
+    "branch": "CIVIL",
+    "cgpa": 8.61,
+    "shortlisted_companies": [
+      "C05",
+      "C08",
+      "C21",
+      "C27"
+    ]
+  },
+  {
+    "student_id": "S310",
+    "name": "Chasmum Issac",
+    "branch": "CSE",
+    "cgpa": 6.54,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S311",
+    "name": "Vasudha Chhabra",
+    "branch": "ISE",
+    "cgpa": 9.33,
+    "shortlisted_companies": [
+      "C01",
+      "C04",
+      "C06",
+      "C07",
+      "C08",
+      "C35"
+    ]
+  },
+  {
+    "student_id": "S312",
+    "name": "Lakshmi Parmer",
+    "branch": "ME",
+    "cgpa": 8.81,
+    "shortlisted_companies": [
+      "C06",
+      "C07",
+      "C09"
+    ]
+  },
+  {
+    "student_id": "S313",
+    "name": "Chakrika Bains",
+    "branch": "ISE",
+    "cgpa": 7.05,
+    "shortlisted_companies": [
+      "C06",
+      "C07",
+      "C20"
+    ]
+  },
+  {
+    "student_id": "S314",
+    "name": "Anvi Anand",
+    "branch": "CSE",
+    "cgpa": 7.85,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S315",
+    "name": "Watika Mangat",
+    "branch": "ISE",
+    "cgpa": 8.04,
+    "shortlisted_companies": [
+      "C01",
+      "C04",
+      "C17"
+    ]
+  },
+  {
+    "student_id": "S316",
+    "name": "Indira Kanda",
+    "branch": "ECE",
+    "cgpa": 7.83,
+    "shortlisted_companies": [
+      "C06",
+      "C17"
+    ]
+  },
+  {
+    "student_id": "S317",
+    "name": "Zashil Devan",
+    "branch": "ISE",
+    "cgpa": 8.57,
+    "shortlisted_companies": [
+      "C01",
+      "C02",
+      "C03",
+      "C19",
+      "C20"
+    ]
+  },
+  {
+    "student_id": "S318",
+    "name": "Balveer More",
+    "branch": "CIVIL",
+    "cgpa": 8.14,
+    "shortlisted_companies": [
+      "C01",
+      "C03",
+      "C07"
+    ]
+  },
+  {
+    "student_id": "S319",
+    "name": "Bahadurjit Patla",
+    "branch": "ISE",
+    "cgpa": 8.43,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S320",
+    "name": "Gautam Merchant",
+    "branch": "CSE",
+    "cgpa": 9.44,
+    "shortlisted_companies": [
+      "C03",
+      "C05",
+      "C07",
+      "C12"
+    ]
+  },
+  {
+    "student_id": "S321",
+    "name": "Ojasvi Gill",
+    "branch": "ECE",
+    "cgpa": 8.07,
+    "shortlisted_companies": [
+      "C08",
+      "C10"
+    ]
+  },
+  {
+    "student_id": "S322",
+    "name": "Kevin Zacharia",
+    "branch": "EEE",
+    "cgpa": 8.07,
+    "shortlisted_companies": [
+      "C10",
+      "C11"
+    ]
+  },
+  {
+    "student_id": "S323",
+    "name": "Yachana Mahajan",
+    "branch": "CIVIL",
+    "cgpa": 7.69,
+    "shortlisted_companies": [
+      "C04",
+      "C10"
+    ]
+  },
+  {
+    "student_id": "S324",
+    "name": "Aarini Subramaniam",
+    "branch": "ME",
+    "cgpa": 7.19,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S325",
+    "name": "Hamsini Contractor",
+    "branch": "CIVIL",
+    "cgpa": 8.35,
+    "shortlisted_companies": [
+      "C04",
+      "C06",
+      "C11",
+      "C20"
+    ]
+  },
+  {
+    "student_id": "S326",
+    "name": "Faqid Dhaliwal",
+    "branch": "CIVIL",
+    "cgpa": 7.32,
+    "shortlisted_companies": [
+      "C01"
+    ]
+  },
+  {
+    "student_id": "S327",
+    "name": "Mekhala Pau",
+    "branch": "CIVIL",
+    "cgpa": 8.59,
+    "shortlisted_companies": [
+      "C01",
+      "C04",
+      "C08",
+      "C09",
+      "C11",
+      "C16",
+      "C25",
+      "C33",
+      "C35"
+    ]
+  },
+  {
+    "student_id": "S328",
+    "name": "Megha Atwal",
+    "branch": "CSE",
+    "cgpa": 8.12,
+    "shortlisted_companies": [
+      "C03",
+      "C08",
+      "C13",
+      "C19"
+    ]
+  },
+  {
+    "student_id": "S329",
+    "name": "Jatin Sha",
+    "branch": "ME",
+    "cgpa": 8.66,
+    "shortlisted_companies": [
+      "C20",
+      "C23",
+      "C33"
+    ]
+  },
+  {
+    "student_id": "S330",
+    "name": "Adweta Raj",
+    "branch": "ECE",
+    "cgpa": 8.62,
+    "shortlisted_companies": [
+      "C01",
+      "C04",
+      "C07",
+      "C09",
+      "C14",
+      "C17",
+      "C26"
+    ]
+  },
+  {
+    "student_id": "S331",
+    "name": "Hritik Kaur",
+    "branch": "CIVIL",
+    "cgpa": 7.97,
+    "shortlisted_companies": [
+      "C09",
+      "C22"
+    ]
+  },
+  {
+    "student_id": "S332",
+    "name": "Aryan Narang",
+    "branch": "ME",
+    "cgpa": 7.63,
+    "shortlisted_companies": [
+      "C08"
+    ]
+  },
+  {
+    "student_id": "S333",
+    "name": "Dev Shetty",
+    "branch": "CSE",
+    "cgpa": 8.24,
+    "shortlisted_companies": [
+      "C03",
+      "C08",
+      "C13",
+      "C19"
+    ]
+  },
+  {
+    "student_id": "S334",
+    "name": "Nilima Dada",
+    "branch": "EEE",
+    "cgpa": 8.85,
+    "shortlisted_companies": [
+      "C05",
+      "C07",
+      "C10",
+      "C20"
+    ]
+  },
+  {
+    "student_id": "S335",
+    "name": "Chakradev Barad",
+    "branch": "ECE",
+    "cgpa": 6.87,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S336",
+    "name": "Waida D’Alia",
+    "branch": "EEE",
+    "cgpa": 8.21,
+    "shortlisted_companies": [
+      "C03",
+      "C06",
+      "C07",
+      "C12"
+    ]
+  },
+  {
+    "student_id": "S337",
+    "name": "Wahab Yogi",
+    "branch": "EEE",
+    "cgpa": 8.4,
+    "shortlisted_companies": [
+      "C03",
+      "C04",
+      "C16",
+      "C23"
+    ]
+  },
+  {
+    "student_id": "S338",
+    "name": "Lipika Setty",
+    "branch": "ME",
+    "cgpa": 7.13,
+    "shortlisted_companies": [
+      "C06"
+    ]
+  },
+  {
+    "student_id": "S339",
+    "name": "Oni Dubey",
+    "branch": "ECE",
+    "cgpa": 9.45,
+    "shortlisted_companies": [
+      "C06",
+      "C07",
+      "C08",
+      "C09",
+      "C18"
+    ]
+  },
+  {
+    "student_id": "S340",
+    "name": "Hardik Suri",
+    "branch": "ME",
+    "cgpa": 8.16,
+    "shortlisted_companies": [
+      "C07",
+      "C11",
+      "C24"
+    ]
+  },
+  {
+    "student_id": "S341",
+    "name": "Ati Bali",
+    "branch": "EEE",
+    "cgpa": 8.59,
+    "shortlisted_companies": [
+      "C02",
+      "C06",
+      "C13",
+      "C16"
+    ]
+  },
+  {
+    "student_id": "S342",
+    "name": "Teerth Sawhney",
+    "branch": "CIVIL",
+    "cgpa": 7.77,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S343",
+    "name": "Warinder Patil",
+    "branch": "ECE",
+    "cgpa": 8.11,
+    "shortlisted_companies": [
+      "C25"
+    ]
+  },
+  {
+    "student_id": "S344",
+    "name": "Jhalak Parmer",
+    "branch": "CSE",
+    "cgpa": 8.86,
+    "shortlisted_companies": [
+      "C08"
+    ]
+  },
+  {
+    "student_id": "S345",
+    "name": "Mitali Majumdar",
+    "branch": "EEE",
+    "cgpa": 7.42,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S346",
+    "name": "Jason Sha",
+    "branch": "EEE",
+    "cgpa": 7.33,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S347",
+    "name": "Simon Bail",
+    "branch": "CIVIL",
+    "cgpa": 8.05,
+    "shortlisted_companies": [
+      "C08",
+      "C10",
+      "C22"
+    ]
+  },
+  {
+    "student_id": "S348",
+    "name": "Gauri Kohli",
+    "branch": "CSE",
+    "cgpa": 7.65,
+    "shortlisted_companies": [
+      "C03",
+      "C10"
+    ]
+  },
+  {
+    "student_id": "S349",
+    "name": "Samesh Biswas",
+    "branch": "ECE",
+    "cgpa": 7.89,
+    "shortlisted_companies": [
+      "C09"
+    ]
+  },
+  {
+    "student_id": "S350",
+    "name": "Tarak Kaul",
+    "branch": "ISE",
+    "cgpa": 7.14,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S351",
+    "name": "Manbir Agate",
+    "branch": "ECE",
+    "cgpa": 7.6,
+    "shortlisted_companies": [
+      "C06"
+    ]
+  },
+  {
+    "student_id": "S352",
+    "name": "Maanav De",
+    "branch": "ME",
+    "cgpa": 7.57,
+    "shortlisted_companies": [
+      "C07"
+    ]
+  },
+  {
+    "student_id": "S353",
+    "name": "Owen Choudhary",
+    "branch": "ECE",
+    "cgpa": 8.38,
+    "shortlisted_companies": [
+      "C01",
+      "C05",
+      "C09",
+      "C22"
+    ]
+  },
+  {
+    "student_id": "S354",
+    "name": "Karan Aurora",
+    "branch": "ME",
+    "cgpa": 8.02,
+    "shortlisted_companies": [
+      "C02",
+      "C24",
+      "C35"
+    ]
+  },
+  {
+    "student_id": "S355",
+    "name": "Wazir Naik",
+    "branch": "CSE",
+    "cgpa": 9.32,
+    "shortlisted_companies": [
+      "C01",
+      "C03",
+      "C05",
+      "C09",
+      "C27"
+    ]
+  },
+  {
+    "student_id": "S356",
+    "name": "Owen Lanka",
+    "branch": "EEE",
+    "cgpa": 7.32,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S357",
+    "name": "Jonathan Sama",
+    "branch": "ISE",
+    "cgpa": 7.88,
+    "shortlisted_companies": [
+      "C03",
+      "C06"
+    ]
+  },
+  {
+    "student_id": "S358",
+    "name": "Devansh Soni",
+    "branch": "CIVIL",
+    "cgpa": 8.35,
+    "shortlisted_companies": [
+      "C09",
+      "C11",
+      "C24",
+      "C31"
+    ]
+  },
+  {
+    "student_id": "S359",
+    "name": "Janaki Varghese",
+    "branch": "EEE",
+    "cgpa": 8.41,
+    "shortlisted_companies": [
+      "C11",
+      "C20"
+    ]
+  },
+  {
+    "student_id": "S360",
+    "name": "Siya Thakur",
+    "branch": "CSE",
+    "cgpa": 8.65,
+    "shortlisted_companies": [
+      "C07",
+      "C08",
+      "C13",
+      "C18"
+    ]
+  },
+  {
+    "student_id": "S361",
+    "name": "Caleb Verma",
+    "branch": "EEE",
+    "cgpa": 7.46,
+    "shortlisted_companies": [
+      "C10"
+    ]
+  },
+  {
+    "student_id": "S362",
+    "name": "Tara Balasubramanian",
+    "branch": "ECE",
+    "cgpa": 8.35,
+    "shortlisted_companies": [
+      "C01",
+      "C02",
+      "C04",
+      "C05",
+      "C12",
+      "C21"
+    ]
+  },
+  {
+    "student_id": "S363",
+    "name": "Varenya Ratti",
+    "branch": "ECE",
+    "cgpa": 8.28,
+    "shortlisted_companies": [
+      "C01",
+      "C05"
+    ]
+  },
+  {
+    "student_id": "S364",
+    "name": "Hritik Swaminathan",
+    "branch": "ME",
+    "cgpa": 7.85,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S365",
+    "name": "Ethan Buch",
+    "branch": "CIVIL",
+    "cgpa": 7.57,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S366",
+    "name": "Manbir Bhatti",
+    "branch": "ECE",
+    "cgpa": 8.01,
+    "shortlisted_companies": [
+      "C02",
+      "C03",
+      "C14"
+    ]
+  },
+  {
+    "student_id": "S367",
+    "name": "Anvi Nair",
+    "branch": "ECE",
+    "cgpa": 8.38,
+    "shortlisted_companies": [
+      "C03",
+      "C21"
+    ]
+  },
+  {
+    "student_id": "S368",
+    "name": "Chaitaly Setty",
+    "branch": "ISE",
+    "cgpa": 7.49,
+    "shortlisted_companies": [
+      "C04"
+    ]
+  },
+  {
+    "student_id": "S369",
+    "name": "Hardik Contractor",
+    "branch": "ISE",
+    "cgpa": 6.93,
+    "shortlisted_companies": [
+      "C01",
+      "C07"
+    ]
+  },
+  {
+    "student_id": "S370",
+    "name": "Qushi Seth",
+    "branch": "CIVIL",
+    "cgpa": 7.51,
+    "shortlisted_companies": [
+      "C02",
+      "C04",
+      "C06"
+    ]
+  },
+  {
+    "student_id": "S371",
+    "name": "Odika Nori",
+    "branch": "CIVIL",
+    "cgpa": 7.98,
+    "shortlisted_companies": [
+      "C31"
+    ]
+  },
+  {
+    "student_id": "S372",
+    "name": "Mohini Sagar",
+    "branch": "ISE",
+    "cgpa": 7.15,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S373",
+    "name": "Dhriti Sane",
+    "branch": "ECE",
+    "cgpa": 8.48,
+    "shortlisted_companies": [
+      "C03"
+    ]
+  },
+  {
+    "student_id": "S374",
+    "name": "Aadhya Prasad",
+    "branch": "ME",
+    "cgpa": 8.44,
+    "shortlisted_companies": [
+      "C03"
+    ]
+  },
+  {
+    "student_id": "S375",
+    "name": "Urvi Bhavsar",
+    "branch": "CSE",
+    "cgpa": 8.12,
+    "shortlisted_companies": [
+      "C07"
+    ]
+  },
+  {
+    "student_id": "S376",
+    "name": "Frederick Chander",
+    "branch": "ECE",
+    "cgpa": 8.79,
+    "shortlisted_companies": [
+      "C03",
+      "C07",
+      "C22",
+      "C27"
+    ]
+  },
+  {
+    "student_id": "S377",
+    "name": "Gopal Pradhan",
+    "branch": "ISE",
+    "cgpa": 7.28,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S378",
+    "name": "Darpan Narayan",
+    "branch": "CIVIL",
+    "cgpa": 7.48,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S379",
+    "name": "Nirja Pandya",
+    "branch": "ECE",
+    "cgpa": 7.98,
+    "shortlisted_companies": [
+      "C09",
+      "C14"
+    ]
+  },
+  {
+    "student_id": "S380",
+    "name": "Charan Mani",
+    "branch": "CSE",
+    "cgpa": 6.57,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S381",
+    "name": "Indira Chawla",
+    "branch": "CIVIL",
+    "cgpa": 8.02,
+    "shortlisted_companies": [
+      "C03",
+      "C29"
+    ]
+  },
+  {
+    "student_id": "S382",
+    "name": "Mohammed Subramaniam",
+    "branch": "CIVIL",
+    "cgpa": 9.3,
+    "shortlisted_companies": [
+      "C05",
+      "C08",
+      "C09",
+      "C10",
+      "C20",
+      "C25",
+      "C29",
+      "C31"
+    ]
+  },
+  {
+    "student_id": "S383",
+    "name": "Hritik Palla",
+    "branch": "EEE",
+    "cgpa": 8.92,
+    "shortlisted_companies": [
+      "C08",
+      "C20",
+      "C29"
+    ]
+  },
+  {
+    "student_id": "S384",
+    "name": "Ishwar Mallick",
+    "branch": "CSE",
+    "cgpa": 6.86,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S385",
+    "name": "Pushti Bal",
+    "branch": "EEE",
+    "cgpa": 8.06,
+    "shortlisted_companies": [
+      "C02",
+      "C06",
+      "C07",
+      "C08"
+    ]
+  },
+  {
+    "student_id": "S386",
+    "name": "Ayush Gole",
+    "branch": "ECE",
+    "cgpa": 7.86,
+    "shortlisted_companies": [
+      "C07",
+      "C15"
+    ]
+  },
+  {
+    "student_id": "S387",
+    "name": "Dayamai Nori",
+    "branch": "CSE",
+    "cgpa": 7.15,
+    "shortlisted_companies": [
+      "C04"
+    ]
+  },
+  {
+    "student_id": "S388",
+    "name": "Abeer Golla",
+    "branch": "EEE",
+    "cgpa": 7.35,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S389",
+    "name": "Nandini Boase",
+    "branch": "CSE",
+    "cgpa": 6.91,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S390",
+    "name": "Azaan Chand",
+    "branch": "CSE",
+    "cgpa": 7.7,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S391",
+    "name": "Krisha Saini",
+    "branch": "CIVIL",
+    "cgpa": 8.07,
+    "shortlisted_companies": [
+      "C06"
+    ]
+  },
+  {
+    "student_id": "S392",
+    "name": "Harita Dugar",
+    "branch": "ISE",
+    "cgpa": 6.62,
+    "shortlisted_companies": [
+      "C10"
+    ]
+  },
+  {
+    "student_id": "S393",
+    "name": "Devika Nair",
+    "branch": "ECE",
+    "cgpa": 8.71,
+    "shortlisted_companies": [
+      "C08",
+      "C10"
+    ]
+  },
+  {
+    "student_id": "S394",
+    "name": "Charles Dugal",
+    "branch": "ISE",
+    "cgpa": 6.78,
+    "shortlisted_companies": [
+      "C01",
+      "C06",
+      "C07",
+      "C10"
+    ]
+  },
+  {
+    "student_id": "S395",
+    "name": "Chandran Bumb",
+    "branch": "EEE",
+    "cgpa": 6.92,
+    "shortlisted_companies": [
+      "C06"
+    ]
+  },
+  {
+    "student_id": "S396",
+    "name": "Saanvi Samra",
+    "branch": "ME",
+    "cgpa": 8.14,
+    "shortlisted_companies": [
+      "C04",
+      "C05",
+      "C10",
+      "C33"
+    ]
+  },
+  {
+    "student_id": "S397",
+    "name": "Riya Sachdeva",
+    "branch": "ME",
+    "cgpa": 7.27,
+    "shortlisted_companies": [
+      "C02"
+    ]
+  },
+  {
+    "student_id": "S398",
+    "name": "Tanveer Vala",
+    "branch": "EEE",
+    "cgpa": 7.65,
+    "shortlisted_companies": [
+      "C08"
+    ]
+  },
+  {
+    "student_id": "S399",
+    "name": "Hemani Sani",
+    "branch": "ME",
+    "cgpa": 7.46,
+    "shortlisted_companies": [
+      "C08",
+      "C10"
+    ]
+  },
+  {
+    "student_id": "S400",
+    "name": "Bhanumati Sur",
+    "branch": "ECE",
+    "cgpa": 9.7,
+    "shortlisted_companies": [
+      "C03",
+      "C06",
+      "C07",
+      "C10",
+      "C21",
+      "C24",
+      "C28",
+      "C31"
+    ]
+  },
+  {
+    "student_id": "S401",
+    "name": "Chakradev Kannan",
+    "branch": "CSE",
+    "cgpa": 8.05,
+    "shortlisted_companies": [
+      "C07",
+      "C14"
+    ]
+  },
+  {
+    "student_id": "S402",
+    "name": "Christopher Amble",
+    "branch": "CIVIL",
+    "cgpa": 8.15,
+    "shortlisted_companies": [
+      "C11",
+      "C25",
+      "C31"
+    ]
+  },
+  {
+    "student_id": "S403",
+    "name": "Charvi Kakar",
+    "branch": "ISE",
+    "cgpa": 6.85,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S404",
+    "name": "Aadhya Mann",
+    "branch": "ECE",
+    "cgpa": 8.18,
+    "shortlisted_companies": [
+      "C09",
+      "C10",
+      "C22",
+      "C31"
+    ]
+  },
+  {
+    "student_id": "S405",
+    "name": "Jagdish Amble",
+    "branch": "ISE",
+    "cgpa": 8.27,
+    "shortlisted_companies": [
+      "C02",
+      "C24"
+    ]
+  },
+  {
+    "student_id": "S406",
+    "name": "Qushi Gill",
+    "branch": "ME",
+    "cgpa": 7.31,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S407",
+    "name": "Lajita Walia",
+    "branch": "CSE",
+    "cgpa": 6.74,
+    "shortlisted_companies": [
+      "C01"
+    ]
+  },
+  {
+    "student_id": "S408",
+    "name": "Xiti Pandya",
+    "branch": "CIVIL",
+    "cgpa": 7.72,
+    "shortlisted_companies": [
+      "C02",
+      "C07",
+      "C33"
+    ]
+  },
+  {
+    "student_id": "S409",
+    "name": "Mekhala Basak",
+    "branch": "ECE",
+    "cgpa": 8.11,
+    "shortlisted_companies": [
+      "C09",
+      "C28"
+    ]
+  },
+  {
+    "student_id": "S410",
+    "name": "Anirudh Sharaf",
+    "branch": "ECE",
+    "cgpa": 6.48,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S411",
+    "name": "Dhriti Sanghvi",
+    "branch": "CIVIL",
+    "cgpa": 8.39,
+    "shortlisted_companies": [
+      "C08",
+      "C11"
+    ]
+  },
+  {
+    "student_id": "S412",
+    "name": "Omisha Mann",
+    "branch": "CSE",
+    "cgpa": 8.89,
+    "shortlisted_companies": [
+      "C01",
+      "C03",
+      "C05",
+      "C09",
+      "C10",
+      "C14"
+    ]
+  },
+  {
+    "student_id": "S413",
+    "name": "Nidhi Bail",
+    "branch": "ECE",
+    "cgpa": 8.34,
+    "shortlisted_companies": [
+      "C01",
+      "C08",
+      "C12",
+      "C18"
+    ]
+  },
+  {
+    "student_id": "S414",
+    "name": "Onveer Sharma",
+    "branch": "CIVIL",
+    "cgpa": 8.63,
+    "shortlisted_companies": [
+      "C03",
+      "C05",
+      "C21"
+    ]
+  },
+  {
+    "student_id": "S415",
+    "name": "Gaurang Sarkar",
+    "branch": "ISE",
+    "cgpa": 8.1,
+    "shortlisted_companies": [
+      "C20",
+      "C33"
+    ]
+  },
+  {
+    "student_id": "S416",
+    "name": "Yagnesh Sarin",
+    "branch": "ME",
+    "cgpa": 7.75,
+    "shortlisted_companies": [
+      "C06"
+    ]
+  },
+  {
+    "student_id": "S417",
+    "name": "Farhan Randhawa",
+    "branch": "ISE",
+    "cgpa": 7.27,
+    "shortlisted_companies": [
+      "C04"
+    ]
+  },
+  {
+    "student_id": "S418",
+    "name": "Harinakshi Kant",
+    "branch": "ISE",
+    "cgpa": 9.1,
+    "shortlisted_companies": [
+      "C02",
+      "C03",
+      "C04",
+      "C05",
+      "C17",
+      "C26",
+      "C32",
+      "C34"
+    ]
+  },
+  {
+    "student_id": "S419",
+    "name": "Om Bose",
+    "branch": "ISE",
+    "cgpa": 6.72,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S420",
+    "name": "Yashvi Hari",
+    "branch": "ME",
+    "cgpa": 8.65,
+    "shortlisted_companies": [
+      "C02",
+      "C10",
+      "C15",
+      "C24"
+    ]
+  },
+  {
+    "student_id": "S421",
+    "name": "Indali Divan",
+    "branch": "ME",
+    "cgpa": 8.51,
+    "shortlisted_companies": [
+      "C03",
+      "C07",
+      "C15"
+    ]
+  },
+  {
+    "student_id": "S422",
+    "name": "Harshil Dhingra",
+    "branch": "EEE",
+    "cgpa": 9.17,
+    "shortlisted_companies": [
+      "C04",
+      "C05",
+      "C08",
+      "C09",
+      "C14",
+      "C20",
+      "C27"
+    ]
+  },
+  {
+    "student_id": "S423",
+    "name": "Rudra Ghose",
+    "branch": "CIVIL",
+    "cgpa": 6.95,
+    "shortlisted_companies": [
+      "C10"
+    ]
+  },
+  {
+    "student_id": "S424",
+    "name": "Faqid Goel",
+    "branch": "EEE",
+    "cgpa": 7.48,
+    "shortlisted_companies": [
+      "C04"
+    ]
+  },
+  {
+    "student_id": "S425",
+    "name": "Ucchal Sen",
+    "branch": "ME",
+    "cgpa": 9.29,
+    "shortlisted_companies": [
+      "C10",
+      "C12",
+      "C34"
+    ]
+  },
+  {
+    "student_id": "S426",
+    "name": "Diya Dora",
+    "branch": "EEE",
+    "cgpa": 7.99,
+    "shortlisted_companies": [
+      "C05",
+      "C07",
+      "C11",
+      "C29"
+    ]
+  },
+  {
+    "student_id": "S427",
+    "name": "Ekansh Singh",
+    "branch": "CSE",
+    "cgpa": 6.76,
+    "shortlisted_companies": [
+      "C01",
+      "C09"
+    ]
+  },
+  {
+    "student_id": "S428",
+    "name": "Chavvi Maharaj",
+    "branch": "CIVIL",
+    "cgpa": 9.01,
+    "shortlisted_companies": [
+      "C02",
+      "C04",
+      "C08",
+      "C22",
+      "C25"
+    ]
+  },
+  {
+    "student_id": "S429",
+    "name": "Indira Tripathi",
+    "branch": "ECE",
+    "cgpa": 7.52,
+    "shortlisted_companies": [
+      "C05",
+      "C07"
+    ]
+  },
+  {
+    "student_id": "S430",
+    "name": "Dayita Shenoy",
+    "branch": "ISE",
+    "cgpa": 6.43,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S431",
+    "name": "Baljiwan Bhandari",
+    "branch": "ME",
+    "cgpa": 9.42,
+    "shortlisted_companies": [
+      "C05",
+      "C08",
+      "C18",
+      "C20"
+    ]
+  },
+  {
+    "student_id": "S432",
+    "name": "Bhavini Bose",
+    "branch": "CSE",
+    "cgpa": 8.09,
+    "shortlisted_companies": [
+      "C04",
+      "C06",
+      "C07",
+      "C13"
+    ]
+  },
+  {
+    "student_id": "S433",
+    "name": "Yashica Rajagopalan",
+    "branch": "CIVIL",
+    "cgpa": 9.94,
+    "shortlisted_companies": [
+      "C04",
+      "C08",
+      "C11",
+      "C22"
+    ]
+  },
+  {
+    "student_id": "S434",
+    "name": "Benjamin Sengupta",
+    "branch": "ME",
+    "cgpa": 8.75,
+    "shortlisted_companies": [
+      "C10",
+      "C23",
+      "C24"
+    ]
+  },
+  {
+    "student_id": "S435",
+    "name": "Ekanta Soni",
+    "branch": "ISE",
+    "cgpa": 6.54,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S436",
+    "name": "David Seshadri",
+    "branch": "CIVIL",
+    "cgpa": 7.84,
+    "shortlisted_companies": [
+      "C06"
+    ]
+  },
+  {
+    "student_id": "S437",
+    "name": "Hemal Chad",
+    "branch": "ECE",
+    "cgpa": 7.78,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S438",
+    "name": "Balveer Kota",
+    "branch": "ME",
+    "cgpa": 7.14,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S439",
+    "name": "Reva Viswanathan",
+    "branch": "EEE",
+    "cgpa": 7.77,
+    "shortlisted_companies": [
+      "C04",
+      "C14"
+    ]
+  },
+  {
+    "student_id": "S440",
+    "name": "Januja Pradhan",
+    "branch": "EEE",
+    "cgpa": 9.48,
+    "shortlisted_companies": [
+      "C09",
+      "C13",
+      "C19"
+    ]
+  },
+  {
+    "student_id": "S441",
+    "name": "Lila Rege",
+    "branch": "ECE",
+    "cgpa": 7.58,
+    "shortlisted_companies": [
+      "C06",
+      "C07"
+    ]
+  },
+  {
+    "student_id": "S442",
+    "name": "Charles Natt",
+    "branch": "CSE",
+    "cgpa": 7.52,
+    "shortlisted_companies": [
+      "C10"
+    ]
+  },
+  {
+    "student_id": "S443",
+    "name": "Forum Chandra",
+    "branch": "ECE",
+    "cgpa": 8.88,
+    "shortlisted_companies": [
+      "C07",
+      "C08",
+      "C24"
+    ]
+  },
+  {
+    "student_id": "S444",
+    "name": "Bhanumati Krishnan",
+    "branch": "EEE",
+    "cgpa": 7.72,
+    "shortlisted_companies": [
+      "C02",
+      "C05"
+    ]
+  },
+  {
+    "student_id": "S445",
+    "name": "Gauri Bumb",
+    "branch": "EEE",
+    "cgpa": 7.44,
+    "shortlisted_companies": [
+      "C06"
+    ]
+  },
+  {
+    "student_id": "S446",
+    "name": "Inaya Mukherjee",
+    "branch": "ME",
+    "cgpa": 8.72,
+    "shortlisted_companies": [
+      "C02",
+      "C06",
+      "C08",
+      "C10",
+      "C11",
+      "C12",
+      "C15",
+      "C18",
+      "C20"
+    ]
+  },
+  {
+    "student_id": "S447",
+    "name": "Kai Chad",
+    "branch": "CSE",
+    "cgpa": 6.51,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S448",
+    "name": "Krisha Narasimhan",
+    "branch": "ECE",
+    "cgpa": 7.5,
+    "shortlisted_companies": [
+      "C08",
+      "C09"
+    ]
+  },
+  {
+    "student_id": "S449",
+    "name": "Girik Sampath",
+    "branch": "EEE",
+    "cgpa": 6.91,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S450",
+    "name": "Andrew Patil",
+    "branch": "CSE",
+    "cgpa": 8.91,
+    "shortlisted_companies": [
+      "C01",
+      "C02",
+      "C03",
+      "C07",
+      "C10"
+    ]
+  },
+  {
+    "student_id": "S451",
+    "name": "Pranit Kala",
+    "branch": "ME",
+    "cgpa": 8.26,
+    "shortlisted_companies": [
+      "C01",
+      "C29"
+    ]
+  },
+  {
+    "student_id": "S452",
+    "name": "Vedika Handa",
+    "branch": "CSE",
+    "cgpa": 7.82,
+    "shortlisted_companies": [
+      "C08"
+    ]
+  },
+  {
+    "student_id": "S453",
+    "name": "Laksh Dubey",
+    "branch": "ECE",
+    "cgpa": 7.16,
+    "shortlisted_companies": [
+      "C07"
+    ]
+  },
+  {
+    "student_id": "S454",
+    "name": "Chakrika Chaudhuri",
+    "branch": "EEE",
+    "cgpa": 8.18,
+    "shortlisted_companies": [
+      "C06",
+      "C07",
+      "C08",
+      "C10",
+      "C11"
+    ]
+  },
+  {
+    "student_id": "S455",
+    "name": "Gayathri Deep",
+    "branch": "CSE",
+    "cgpa": 8.18,
+    "shortlisted_companies": [
+      "C02",
+      "C08"
+    ]
+  },
+  {
+    "student_id": "S456",
+    "name": "Mitesh Gaba",
+    "branch": "ME",
+    "cgpa": 7.21,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S457",
+    "name": "Noah Sarma",
+    "branch": "ECE",
+    "cgpa": 6.97,
+    "shortlisted_companies": [
+      "C04"
+    ]
+  },
+  {
+    "student_id": "S458",
+    "name": "Nirja Patla",
+    "branch": "CIVIL",
+    "cgpa": 7.78,
+    "shortlisted_companies": [
+      "C01",
+      "C05",
+      "C08",
+      "C25"
+    ]
+  },
+  {
+    "student_id": "S459",
+    "name": "Sachi Mane",
+    "branch": "CSE",
+    "cgpa": 7.87,
+    "shortlisted_companies": [
+      "C09",
+      "C18"
+    ]
+  },
+  {
+    "student_id": "S460",
+    "name": "Vivaan Walla",
+    "branch": "ME",
+    "cgpa": 9.51,
+    "shortlisted_companies": [
+      "C03",
+      "C18"
+    ]
+  },
+  {
+    "student_id": "S461",
+    "name": "Dayamai Singh",
+    "branch": "CIVIL",
+    "cgpa": 8.67,
+    "shortlisted_companies": [
+      "C03",
+      "C08",
+      "C16",
+      "C27",
+      "C29"
+    ]
+  },
+  {
+    "student_id": "S462",
+    "name": "Jhalak Sastry",
+    "branch": "ME",
+    "cgpa": 7.07,
+    "shortlisted_companies": [
+      "C07"
+    ]
+  },
+  {
+    "student_id": "S463",
+    "name": "Baghyawati Raja",
+    "branch": "EEE",
+    "cgpa": 6.31,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S464",
+    "name": "Neel Iyengar",
+    "branch": "CSE",
+    "cgpa": 6.82,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S465",
+    "name": "Zashil Ben",
+    "branch": "CSE",
+    "cgpa": 7.82,
+    "shortlisted_companies": [
+      "C01",
+      "C06",
+      "C12"
+    ]
+  },
+  {
+    "student_id": "S466",
+    "name": "Kamya Chauhan",
+    "branch": "ISE",
+    "cgpa": 8.24,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S467",
+    "name": "Bhavani Chacko",
+    "branch": "CIVIL",
+    "cgpa": 7.9,
+    "shortlisted_companies": [
+      "C02"
+    ]
+  },
+  {
+    "student_id": "S468",
+    "name": "Anjali Sengupta",
+    "branch": "CIVIL",
+    "cgpa": 7.45,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S469",
+    "name": "Rajeshri Chand",
+    "branch": "EEE",
+    "cgpa": 7.4,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S470",
+    "name": "Shravya Palla",
+    "branch": "ISE",
+    "cgpa": 9.58,
+    "shortlisted_companies": [
+      "C01",
+      "C04",
+      "C07",
+      "C08",
+      "C09",
+      "C21",
+      "C24"
+    ]
+  },
+  {
+    "student_id": "S471",
+    "name": "Oeshi Bera",
+    "branch": "ISE",
+    "cgpa": 7.81,
+    "shortlisted_companies": [
+      "C04"
+    ]
+  },
+  {
+    "student_id": "S472",
+    "name": "Yadavi Prakash",
+    "branch": "ME",
+    "cgpa": 7.66,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S473",
+    "name": "Libni Bumb",
+    "branch": "ISE",
+    "cgpa": 7.92,
+    "shortlisted_companies": [
+      "C04",
+      "C20"
+    ]
+  },
+  {
+    "student_id": "S474",
+    "name": "Udarsh Bala",
+    "branch": "ECE",
+    "cgpa": 8.91,
+    "shortlisted_companies": [
+      "C02",
+      "C10",
+      "C15",
+      "C21"
+    ]
+  },
+  {
+    "student_id": "S475",
+    "name": "Hardik Nayak",
+    "branch": "EEE",
+    "cgpa": 8.59,
+    "shortlisted_companies": [
+      "C03",
+      "C08"
+    ]
+  },
+  {
+    "student_id": "S476",
+    "name": "Laksh Barad",
+    "branch": "ME",
+    "cgpa": 7.56,
+    "shortlisted_companies": [
+      "C06"
+    ]
+  },
+  {
+    "student_id": "S477",
+    "name": "Urmi Dewan",
+    "branch": "CSE",
+    "cgpa": 7.39,
+    "shortlisted_companies": [
+      "C02",
+      "C06",
+      "C13"
+    ]
+  },
+  {
+    "student_id": "S478",
+    "name": "Saumya Ahluwalia",
+    "branch": "ECE",
+    "cgpa": 7.43,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S479",
+    "name": "Anirudh Kunda",
+    "branch": "ME",
+    "cgpa": 8.8,
+    "shortlisted_companies": [
+      "C01",
+      "C08",
+      "C15",
+      "C33"
+    ]
+  },
+  {
+    "student_id": "S480",
+    "name": "Mason Wable",
+    "branch": "EEE",
+    "cgpa": 9.9,
+    "shortlisted_companies": [
+      "C02",
+      "C03",
+      "C09",
+      "C11",
+      "C20",
+      "C30"
+    ]
+  },
+  {
+    "student_id": "S481",
+    "name": "Indrajit Mani",
+    "branch": "EEE",
+    "cgpa": 8.91,
+    "shortlisted_companies": [
+      "C02",
+      "C10",
+      "C16",
+      "C22",
+      "C23"
+    ]
+  },
+  {
+    "student_id": "S482",
+    "name": "Charvi Dara",
+    "branch": "ECE",
+    "cgpa": 7.98,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S483",
+    "name": "William Saini",
+    "branch": "ME",
+    "cgpa": 7.55,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S484",
+    "name": "Dev Choudhry",
+    "branch": "ECE",
+    "cgpa": 7.65,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S485",
+    "name": "Amol Varma",
+    "branch": "CIVIL",
+    "cgpa": 8.93,
+    "shortlisted_companies": [
+      "C06",
+      "C09",
+      "C24"
+    ]
+  },
+  {
+    "student_id": "S486",
+    "name": "Maanas Manne",
+    "branch": "EEE",
+    "cgpa": 7.31,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S487",
+    "name": "Aarav Pandit",
+    "branch": "EEE",
+    "cgpa": 7.3,
+    "shortlisted_companies": [
+      "C05"
+    ]
+  },
+  {
+    "student_id": "S488",
+    "name": "Omaja Grover",
+    "branch": "CIVIL",
+    "cgpa": 6.56,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S489",
+    "name": "Jalsa Bir",
+    "branch": "EEE",
+    "cgpa": 7.85,
+    "shortlisted_companies": [
+      "C01",
+      "C16"
+    ]
+  },
+  {
+    "student_id": "S490",
+    "name": "Madhavi Singhal",
+    "branch": "CIVIL",
+    "cgpa": 7.67,
+    "shortlisted_companies": [
+      "C33"
+    ]
+  },
+  {
+    "student_id": "S491",
+    "name": "Lila Prakash",
+    "branch": "CIVIL",
+    "cgpa": 8.65,
+    "shortlisted_companies": [
+      "C02",
+      "C08",
+      "C10",
+      "C25"
+    ]
+  },
+  {
+    "student_id": "S492",
+    "name": "Amol Parikh",
+    "branch": "EEE",
+    "cgpa": 9.59,
+    "shortlisted_companies": [
+      "C01",
+      "C04",
+      "C13",
+      "C23",
+      "C27"
+    ]
+  },
+  {
+    "student_id": "S493",
+    "name": "Hemani Khosla",
+    "branch": "ISE",
+    "cgpa": 9.44,
+    "shortlisted_companies": [
+      "C05",
+      "C07",
+      "C08",
+      "C19",
+      "C20",
+      "C26",
+      "C33"
+    ]
+  },
+  {
+    "student_id": "S494",
+    "name": "Gaurangi Deol",
+    "branch": "ME",
+    "cgpa": 7.91,
+    "shortlisted_companies": [
+      "C02",
+      "C09",
+      "C20"
+    ]
+  },
+  {
+    "student_id": "S495",
+    "name": "Indira Nigam",
+    "branch": "CSE",
+    "cgpa": 7.55,
+    "shortlisted_companies": [
+      "C06",
+      "C13"
+    ]
+  },
+  {
+    "student_id": "S496",
+    "name": "Ucchal Srinivas",
+    "branch": "EEE",
+    "cgpa": 8.95,
+    "shortlisted_companies": [
+      "C01",
+      "C08",
+      "C19",
+      "C22",
+      "C23",
+      "C27",
+      "C30"
+    ]
+  },
+  {
+    "student_id": "S497",
+    "name": "Krishna Bhatnagar",
+    "branch": "EEE",
+    "cgpa": 6.85,
+    "shortlisted_companies": [
+      "C20"
+    ]
+  },
+  {
+    "student_id": "S498",
+    "name": "Balhaar Memon",
+    "branch": "ISE",
+    "cgpa": 6.33,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S499",
+    "name": "Caleb Iyengar",
+    "branch": "CIVIL",
+    "cgpa": 7.72,
+    "shortlisted_companies": [
+      "C01"
+    ]
+  },
+  {
+    "student_id": "S500",
+    "name": "Diya Mukherjee",
+    "branch": "CSE",
+    "cgpa": 9.49,
+    "shortlisted_companies": [
+      "C03",
+      "C05",
+      "C06",
+      "C08",
+      "C10"
+    ]
+  },
+  {
+    "student_id": "S501",
+    "name": "Urvashi Kulkarni",
+    "branch": "ECE",
+    "cgpa": 7.84,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S502",
+    "name": "Rayaan Mangal",
+    "branch": "CIVIL",
+    "cgpa": 7.56,
+    "shortlisted_companies": [
+      "C03"
+    ]
+  },
+  {
+    "student_id": "S503",
+    "name": "Champak Narula",
+    "branch": "CSE",
+    "cgpa": 7.69,
+    "shortlisted_companies": [
+      "C07"
+    ]
+  },
+  {
+    "student_id": "S504",
+    "name": "Jeet Pillai",
+    "branch": "CIVIL",
+    "cgpa": 8.86,
+    "shortlisted_companies": [
+      "C03",
+      "C04",
+      "C08",
+      "C09"
+    ]
+  },
+  {
+    "student_id": "S505",
+    "name": "Mugdha Sarraf",
+    "branch": "EEE",
+    "cgpa": 8.89,
+    "shortlisted_companies": [
+      "C07",
+      "C13",
+      "C14"
+    ]
+  },
+  {
+    "student_id": "S506",
+    "name": "Harinakshi Grover",
+    "branch": "CIVIL",
+    "cgpa": 9.36,
+    "shortlisted_companies": [
+      "C03",
+      "C05",
+      "C10",
+      "C11",
+      "C25",
+      "C34",
+      "C35"
+    ]
+  },
+  {
+    "student_id": "S507",
+    "name": "Widisha Pillai",
+    "branch": "EEE",
+    "cgpa": 8.43,
+    "shortlisted_companies": [
+      "C07",
+      "C11"
+    ]
+  },
+  {
+    "student_id": "S508",
+    "name": "Fitan Samra",
+    "branch": "CSE",
+    "cgpa": 8.94,
+    "shortlisted_companies": [
+      "C01",
+      "C02",
+      "C04",
+      "C13",
+      "C14"
+    ]
+  },
+  {
+    "student_id": "S509",
+    "name": "Qushi Gole",
+    "branch": "ISE",
+    "cgpa": 8.17,
+    "shortlisted_companies": [
+      "C03",
+      "C07"
+    ]
+  },
+  {
+    "student_id": "S510",
+    "name": "Ekani Chauhan",
+    "branch": "ECE",
+    "cgpa": 8.2,
+    "shortlisted_companies": [
+      "C01",
+      "C15",
+      "C17",
+      "C25"
+    ]
+  },
+  {
+    "student_id": "S511",
+    "name": "Falak Merchant",
+    "branch": "CIVIL",
+    "cgpa": 9.85,
+    "shortlisted_companies": [
+      "C03",
+      "C04",
+      "C05",
+      "C06",
+      "C09",
+      "C16",
+      "C24",
+      "C25",
+      "C34"
+    ]
+  },
+  {
+    "student_id": "S512",
+    "name": "Sanaya Sandhu",
+    "branch": "CSE",
+    "cgpa": 6.81,
+    "shortlisted_companies": [
+      "C06"
+    ]
+  },
+  {
+    "student_id": "S513",
+    "name": "Sachi Panchal",
+    "branch": "CIVIL",
+    "cgpa": 8.55,
+    "shortlisted_companies": [
+      "C03",
+      "C07",
+      "C08",
+      "C09"
+    ]
+  },
+  {
+    "student_id": "S514",
+    "name": "Brijesh Pandit",
+    "branch": "EEE",
+    "cgpa": 8.94,
+    "shortlisted_companies": [
+      "C04"
+    ]
+  },
+  {
+    "student_id": "S515",
+    "name": "Anvi Bhandari",
+    "branch": "ECE",
+    "cgpa": 7.09,
+    "shortlisted_companies": [
+      "C07"
+    ]
+  },
+  {
+    "student_id": "S516",
+    "name": "Nidra Patla",
+    "branch": "CSE",
+    "cgpa": 9.08,
+    "shortlisted_companies": [
+      "C02",
+      "C04",
+      "C08",
+      "C09",
+      "C19",
+      "C27"
+    ]
+  },
+  {
+    "student_id": "S517",
+    "name": "Azaan Dhar",
+    "branch": "CSE",
+    "cgpa": 7.53,
+    "shortlisted_companies": [
+      "C07"
+    ]
+  },
+  {
+    "student_id": "S518",
+    "name": "Bakhshi Date",
+    "branch": "ECE",
+    "cgpa": 7.45,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S519",
+    "name": "Warinder Peri",
+    "branch": "ISE",
+    "cgpa": 7.76,
+    "shortlisted_companies": [
+      "C09"
+    ]
+  },
+  {
+    "student_id": "S520",
+    "name": "Leela Bali",
+    "branch": "ME",
+    "cgpa": 7.97,
+    "shortlisted_companies": [
+      "C08",
+      "C09",
+      "C28"
+    ]
+  },
+  {
+    "student_id": "S521",
+    "name": "Shivani Prabhakar",
+    "branch": "ISE",
+    "cgpa": 8.33,
+    "shortlisted_companies": [
+      "C02",
+      "C09"
+    ]
+  },
+  {
+    "student_id": "S522",
+    "name": "Sachi Bose",
+    "branch": "CSE",
+    "cgpa": 7.11,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S523",
+    "name": "Jeevika Rao",
+    "branch": "EEE",
+    "cgpa": 8.15,
+    "shortlisted_companies": [
+      "C02"
+    ]
+  },
+  {
+    "student_id": "S524",
+    "name": "Arya Krish",
+    "branch": "ISE",
+    "cgpa": 8.17,
+    "shortlisted_companies": [
+      "C03",
+      "C04"
+    ]
+  },
+  {
+    "student_id": "S525",
+    "name": "Atharv Grewal",
+    "branch": "ME",
+    "cgpa": 7.9,
+    "shortlisted_companies": [
+      "C04",
+      "C08",
+      "C28"
+    ]
+  },
+  {
+    "student_id": "S526",
+    "name": "Zarna Ram",
+    "branch": "EEE",
+    "cgpa": 7.02,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S527",
+    "name": "Adweta Lad",
+    "branch": "EEE",
+    "cgpa": 8.21,
+    "shortlisted_companies": [
+      "C04",
+      "C06",
+      "C08",
+      "C13",
+      "C23"
+    ]
+  },
+  {
+    "student_id": "S528",
+    "name": "Tanish Mangal",
+    "branch": "CSE",
+    "cgpa": 7.36,
+    "shortlisted_companies": [
+      "C03"
+    ]
+  },
+  {
+    "student_id": "S529",
+    "name": "Ryan Das",
+    "branch": "EEE",
+    "cgpa": 9.06,
+    "shortlisted_companies": [
+      "C02",
+      "C03",
+      "C04",
+      "C16",
+      "C35"
+    ]
+  },
+  {
+    "student_id": "S530",
+    "name": "Ethan Seth",
+    "branch": "CIVIL",
+    "cgpa": 9.07,
+    "shortlisted_companies": [
+      "C02",
+      "C03",
+      "C07",
+      "C08",
+      "C16",
+      "C25",
+      "C34"
+    ]
+  },
+  {
+    "student_id": "S531",
+    "name": "Sai Chahal",
+    "branch": "CSE",
+    "cgpa": 8.0,
+    "shortlisted_companies": [
+      "C02",
+      "C19"
+    ]
+  },
+  {
+    "student_id": "S532",
+    "name": "Idika Bhattacharyya",
+    "branch": "ECE",
+    "cgpa": 7.78,
+    "shortlisted_companies": [
+      "C04",
+      "C18"
+    ]
+  },
+  {
+    "student_id": "S533",
+    "name": "Charita Dugar",
+    "branch": "ECE",
+    "cgpa": 9.67,
+    "shortlisted_companies": [
+      "C01",
+      "C02",
+      "C03",
+      "C17",
+      "C21",
+      "C31",
+      "C32"
+    ]
+  },
+  {
+    "student_id": "S534",
+    "name": "Janaki Trivedi",
+    "branch": "EEE",
+    "cgpa": 8.22,
+    "shortlisted_companies": [
+      "C07",
+      "C13",
+      "C20"
+    ]
+  },
+  {
+    "student_id": "S535",
+    "name": "Jairaj Iyer",
+    "branch": "EEE",
+    "cgpa": 8.35,
+    "shortlisted_companies": [
+      "C06",
+      "C07",
+      "C11",
+      "C23"
+    ]
+  },
+  {
+    "student_id": "S536",
+    "name": "Warjas Tak",
+    "branch": "ISE",
+    "cgpa": 8.83,
+    "shortlisted_companies": [
+      "C02",
+      "C05",
+      "C09",
+      "C10",
+      "C12",
+      "C21",
+      "C24",
+      "C32"
+    ]
+  },
+  {
+    "student_id": "S537",
+    "name": "Jalsa Pillay",
+    "branch": "EEE",
+    "cgpa": 9.93,
+    "shortlisted_companies": [
+      "C09",
+      "C10",
+      "C30"
+    ]
+  },
+  {
+    "student_id": "S538",
+    "name": "Kai Chadha",
+    "branch": "EEE",
+    "cgpa": 6.88,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S539",
+    "name": "Dayamai Rao",
+    "branch": "ME",
+    "cgpa": 8.06,
+    "shortlisted_companies": [
+      "C07",
+      "C24"
+    ]
+  },
+  {
+    "student_id": "S540",
+    "name": "Nirja Rout",
+    "branch": "CIVIL",
+    "cgpa": 7.46,
+    "shortlisted_companies": [
+      "C05"
+    ]
+  },
+  {
+    "student_id": "S541",
+    "name": "Jeremiah Nadig",
+    "branch": "CIVIL",
+    "cgpa": 7.46,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S542",
+    "name": "Shivani Shukla",
+    "branch": "CSE",
+    "cgpa": 7.69,
+    "shortlisted_companies": [
+      "C08",
+      "C09"
+    ]
+  },
+  {
+    "student_id": "S543",
+    "name": "Kabir Gopal",
+    "branch": "CIVIL",
+    "cgpa": 8.05,
+    "shortlisted_companies": [
+      "C01",
+      "C03",
+      "C05",
+      "C07",
+      "C09",
+      "C33"
+    ]
+  },
+  {
+    "student_id": "S544",
+    "name": "Rachita Thakkar",
+    "branch": "CSE",
+    "cgpa": 8.6,
+    "shortlisted_companies": [
+      "C02",
+      "C03",
+      "C12"
+    ]
+  },
+  {
+    "student_id": "S545",
+    "name": "Jeet Vasa",
+    "branch": "CIVIL",
+    "cgpa": 9.11,
+    "shortlisted_companies": [
+      "C07",
+      "C08",
+      "C09",
+      "C12",
+      "C25",
+      "C34"
+    ]
+  },
+  {
+    "student_id": "S546",
+    "name": "Daksha Gala",
+    "branch": "ECE",
+    "cgpa": 7.9,
+    "shortlisted_companies": [
+      "C02",
+      "C08"
+    ]
+  },
+  {
+    "student_id": "S547",
+    "name": "Ekantika Kar",
+    "branch": "ISE",
+    "cgpa": 8.6,
+    "shortlisted_companies": [
+      "C02",
+      "C04",
+      "C06"
+    ]
+  },
+  {
+    "student_id": "S548",
+    "name": "Zilmil Mander",
+    "branch": "ECE",
+    "cgpa": 8.14,
+    "shortlisted_companies": [
+      "C04",
+      "C06",
+      "C22",
+      "C25"
+    ]
+  },
+  {
+    "student_id": "S549",
+    "name": "Zashil Hegde",
+    "branch": "ISE",
+    "cgpa": 7.26,
+    "shortlisted_companies": [
+      "C17"
+    ]
+  },
+  {
+    "student_id": "S550",
+    "name": "Jeremiah Mitter",
+    "branch": "CIVIL",
+    "cgpa": 8.17,
+    "shortlisted_companies": [
+      "C02",
+      "C03",
+      "C07",
+      "C09",
+      "C16",
+      "C25"
+    ]
+  },
+  {
+    "student_id": "S551",
+    "name": "Yadavi Ganguly",
+    "branch": "CIVIL",
+    "cgpa": 8.53,
+    "shortlisted_companies": [
+      "C02",
+      "C03",
+      "C05",
+      "C06",
+      "C09",
+      "C10",
+      "C26",
+      "C33"
+    ]
+  },
+  {
+    "student_id": "S552",
+    "name": "Onveer Nazareth",
+    "branch": "ISE",
+    "cgpa": 8.32,
+    "shortlisted_companies": [
+      "C10",
+      "C24"
+    ]
+  },
+  {
+    "student_id": "S553",
+    "name": "Ayush Bumb",
+    "branch": "CIVIL",
+    "cgpa": 8.19,
+    "shortlisted_companies": [
+      "C03",
+      "C22"
+    ]
+  },
+  {
+    "student_id": "S554",
+    "name": "Alka Kade",
+    "branch": "ECE",
+    "cgpa": 8.24,
+    "shortlisted_companies": [
+      "C02",
+      "C07",
+      "C10",
+      "C24",
+      "C25",
+      "C33"
+    ]
+  },
+  {
+    "student_id": "S555",
+    "name": "Azaan Tank",
+    "branch": "CSE",
+    "cgpa": 8.64,
+    "shortlisted_companies": [
+      "C05",
+      "C09",
+      "C18"
+    ]
+  },
+  {
+    "student_id": "S556",
+    "name": "Chasmum Subramanian",
+    "branch": "CIVIL",
+    "cgpa": 8.08,
+    "shortlisted_companies": [
+      "C05",
+      "C08",
+      "C10",
+      "C11",
+      "C31"
+    ]
+  },
+  {
+    "student_id": "S557",
+    "name": "Nidra Mishra",
+    "branch": "ECE",
+    "cgpa": 6.97,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S558",
+    "name": "Elijah Bhasin",
+    "branch": "EEE",
+    "cgpa": 7.53,
+    "shortlisted_companies": [
+      "C04",
+      "C05",
+      "C20"
+    ]
+  },
+  {
+    "student_id": "S559",
+    "name": "Ria Sagar",
+    "branch": "ISE",
+    "cgpa": 7.12,
+    "shortlisted_companies": [
+      "C10"
+    ]
+  },
+  {
+    "student_id": "S560",
+    "name": "Ucchal Jani",
+    "branch": "ECE",
+    "cgpa": 8.63,
+    "shortlisted_companies": [
+      "C04",
+      "C06",
+      "C32"
+    ]
+  },
+  {
+    "student_id": "S561",
+    "name": "Maanas Munshi",
+    "branch": "ECE",
+    "cgpa": 7.97,
+    "shortlisted_companies": [
+      "C01",
+      "C02",
+      "C17"
+    ]
+  },
+  {
+    "student_id": "S562",
+    "name": "Hemani Rastogi",
+    "branch": "ECE",
+    "cgpa": 8.78,
+    "shortlisted_companies": [
+      "C03",
+      "C04",
+      "C07",
+      "C21",
+      "C35"
+    ]
+  },
+  {
+    "student_id": "S563",
+    "name": "Kamala Varma",
+    "branch": "EEE",
+    "cgpa": 9.13,
+    "shortlisted_companies": [
+      "C04",
+      "C05",
+      "C11",
+      "C22",
+      "C23",
+      "C30"
+    ]
+  },
+  {
+    "student_id": "S564",
+    "name": "Eiravati Khurana",
+    "branch": "ECE",
+    "cgpa": 9.46,
+    "shortlisted_companies": [
+      "C04",
+      "C10",
+      "C17",
+      "C26"
+    ]
+  },
+  {
+    "student_id": "S565",
+    "name": "Jason Loke",
+    "branch": "ECE",
+    "cgpa": 8.51,
+    "shortlisted_companies": [
+      "C02",
+      "C05",
+      "C09",
+      "C10",
+      "C12",
+      "C18",
+      "C25"
+    ]
+  },
+  {
+    "student_id": "S566",
+    "name": "Yug Dhaliwal",
+    "branch": "EEE",
+    "cgpa": 8.69,
+    "shortlisted_companies": [
+      "C06",
+      "C09",
+      "C11",
+      "C14"
+    ]
+  },
+  {
+    "student_id": "S567",
+    "name": "Chandresh Mannan",
+    "branch": "ISE",
+    "cgpa": 9.43,
+    "shortlisted_companies": [
+      "C03",
+      "C04",
+      "C05",
+      "C08",
+      "C09",
+      "C10",
+      "C32"
+    ]
+  },
+  {
+    "student_id": "S568",
+    "name": "Omya Kothari",
+    "branch": "ISE",
+    "cgpa": 8.53,
+    "shortlisted_companies": [
+      "C05",
+      "C08",
+      "C17"
+    ]
+  },
+  {
+    "student_id": "S569",
+    "name": "Falak Munshi",
+    "branch": "CIVIL",
+    "cgpa": 8.89,
+    "shortlisted_companies": [
+      "C10"
+    ]
+  },
+  {
+    "student_id": "S570",
+    "name": "Nathaniel Tara",
+    "branch": "EEE",
+    "cgpa": 8.31,
+    "shortlisted_companies": [
+      "C02",
+      "C03",
+      "C08",
+      "C22"
+    ]
+  },
+  {
+    "student_id": "S571",
+    "name": "Wishi Morar",
+    "branch": "ME",
+    "cgpa": 9.46,
+    "shortlisted_companies": [
+      "C04",
+      "C05",
+      "C11",
+      "C15",
+      "C18",
+      "C23",
+      "C28"
+    ]
+  },
+  {
+    "student_id": "S572",
+    "name": "Arin Chana",
+    "branch": "EEE",
+    "cgpa": 7.62,
+    "shortlisted_companies": [
+      "C16"
+    ]
+  },
+  {
+    "student_id": "S573",
+    "name": "Yashasvi Shankar",
+    "branch": "ME",
+    "cgpa": 6.32,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S574",
+    "name": "Tanveer Pandit",
+    "branch": "ECE",
+    "cgpa": 6.94,
+    "shortlisted_companies": [
+      "C09"
+    ]
+  },
+  {
+    "student_id": "S575",
+    "name": "Chandresh Manda",
+    "branch": "CIVIL",
+    "cgpa": 8.3,
+    "shortlisted_companies": [
+      "C06",
+      "C29"
+    ]
+  },
+  {
+    "student_id": "S576",
+    "name": "Upma Mangal",
+    "branch": "EEE",
+    "cgpa": 7.37,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S577",
+    "name": "Hritik Sankar",
+    "branch": "ECE",
+    "cgpa": 8.75,
+    "shortlisted_companies": [
+      "C04",
+      "C05",
+      "C15",
+      "C18",
+      "C31"
+    ]
+  },
+  {
+    "student_id": "S578",
+    "name": "Aishani Pau",
+    "branch": "ISE",
+    "cgpa": 6.88,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S579",
+    "name": "Jasmit Bath",
+    "branch": "ME",
+    "cgpa": 7.84,
+    "shortlisted_companies": [
+      "C10"
+    ]
+  },
+  {
+    "student_id": "S580",
+    "name": "Charan Hayer",
+    "branch": "ME",
+    "cgpa": 8.99,
+    "shortlisted_companies": [
+      "C03",
+      "C06",
+      "C10",
+      "C20",
+      "C23"
+    ]
+  },
+  {
+    "student_id": "S581",
+    "name": "Bhavya Borah",
+    "branch": "ME",
+    "cgpa": 7.54,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S582",
+    "name": "Yamini Seshadri",
+    "branch": "CSE",
+    "cgpa": 7.26,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S583",
+    "name": "Jagat Dave",
+    "branch": "EEE",
+    "cgpa": 8.21,
+    "shortlisted_companies": [
+      "C03",
+      "C10",
+      "C11",
+      "C14"
+    ]
+  },
+  {
+    "student_id": "S584",
+    "name": "Meera Prakash",
+    "branch": "ECE",
+    "cgpa": 9.11,
+    "shortlisted_companies": [
+      "C02",
+      "C03",
+      "C05",
+      "C06",
+      "C07",
+      "C08",
+      "C14",
+      "C22",
+      "C25"
+    ]
+  },
+  {
+    "student_id": "S585",
+    "name": "Jasmit Dhawan",
+    "branch": "CSE",
+    "cgpa": 8.24,
+    "shortlisted_companies": [
+      "C02",
+      "C04",
+      "C08",
+      "C14"
+    ]
+  },
+  {
+    "student_id": "S586",
+    "name": "Yashodhara Ratti",
+    "branch": "CSE",
+    "cgpa": 7.0,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S587",
+    "name": "Chakradev Barad",
+    "branch": "EEE",
+    "cgpa": 7.48,
+    "shortlisted_companies": [
+      "C09",
+      "C20"
+    ]
+  },
+  {
+    "student_id": "S588",
+    "name": "Gauri Som",
+    "branch": "ISE",
+    "cgpa": 6.91,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S589",
+    "name": "Manthan Varma",
+    "branch": "ISE",
+    "cgpa": 9.0,
+    "shortlisted_companies": [
+      "C01",
+      "C09",
+      "C17",
+      "C19"
+    ]
+  },
+  {
+    "student_id": "S590",
+    "name": "Falak Nagar",
+    "branch": "ECE",
+    "cgpa": 7.67,
+    "shortlisted_companies": [
+      "C02",
+      "C05",
+      "C06",
+      "C10",
+      "C25"
+    ]
+  },
+  {
+    "student_id": "S591",
+    "name": "Maya Mistry",
+    "branch": "CIVIL",
+    "cgpa": 8.3,
+    "shortlisted_companies": [
+      "C03",
+      "C04",
+      "C09",
+      "C16",
+      "C22",
+      "C25"
+    ]
+  },
+  {
+    "student_id": "S592",
+    "name": "Yashica Upadhyay",
+    "branch": "ME",
+    "cgpa": 8.37,
+    "shortlisted_companies": [
+      "C02",
+      "C04"
+    ]
+  },
+  {
+    "student_id": "S593",
+    "name": "Chandani Soman",
+    "branch": "CIVIL",
+    "cgpa": 7.74,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S594",
+    "name": "Jyoti Narula",
+    "branch": "EEE",
+    "cgpa": 8.45,
+    "shortlisted_companies": [
+      "C04",
+      "C06",
+      "C08",
+      "C13",
+      "C29"
+    ]
+  },
+  {
+    "student_id": "S595",
+    "name": "Omaja Morar",
+    "branch": "EEE",
+    "cgpa": 8.26,
+    "shortlisted_companies": [
+      "C01",
+      "C02",
+      "C03",
+      "C04",
+      "C07",
+      "C11"
+    ]
+  },
+  {
+    "student_id": "S596",
+    "name": "Urvi Lanka",
+    "branch": "ECE",
+    "cgpa": 8.16,
+    "shortlisted_companies": [
+      "C10",
+      "C15"
+    ]
+  },
+  {
+    "student_id": "S597",
+    "name": "Charan Srinivasan",
+    "branch": "ECE",
+    "cgpa": 6.49,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S598",
+    "name": "Lajita Divan",
+    "branch": "EEE",
+    "cgpa": 7.25,
+    "shortlisted_companies": [
+      "C13"
+    ]
+  },
+  {
+    "student_id": "S599",
+    "name": "Azad Choudhary",
+    "branch": "ECE",
+    "cgpa": 9.34,
+    "shortlisted_companies": [
+      "C09",
+      "C12",
+      "C14",
+      "C17",
+      "C33"
+    ]
+  },
+  {
+    "student_id": "S600",
+    "name": "Anirudh Sastry",
+    "branch": "CIVIL",
+    "cgpa": 6.85,
+    "shortlisted_companies": [
+      "C20"
+    ]
+  },
+  {
+    "student_id": "S601",
+    "name": "Omya Doshi",
+    "branch": "CIVIL",
+    "cgpa": 7.63,
+    "shortlisted_companies": [
+      "C08"
+    ]
+  },
+  {
+    "student_id": "S602",
+    "name": "Samar Roy",
+    "branch": "EEE",
+    "cgpa": 7.61,
+    "shortlisted_companies": [
+      "C07"
+    ]
+  },
+  {
+    "student_id": "S603",
+    "name": "David Devi",
+    "branch": "CSE",
+    "cgpa": 7.41,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S604",
+    "name": "Ekta Sridhar",
+    "branch": "EEE",
+    "cgpa": 9.33,
+    "shortlisted_companies": [
+      "C03",
+      "C08",
+      "C10",
+      "C11",
+      "C13",
+      "C28"
+    ]
+  },
+  {
+    "student_id": "S605",
+    "name": "Dipta Ghose",
+    "branch": "ISE",
+    "cgpa": 6.81,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S606",
+    "name": "Hema Pandya",
+    "branch": "ME",
+    "cgpa": 8.22,
+    "shortlisted_companies": [
+      "C06",
+      "C24",
+      "C28",
+      "C33"
+    ]
+  },
+  {
+    "student_id": "S607",
+    "name": "Veda Handa",
+    "branch": "CSE",
+    "cgpa": 9.5,
+    "shortlisted_companies": [
+      "C02",
+      "C03",
+      "C09",
+      "C13",
+      "C14"
+    ]
+  },
+  {
+    "student_id": "S608",
+    "name": "Arya Misra",
+    "branch": "ISE",
+    "cgpa": 8.63,
+    "shortlisted_companies": [
+      "C08",
+      "C19"
+    ]
+  },
+  {
+    "student_id": "S609",
+    "name": "Chameli Mani",
+    "branch": "ME",
+    "cgpa": 9.69,
+    "shortlisted_companies": [
+      "C02",
+      "C04",
+      "C07",
+      "C09",
+      "C10",
+      "C28"
+    ]
+  },
+  {
+    "student_id": "S610",
+    "name": "Vrinda Nadig",
+    "branch": "ME",
+    "cgpa": 7.22,
+    "shortlisted_companies": [
+      "C06"
+    ]
+  },
+  {
+    "student_id": "S611",
+    "name": "Ikshita Mahal",
+    "branch": "ISE",
+    "cgpa": 7.22,
+    "shortlisted_companies": [
+      "C10",
+      "C21"
+    ]
+  },
+  {
+    "student_id": "S612",
+    "name": "Jairaj Raghavan",
+    "branch": "ISE",
+    "cgpa": 8.72,
+    "shortlisted_companies": [
+      "C02",
+      "C07",
+      "C08",
+      "C10",
+      "C12"
+    ]
+  },
+  {
+    "student_id": "S613",
+    "name": "Hemani Dhingra",
+    "branch": "ISE",
+    "cgpa": 7.54,
+    "shortlisted_companies": [
+      "C07"
+    ]
+  },
+  {
+    "student_id": "S614",
+    "name": "Brijesh Mani",
+    "branch": "ME",
+    "cgpa": 8.64,
+    "shortlisted_companies": [
+      "C03",
+      "C08",
+      "C20",
+      "C23",
+      "C28"
+    ]
+  },
+  {
+    "student_id": "S615",
+    "name": "Hiral Sathe",
+    "branch": "ISE",
+    "cgpa": 6.14,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S616",
+    "name": "Varenya Kala",
+    "branch": "ME",
+    "cgpa": 9.67,
+    "shortlisted_companies": [
+      "C02",
+      "C05",
+      "C08",
+      "C09",
+      "C11",
+      "C34"
+    ]
+  },
+  {
+    "student_id": "S617",
+    "name": "Anika Magar",
+    "branch": "ISE",
+    "cgpa": 7.34,
+    "shortlisted_companies": [
+      "C05",
+      "C17"
+    ]
+  },
+  {
+    "student_id": "S618",
+    "name": "Ikbal Khatri",
+    "branch": "CSE",
+    "cgpa": 6.89,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S619",
+    "name": "Chandresh Wali",
+    "branch": "ECE",
+    "cgpa": 6.97,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S620",
+    "name": "Viraj Ben",
+    "branch": "ISE",
+    "cgpa": 8.64,
+    "shortlisted_companies": [
+      "C03",
+      "C20",
+      "C24"
+    ]
+  },
+  {
+    "student_id": "S621",
+    "name": "Odika Narayanan",
+    "branch": "CSE",
+    "cgpa": 8.1,
+    "shortlisted_companies": [
+      "C35"
+    ]
+  },
+  {
+    "student_id": "S622",
+    "name": "Harish Devan",
+    "branch": "CSE",
+    "cgpa": 7.12,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S623",
+    "name": "Nakul Ray",
+    "branch": "EEE",
+    "cgpa": 6.96,
+    "shortlisted_companies": [
+      "C01"
+    ]
+  },
+  {
+    "student_id": "S624",
+    "name": "Vansha Iyengar",
+    "branch": "CIVIL",
+    "cgpa": 7.96,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S625",
+    "name": "Ekani Mangal",
+    "branch": "EEE",
+    "cgpa": 6.68,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S626",
+    "name": "Gaurav Kata",
+    "branch": "ME",
+    "cgpa": 8.6,
+    "shortlisted_companies": [
+      "C01",
+      "C04",
+      "C07",
+      "C08",
+      "C11"
+    ]
+  },
+  {
+    "student_id": "S627",
+    "name": "Parth Sahni",
+    "branch": "EEE",
+    "cgpa": 8.11,
+    "shortlisted_companies": [
+      "C02",
+      "C13",
+      "C14"
+    ]
+  },
+  {
+    "student_id": "S628",
+    "name": "Balhaar Ranganathan",
+    "branch": "ME",
+    "cgpa": 7.91,
+    "shortlisted_companies": [
+      "C04"
+    ]
+  },
+  {
+    "student_id": "S629",
+    "name": "Quincy Mann",
+    "branch": "CIVIL",
+    "cgpa": 6.56,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S630",
+    "name": "Aditya Misra",
+    "branch": "EEE",
+    "cgpa": 7.95,
+    "shortlisted_companies": [
+      "C04"
+    ]
+  },
+  {
+    "student_id": "S631",
+    "name": "Gautami Mane",
+    "branch": "CSE",
+    "cgpa": 8.23,
+    "shortlisted_companies": [
+      "C02",
+      "C08",
+      "C10"
+    ]
+  },
+  {
+    "student_id": "S632",
+    "name": "Wakeeta Desai",
+    "branch": "EEE",
+    "cgpa": 6.66,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S633",
+    "name": "Anjali Hans",
+    "branch": "EEE",
+    "cgpa": 8.84,
+    "shortlisted_companies": [
+      "C07",
+      "C08",
+      "C19"
+    ]
+  },
+  {
+    "student_id": "S634",
+    "name": "Ganga Gaba",
+    "branch": "EEE",
+    "cgpa": 8.34,
+    "shortlisted_companies": [
+      "C05",
+      "C20"
+    ]
+  },
+  {
+    "student_id": "S635",
+    "name": "Aarini Grewal",
+    "branch": "EEE",
+    "cgpa": 8.41,
+    "shortlisted_companies": [
+      "C08",
+      "C10"
+    ]
+  },
+  {
+    "student_id": "S636",
+    "name": "Geetika Merchant",
+    "branch": "CSE",
+    "cgpa": 6.73,
+    "shortlisted_companies": [
+      "C04",
+      "C07"
+    ]
+  },
+  {
+    "student_id": "S637",
+    "name": "Parth Ravi",
+    "branch": "ISE",
+    "cgpa": 7.52,
+    "shortlisted_companies": [
+      "C03"
+    ]
+  },
+  {
+    "student_id": "S638",
+    "name": "Yutika Narang",
+    "branch": "ECE",
+    "cgpa": 6.69,
+    "shortlisted_companies": [
+      "C04",
+      "C07"
+    ]
+  },
+  {
+    "student_id": "S639",
+    "name": "Nandini Chandran",
+    "branch": "ME",
+    "cgpa": 8.18,
+    "shortlisted_companies": [
+      "C07",
+      "C15",
+      "C20"
+    ]
+  },
+  {
+    "student_id": "S640",
+    "name": "Logan Sood",
+    "branch": "ECE",
+    "cgpa": 8.01,
+    "shortlisted_companies": [
+      "C02",
+      "C03",
+      "C14",
+      "C15",
+      "C17",
+      "C35"
+    ]
+  },
+  {
+    "student_id": "S641",
+    "name": "Yuvraj Ahuja",
+    "branch": "ME",
+    "cgpa": 7.66,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S642",
+    "name": "Leela Keer",
+    "branch": "EEE",
+    "cgpa": 7.97,
+    "shortlisted_companies": [
+      "C12"
+    ]
+  },
+  {
+    "student_id": "S643",
+    "name": "Amara Narayan",
+    "branch": "EEE",
+    "cgpa": 7.91,
+    "shortlisted_companies": [
+      "C09",
+      "C13",
+      "C23"
+    ]
+  },
+  {
+    "student_id": "S644",
+    "name": "Advay Lal",
+    "branch": "CIVIL",
+    "cgpa": 6.85,
+    "shortlisted_companies": [
+      "C04"
+    ]
+  },
+  {
+    "student_id": "S645",
+    "name": "Warinder Bhatia",
+    "branch": "CIVIL",
+    "cgpa": 6.91,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S646",
+    "name": "Udyati Mohanty",
+    "branch": "ME",
+    "cgpa": 8.25,
+    "shortlisted_companies": [
+      "C15"
+    ]
+  },
+  {
+    "student_id": "S647",
+    "name": "Nidra Thakkar",
+    "branch": "ISE",
+    "cgpa": 8.43,
+    "shortlisted_companies": [
+      "C03",
+      "C06",
+      "C09",
+      "C24"
+    ]
+  },
+  {
+    "student_id": "S648",
+    "name": "Jacob Merchant",
+    "branch": "ISE",
+    "cgpa": 7.76,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S649",
+    "name": "Timothy Kanda",
+    "branch": "EEE",
+    "cgpa": 7.73,
+    "shortlisted_companies": [
+      "C06",
+      "C13"
+    ]
+  },
+  {
+    "student_id": "S650",
+    "name": "Vanya Dua",
+    "branch": "CIVIL",
+    "cgpa": 7.69,
+    "shortlisted_companies": [
+      "C03",
+      "C33"
+    ]
+  },
+  {
+    "student_id": "S651",
+    "name": "Kashvi Sagar",
+    "branch": "EEE",
+    "cgpa": 6.83,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S652",
+    "name": "Tejas Kota",
+    "branch": "ECE",
+    "cgpa": 7.5,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S653",
+    "name": "Sanya Wable",
+    "branch": "ISE",
+    "cgpa": 7.64,
+    "shortlisted_companies": [
+      "C01"
+    ]
+  },
+  {
+    "student_id": "S654",
+    "name": "Faras Choudhury",
+    "branch": "EEE",
+    "cgpa": 8.34,
+    "shortlisted_companies": [
+      "C12",
+      "C20"
+    ]
+  },
+  {
+    "student_id": "S655",
+    "name": "Yashasvi Jain",
+    "branch": "CSE",
+    "cgpa": 6.7,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S656",
+    "name": "Nitesh Narang",
+    "branch": "CSE",
+    "cgpa": 6.82,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S657",
+    "name": "Jackson Jha",
+    "branch": "ECE",
+    "cgpa": 8.5,
+    "shortlisted_companies": [
+      "C02",
+      "C05",
+      "C10"
+    ]
+  },
+  {
+    "student_id": "S658",
+    "name": "Gavin Uppal",
+    "branch": "ME",
+    "cgpa": 8.71,
+    "shortlisted_companies": [
+      "C08",
+      "C11",
+      "C30"
+    ]
+  },
+  {
+    "student_id": "S659",
+    "name": "Christopher Setty",
+    "branch": "ME",
+    "cgpa": 6.66,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S660",
+    "name": "Yochana Sagar",
+    "branch": "CIVIL",
+    "cgpa": 8.04,
+    "shortlisted_companies": [
+      "C25",
+      "C35"
+    ]
+  },
+  {
+    "student_id": "S661",
+    "name": "Dalbir Shere",
+    "branch": "ECE",
+    "cgpa": 6.94,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S662",
+    "name": "Anthony Randhawa",
+    "branch": "EEE",
+    "cgpa": 8.95,
+    "shortlisted_companies": [
+      "C27",
+      "C35"
+    ]
+  },
+  {
+    "student_id": "S663",
+    "name": "Aarush Kamdar",
+    "branch": "CIVIL",
+    "cgpa": 8.92,
+    "shortlisted_companies": [
+      "C03",
+      "C04",
+      "C06",
+      "C08",
+      "C25"
+    ]
+  },
+  {
+    "student_id": "S664",
+    "name": "Chakradev Sampath",
+    "branch": "ECE",
+    "cgpa": 6.61,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S665",
+    "name": "Devansh Bhasin",
+    "branch": "ECE",
+    "cgpa": 8.12,
+    "shortlisted_companies": [
+      "C03",
+      "C22",
+      "C24"
+    ]
+  },
+  {
+    "student_id": "S666",
+    "name": "Urmi Balay",
+    "branch": "ME",
+    "cgpa": 6.86,
+    "shortlisted_companies": [
+      "C04"
+    ]
+  },
+  {
+    "student_id": "S667",
+    "name": "Nilima Gole",
+    "branch": "CIVIL",
+    "cgpa": 7.24,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S668",
+    "name": "Osha Prasad",
+    "branch": "CSE",
+    "cgpa": 7.87,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S669",
+    "name": "Saumya Purohit",
+    "branch": "ME",
+    "cgpa": 7.59,
+    "shortlisted_companies": [
+      "C10"
+    ]
+  },
+  {
+    "student_id": "S670",
+    "name": "Faris Zacharia",
+    "branch": "ECE",
+    "cgpa": 7.63,
+    "shortlisted_companies": [
+      "C25"
+    ]
+  },
+  {
+    "student_id": "S671",
+    "name": "Ijaya Dani",
+    "branch": "EEE",
+    "cgpa": 8.06,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S672",
+    "name": "Maya Wadhwa",
+    "branch": "ME",
+    "cgpa": 8.83,
+    "shortlisted_companies": [
+      "C07",
+      "C15",
+      "C18",
+      "C20",
+      "C23",
+      "C26"
+    ]
+  },
+  {
+    "student_id": "S673",
+    "name": "Udant Aggarwal",
+    "branch": "CIVIL",
+    "cgpa": 8.16,
+    "shortlisted_companies": [
+      "C01",
+      "C06",
+      "C09",
+      "C11"
+    ]
+  },
+  {
+    "student_id": "S674",
+    "name": "Chanchal Sheth",
+    "branch": "ME",
+    "cgpa": 8.02,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S675",
+    "name": "Ladli Karpe",
+    "branch": "CIVIL",
+    "cgpa": 9.21,
+    "shortlisted_companies": [
+      "C01",
+      "C05",
+      "C06",
+      "C07",
+      "C08",
+      "C09",
+      "C10",
+      "C16",
+      "C20",
+      "C27"
+    ]
+  },
+  {
+    "student_id": "S676",
+    "name": "Triveni Pal",
+    "branch": "ISE",
+    "cgpa": 7.39,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S677",
+    "name": "Anya Gulati",
+    "branch": "ECE",
+    "cgpa": 7.4,
+    "shortlisted_companies": [
+      "C04",
+      "C08"
+    ]
+  },
+  {
+    "student_id": "S678",
+    "name": "Azad Saini",
+    "branch": "ECE",
+    "cgpa": 9.17,
+    "shortlisted_companies": [
+      "C01",
+      "C02",
+      "C08",
+      "C18",
+      "C31"
+    ]
+  },
+  {
+    "student_id": "S679",
+    "name": "Wridesh Jhaveri",
+    "branch": "ISE",
+    "cgpa": 6.21,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S680",
+    "name": "Harrison Bandi",
+    "branch": "EEE",
+    "cgpa": 8.05,
+    "shortlisted_companies": [
+      "C03",
+      "C11"
+    ]
+  },
+  {
+    "student_id": "S681",
+    "name": "Chanakya Konda",
+    "branch": "CIVIL",
+    "cgpa": 6.71,
+    "shortlisted_companies": [
+      "C04"
+    ]
+  },
+  {
+    "student_id": "S682",
+    "name": "Neelima Sarna",
+    "branch": "CSE",
+    "cgpa": 8.2,
+    "shortlisted_companies": [
+      "C04",
+      "C08",
+      "C09",
+      "C35"
+    ]
+  },
+  {
+    "student_id": "S683",
+    "name": "Teerth Bhalla",
+    "branch": "ME",
+    "cgpa": 6.81,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S684",
+    "name": "Yahvi Mann",
+    "branch": "EEE",
+    "cgpa": 7.24,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S685",
+    "name": "Eiravati Nagi",
+    "branch": "ISE",
+    "cgpa": 7.81,
+    "shortlisted_companies": [
+      "C01",
+      "C06",
+      "C10"
+    ]
+  },
+  {
+    "student_id": "S686",
+    "name": "Chasmum Dhar",
+    "branch": "CIVIL",
+    "cgpa": 7.63,
+    "shortlisted_companies": [
+      "C16"
+    ]
+  },
+  {
+    "student_id": "S687",
+    "name": "Odika Mital",
+    "branch": "ME",
+    "cgpa": 7.53,
+    "shortlisted_companies": [
+      "C04"
+    ]
+  },
+  {
+    "student_id": "S688",
+    "name": "Darsh Gill",
+    "branch": "CSE",
+    "cgpa": 8.11,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S689",
+    "name": "Warhi Batta",
+    "branch": "ME",
+    "cgpa": 7.06,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S690",
+    "name": "Lakshmi Vohra",
+    "branch": "CSE",
+    "cgpa": 6.6,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S691",
+    "name": "Omaja Rege",
+    "branch": "CIVIL",
+    "cgpa": 7.4,
+    "shortlisted_companies": [
+      "C03"
+    ]
+  },
+  {
+    "student_id": "S692",
+    "name": "Charita Puri",
+    "branch": "ME",
+    "cgpa": 7.75,
+    "shortlisted_companies": [
+      "C10"
+    ]
+  },
+  {
+    "student_id": "S693",
+    "name": "Urvashi Khosla",
+    "branch": "ECE",
+    "cgpa": 7.78,
+    "shortlisted_companies": [
+      "C25"
+    ]
+  },
+  {
+    "student_id": "S694",
+    "name": "Charita Dhawan",
+    "branch": "ME",
+    "cgpa": 7.25,
+    "shortlisted_companies": [
+      "C08"
+    ]
+  },
+  {
+    "student_id": "S695",
+    "name": "Dalbir Sachar",
+    "branch": "EEE",
+    "cgpa": 6.91,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S696",
+    "name": "Krish Rama",
+    "branch": "CIVIL",
+    "cgpa": 6.89,
+    "shortlisted_companies": [
+      "C16"
+    ]
+  },
+  {
+    "student_id": "S697",
+    "name": "Aadhya Jani",
+    "branch": "EEE",
+    "cgpa": 8.32,
+    "shortlisted_companies": [
+      "C04",
+      "C05",
+      "C08",
+      "C09",
+      "C11",
+      "C20",
+      "C23"
+    ]
+  },
+  {
+    "student_id": "S698",
+    "name": "Farhan Sengupta",
+    "branch": "ECE",
+    "cgpa": 7.96,
+    "shortlisted_companies": [
+      "C22"
+    ]
+  },
+  {
+    "student_id": "S699",
+    "name": "George Wason",
+    "branch": "EEE",
+    "cgpa": 6.57,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S700",
+    "name": "Charan Loyal",
+    "branch": "CSE",
+    "cgpa": 9.63,
+    "shortlisted_companies": [
+      "C04",
+      "C14",
+      "C19",
+      "C21",
+      "C26"
+    ]
+  },
+  {
+    "student_id": "S701",
+    "name": "Balveer Bora",
+    "branch": "ECE",
+    "cgpa": 6.24,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S702",
+    "name": "Teerth Srinivas",
+    "branch": "ISE",
+    "cgpa": 9.31,
+    "shortlisted_companies": [
+      "C01",
+      "C03",
+      "C17",
+      "C32"
+    ]
+  },
+  {
+    "student_id": "S703",
+    "name": "Gaurangi Mitter",
+    "branch": "ECE",
+    "cgpa": 8.56,
+    "shortlisted_companies": [
+      "C03",
+      "C09",
+      "C15",
+      "C21",
+      "C24",
+      "C25",
+      "C26",
+      "C35"
+    ]
+  },
+  {
+    "student_id": "S704",
+    "name": "Siddharth Gupta",
+    "branch": "CSE",
+    "cgpa": 7.54,
+    "shortlisted_companies": [
+      "C06",
+      "C13",
+      "C14"
+    ]
+  },
+  {
+    "student_id": "S705",
+    "name": "Varenya Kibe",
+    "branch": "EEE",
+    "cgpa": 7.9,
+    "shortlisted_companies": [
+      "C03"
+    ]
+  },
+  {
+    "student_id": "S706",
+    "name": "Mekhala Khatri",
+    "branch": "EEE",
+    "cgpa": 7.12,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S707",
+    "name": "Barkha Rai",
+    "branch": "ISE",
+    "cgpa": 7.97,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S708",
+    "name": "Jagrati Morar",
+    "branch": "CIVIL",
+    "cgpa": 7.9,
+    "shortlisted_companies": [
+      "C05",
+      "C10"
+    ]
+  },
+  {
+    "student_id": "S709",
+    "name": "Jagvi Varghese",
+    "branch": "CSE",
+    "cgpa": 8.69,
+    "shortlisted_companies": [
+      "C03",
+      "C35"
+    ]
+  },
+  {
+    "student_id": "S710",
+    "name": "Unnati Chaudhari",
+    "branch": "CIVIL",
+    "cgpa": 7.69,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S711",
+    "name": "Ekaja Jani",
+    "branch": "CSE",
+    "cgpa": 6.55,
+    "shortlisted_companies": [
+      "C07"
+    ]
+  },
+  {
+    "student_id": "S712",
+    "name": "Dhriti Sachdev",
+    "branch": "CSE",
+    "cgpa": 7.82,
+    "shortlisted_companies": [
+      "C06",
+      "C13"
+    ]
+  },
+  {
+    "student_id": "S713",
+    "name": "Timothy Dhingra",
+    "branch": "ME",
+    "cgpa": 8.9,
+    "shortlisted_companies": [
+      "C01",
+      "C29"
+    ]
+  },
+  {
+    "student_id": "S714",
+    "name": "Advika Sahni",
+    "branch": "EEE",
+    "cgpa": 7.76,
+    "shortlisted_companies": [
+      "C01",
+      "C06",
+      "C13",
+      "C16"
+    ]
+  },
+  {
+    "student_id": "S715",
+    "name": "Michael Hayre",
+    "branch": "EEE",
+    "cgpa": 8.4,
+    "shortlisted_companies": [
+      "C06",
+      "C08",
+      "C14",
+      "C16",
+      "C20"
+    ]
+  },
+  {
+    "student_id": "S716",
+    "name": "Victor Raghavan",
+    "branch": "EEE",
+    "cgpa": 7.44,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S717",
+    "name": "Xalak Nazareth",
+    "branch": "ECE",
+    "cgpa": 6.39,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S718",
+    "name": "Vrinda Swaminathan",
+    "branch": "ME",
+    "cgpa": 7.11,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S719",
+    "name": "Om Pandey",
+    "branch": "CIVIL",
+    "cgpa": 7.82,
+    "shortlisted_companies": [
+      "C20"
+    ]
+  },
+  {
+    "student_id": "S720",
+    "name": "Logan Suresh",
+    "branch": "CSE",
+    "cgpa": 9.16,
+    "shortlisted_companies": [
+      "C02",
+      "C03",
+      "C04",
+      "C06",
+      "C14",
+      "C18",
+      "C34"
+    ]
+  },
+  {
+    "student_id": "S721",
+    "name": "Daniel Viswanathan",
+    "branch": "CSE",
+    "cgpa": 7.77,
+    "shortlisted_companies": [
+      "C09"
+    ]
+  },
+  {
+    "student_id": "S722",
+    "name": "Falan Bava",
+    "branch": "ME",
+    "cgpa": 7.32,
+    "shortlisted_companies": [
+      "C20"
+    ]
+  },
+  {
+    "student_id": "S723",
+    "name": "Nitara Devan",
+    "branch": "CSE",
+    "cgpa": 7.7,
+    "shortlisted_companies": [
+      "C09",
+      "C13"
+    ]
+  },
+  {
+    "student_id": "S724",
+    "name": "Ekansh Dora",
+    "branch": "ECE",
+    "cgpa": 7.69,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S725",
+    "name": "Tejas Tiwari",
+    "branch": "ISE",
+    "cgpa": 8.5,
+    "shortlisted_companies": [
+      "C02",
+      "C03",
+      "C05",
+      "C10",
+      "C20",
+      "C21",
+      "C26",
+      "C33"
+    ]
+  },
+  {
+    "student_id": "S726",
+    "name": "Kashvi Bhasin",
+    "branch": "ISE",
+    "cgpa": 7.55,
+    "shortlisted_companies": [
+      "C21"
+    ]
+  },
+  {
+    "student_id": "S727",
+    "name": "Vinaya Babu",
+    "branch": "CIVIL",
+    "cgpa": 6.74,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S728",
+    "name": "Nisha Arora",
+    "branch": "ME",
+    "cgpa": 6.91,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S729",
+    "name": "Anvi Wason",
+    "branch": "ECE",
+    "cgpa": 7.18,
+    "shortlisted_companies": [
+      "C04"
+    ]
+  },
+  {
+    "student_id": "S730",
+    "name": "Anay Thakkar",
+    "branch": "CIVIL",
+    "cgpa": 7.59,
+    "shortlisted_companies": [
+      "C04",
+      "C05",
+      "C25"
+    ]
+  },
+  {
+    "student_id": "S731",
+    "name": "Praneel Chhabra",
+    "branch": "ISE",
+    "cgpa": 8.72,
+    "shortlisted_companies": [
+      "C08"
+    ]
+  },
+  {
+    "student_id": "S732",
+    "name": "Manthan Khosla",
+    "branch": "ECE",
+    "cgpa": 6.86,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S733",
+    "name": "Zayyan Pandya",
+    "branch": "ME",
+    "cgpa": 7.19,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S734",
+    "name": "Mekhala Brar",
+    "branch": "CIVIL",
+    "cgpa": 7.05,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S735",
+    "name": "Nidra Sharaf",
+    "branch": "CIVIL",
+    "cgpa": 6.74,
+    "shortlisted_companies": [
+      "C07"
+    ]
+  },
+  {
+    "student_id": "S736",
+    "name": "Upkaar Mital",
+    "branch": "ME",
+    "cgpa": 7.89,
+    "shortlisted_companies": [
+      "C04",
+      "C10",
+      "C18"
+    ]
+  },
+  {
+    "student_id": "S737",
+    "name": "Azad Chander",
+    "branch": "EEE",
+    "cgpa": 8.55,
+    "shortlisted_companies": [
+      "C01",
+      "C03",
+      "C05",
+      "C08",
+      "C13",
+      "C16"
+    ]
+  },
+  {
+    "student_id": "S738",
+    "name": "Ladli Purohit",
+    "branch": "ME",
+    "cgpa": 8.32,
+    "shortlisted_companies": [
+      "C03",
+      "C23"
+    ]
+  },
+  {
+    "student_id": "S739",
+    "name": "Daksh Andra",
+    "branch": "ME",
+    "cgpa": 8.23,
+    "shortlisted_companies": [
+      "C02"
+    ]
+  },
+  {
+    "student_id": "S740",
+    "name": "Fitan Tata",
+    "branch": "CIVIL",
+    "cgpa": 7.53,
+    "shortlisted_companies": [
+      "C16"
+    ]
+  },
+  {
+    "student_id": "S741",
+    "name": "Garima Chandran",
+    "branch": "EEE",
+    "cgpa": 7.51,
+    "shortlisted_companies": [
+      "C06",
+      "C16"
+    ]
+  },
+  {
+    "student_id": "S742",
+    "name": "Victor Kakar",
+    "branch": "EEE",
+    "cgpa": 6.7,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S743",
+    "name": "Anika Batra",
+    "branch": "ECE",
+    "cgpa": 8.2,
+    "shortlisted_companies": [
+      "C02",
+      "C03"
+    ]
+  },
+  {
+    "student_id": "S744",
+    "name": "Avni Bali",
+    "branch": "ECE",
+    "cgpa": 8.1,
+    "shortlisted_companies": [
+      "C01"
+    ]
+  },
+  {
+    "student_id": "S745",
+    "name": "Divya Babu",
+    "branch": "ECE",
+    "cgpa": 7.92,
+    "shortlisted_companies": [
+      "C06",
+      "C08"
+    ]
+  },
+  {
+    "student_id": "S746",
+    "name": "Maanas Rao",
+    "branch": "CSE",
+    "cgpa": 7.82,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S747",
+    "name": "Chandani Gaba",
+    "branch": "ECE",
+    "cgpa": 6.64,
+    "shortlisted_companies": [
+      "C10"
+    ]
+  },
+  {
+    "student_id": "S748",
+    "name": "Lopa Zachariah",
+    "branch": "CSE",
+    "cgpa": 6.74,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S749",
+    "name": "Leena Dey",
+    "branch": "ME",
+    "cgpa": 8.16,
+    "shortlisted_companies": [
+      "C03",
+      "C04",
+      "C09"
+    ]
+  },
+  {
+    "student_id": "S750",
+    "name": "Xiti Pal",
+    "branch": "ME",
+    "cgpa": 7.66,
+    "shortlisted_companies": [
+      "C01",
+      "C02"
+    ]
+  },
+  {
+    "student_id": "S751",
+    "name": "Guneet Sarkar",
+    "branch": "CIVIL",
+    "cgpa": 8.02,
+    "shortlisted_companies": [
+      "C04",
+      "C05",
+      "C10",
+      "C16"
+    ]
+  },
+  {
+    "student_id": "S752",
+    "name": "Faqid Oak",
+    "branch": "EEE",
+    "cgpa": 9.04,
+    "shortlisted_companies": [
+      "C03",
+      "C04",
+      "C06",
+      "C07",
+      "C09",
+      "C13",
+      "C16",
+      "C23"
+    ]
+  },
+  {
+    "student_id": "S753",
+    "name": "Eta Balan",
+    "branch": "ME",
+    "cgpa": 9.11,
+    "shortlisted_companies": [
+      "C02",
+      "C11"
+    ]
+  },
+  {
+    "student_id": "S754",
+    "name": "Shravya Swaminathan",
+    "branch": "ECE",
+    "cgpa": 8.25,
+    "shortlisted_companies": [
+      "C03",
+      "C04",
+      "C05",
+      "C31"
+    ]
+  },
+  {
+    "student_id": "S755",
+    "name": "Ishani Prashad",
+    "branch": "ME",
+    "cgpa": 8.14,
+    "shortlisted_companies": [
+      "C01",
+      "C24"
+    ]
+  },
+  {
+    "student_id": "S756",
+    "name": "Quincy Rai",
+    "branch": "CSE",
+    "cgpa": 7.04,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S757",
+    "name": "Chakrika Koshy",
+    "branch": "ECE",
+    "cgpa": 7.8,
+    "shortlisted_companies": [
+      "C01",
+      "C02",
+      "C05",
+      "C07"
+    ]
+  },
+  {
+    "student_id": "S758",
+    "name": "Fitan Loyal",
+    "branch": "CSE",
+    "cgpa": 9.61,
+    "shortlisted_companies": [
+      "C01",
+      "C18",
+      "C34"
+    ]
+  },
+  {
+    "student_id": "S759",
+    "name": "Lajita Dube",
+    "branch": "ISE",
+    "cgpa": 7.91,
+    "shortlisted_companies": [
+      "C07"
+    ]
+  },
+  {
+    "student_id": "S760",
+    "name": "Edhitha Patel",
+    "branch": "CIVIL",
+    "cgpa": 6.53,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S761",
+    "name": "Gavin Ahluwalia",
+    "branch": "EEE",
+    "cgpa": 7.78,
+    "shortlisted_companies": [
+      "C08",
+      "C09"
+    ]
+  },
+  {
+    "student_id": "S762",
+    "name": "Sai Parsa",
+    "branch": "ME",
+    "cgpa": 7.95,
+    "shortlisted_companies": [
+      "C06"
+    ]
+  },
+  {
+    "student_id": "S763",
+    "name": "Harsh Deo",
+    "branch": "ECE",
+    "cgpa": 7.07,
+    "shortlisted_companies": [
+      "C04",
+      "C10"
+    ]
+  },
+  {
+    "student_id": "S764",
+    "name": "Rachit Sankar",
+    "branch": "EEE",
+    "cgpa": 9.15,
+    "shortlisted_companies": [
+      "C07",
+      "C08",
+      "C10",
+      "C16"
+    ]
+  },
+  {
+    "student_id": "S765",
+    "name": "Yauvani Reddy",
+    "branch": "ECE",
+    "cgpa": 7.72,
+    "shortlisted_companies": [
+      "C35"
+    ]
+  },
+  {
+    "student_id": "S766",
+    "name": "Atharv Chakraborty",
+    "branch": "CSE",
+    "cgpa": 8.32,
+    "shortlisted_companies": [
+      "C01",
+      "C03",
+      "C04",
+      "C05",
+      "C14"
+    ]
+  },
+  {
+    "student_id": "S767",
+    "name": "Girik Nair",
+    "branch": "CIVIL",
+    "cgpa": 8.64,
+    "shortlisted_companies": [
+      "C02",
+      "C07",
+      "C11",
+      "C16",
+      "C27",
+      "C29"
+    ]
+  },
+  {
+    "student_id": "S768",
+    "name": "Advik Manne",
+    "branch": "ECE",
+    "cgpa": 7.55,
+    "shortlisted_companies": [
+      "C15"
+    ]
+  },
+  {
+    "student_id": "S769",
+    "name": "Lipika Chad",
+    "branch": "CIVIL",
+    "cgpa": 6.82,
+    "shortlisted_companies": [
+      "C09"
+    ]
+  },
+  {
+    "student_id": "S770",
+    "name": "Omkaar Rai",
+    "branch": "ECE",
+    "cgpa": 7.67,
+    "shortlisted_companies": [
+      "C06",
+      "C07"
+    ]
+  },
+  {
+    "student_id": "S771",
+    "name": "Liam Luthra",
+    "branch": "CIVIL",
+    "cgpa": 8.44,
+    "shortlisted_companies": [
+      "C03",
+      "C05",
+      "C07",
+      "C12",
+      "C22"
+    ]
+  },
+  {
+    "student_id": "S772",
+    "name": "Amrita Tailor",
+    "branch": "ME",
+    "cgpa": 9.44,
+    "shortlisted_companies": [
+      "C01",
+      "C08",
+      "C11",
+      "C12",
+      "C15",
+      "C18",
+      "C26"
+    ]
+  },
+  {
+    "student_id": "S773",
+    "name": "Dev Ganesh",
+    "branch": "ECE",
+    "cgpa": 8.94,
+    "shortlisted_companies": [
+      "C02",
+      "C04",
+      "C07",
+      "C09",
+      "C17",
+      "C27"
+    ]
+  },
+  {
+    "student_id": "S774",
+    "name": "Anya Sama",
+    "branch": "CIVIL",
+    "cgpa": 6.77,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S775",
+    "name": "Veda Bose",
+    "branch": "ECE",
+    "cgpa": 7.01,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S776",
+    "name": "Zayan Koshy",
+    "branch": "CIVIL",
+    "cgpa": 7.49,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S777",
+    "name": "Rohan Shankar",
+    "branch": "EEE",
+    "cgpa": 8.37,
+    "shortlisted_companies": [
+      "C19"
+    ]
+  },
+  {
+    "student_id": "S778",
+    "name": "Krishna Modi",
+    "branch": "CIVIL",
+    "cgpa": 6.96,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S779",
+    "name": "Meghana Natarajan",
+    "branch": "ECE",
+    "cgpa": 9.26,
+    "shortlisted_companies": [
+      "C02",
+      "C04",
+      "C06",
+      "C07",
+      "C14",
+      "C24",
+      "C31"
+    ]
+  },
+  {
+    "student_id": "S780",
+    "name": "Forum Sarraf",
+    "branch": "CIVIL",
+    "cgpa": 8.03,
+    "shortlisted_companies": [
+      "C06",
+      "C24"
+    ]
+  },
+  {
+    "student_id": "S781",
+    "name": "Qushi Deshpande",
+    "branch": "ISE",
+    "cgpa": 8.65,
+    "shortlisted_companies": [
+      "C02",
+      "C03",
+      "C20"
+    ]
+  },
+  {
+    "student_id": "S782",
+    "name": "Ekani Iyer",
+    "branch": "CIVIL",
+    "cgpa": 8.3,
+    "shortlisted_companies": [
+      "C04",
+      "C08",
+      "C10",
+      "C11",
+      "C16",
+      "C31",
+      "C33"
+    ]
+  },
+  {
+    "student_id": "S783",
+    "name": "Dipta Goel",
+    "branch": "ME",
+    "cgpa": 9.84,
+    "shortlisted_companies": [
+      "C02",
+      "C03",
+      "C11",
+      "C15",
+      "C23"
+    ]
+  },
+  {
+    "student_id": "S784",
+    "name": "Eiravati Manne",
+    "branch": "CIVIL",
+    "cgpa": 6.82,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S785",
+    "name": "Xavier Nanda",
+    "branch": "ECE",
+    "cgpa": 7.75,
+    "shortlisted_companies": [
+      "C14",
+      "C25"
+    ]
+  },
+  {
+    "student_id": "S786",
+    "name": "Avni Ramaswamy",
+    "branch": "ECE",
+    "cgpa": 6.36,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S787",
+    "name": "Ishaan Iyengar",
+    "branch": "ISE",
+    "cgpa": 7.14,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S788",
+    "name": "Avi Shenoy",
+    "branch": "EEE",
+    "cgpa": 7.57,
+    "shortlisted_companies": [
+      "C07"
+    ]
+  },
+  {
+    "student_id": "S789",
+    "name": "Raksha Manne",
+    "branch": "ISE",
+    "cgpa": 7.18,
+    "shortlisted_companies": []
+  },
+  {
+    "student_id": "S790",
+    "name": "Nilima Tata",
+    "branch": "ECE",
+    "cgpa": 7.06,
+    "shortlisted_companies": [
+      "C07"
+    ]
+  },
+  {
+    "student_id": "S791",
+    "name": "Chavvi Khurana",
+    "branch": "CSE",
+    "cgpa": 8.83,
+    "shortlisted_companies": [
+      "C06",
+      "C10",
+      "C14",
+      "C27"
+    ]
+  },
+  {
+    "student_id": "S792",
+    "name": "Mitesh Sampath",
+    "branch": "ME",
+    "cgpa": 7.92,
+    "shortlisted_companies": [
+      "C01",
+      "C02",
+      "C20"
+    ]
+  },
+  {
+    "student_id": "S793",
+    "name": "Ethan Sen",
+    "branch": "ME",
+    "cgpa": 8.8,
+    "shortlisted_companies": [
+      "C02",
+      "C03",
+      "C05",
+      "C06",
+      "C09"
+    ]
+  },
+  {
+    "student_id": "S794",
+    "name": "Nandini Warrior",
+    "branch": "ECE",
+    "cgpa": 6.52,
+    "shortlisted_companies": [
+      "C07"
+    ]
+  },
+  {
+    "student_id": "S795",
+    "name": "Balhaar Parsa",
+    "branch": "ME",
+    "cgpa": 8.96,
+    "shortlisted_companies": [
+      "C04",
+      "C06",
+      "C08",
+      "C15",
+      "C20"
+    ]
+  },
+  {
+    "student_id": "S796",
+    "name": "Ikbal Kothari",
+    "branch": "EEE",
+    "cgpa": 6.97,
+    "shortlisted_companies": [
+      "C09"
+    ]
+  },
+  {
+    "student_id": "S797",
+    "name": "Ojas Basu",
+    "branch": "ISE",
+    "cgpa": 7.05,
+    "shortlisted_companies": [
+      "C04"
+    ]
+  },
+  {
+    "student_id": "S798",
+    "name": "Garima Sani",
+    "branch": "ME",
+    "cgpa": 8.78,
+    "shortlisted_companies": [
+      "C01",
+      "C11",
+      "C34"
+    ]
+  },
+  {
+    "student_id": "S799",
+    "name": "Advaith Chaudhari",
+    "branch": "ISE",
+    "cgpa": 8.7,
+    "shortlisted_companies": [
+      "C20",
+      "C24",
+      "C32"
+    ]
+  },
+  {
+    "student_id": "S800",
+    "name": "Tristan Uppal",
+    "branch": "CSE",
+    "cgpa": 8.43,
+    "shortlisted_companies": [
+      "C13",
+      "C14"
+    ]
+  }
+]

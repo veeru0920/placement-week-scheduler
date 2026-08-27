@@ -1,0 +1,102 @@
+[
+  {
+    "room_id": "R01",
+    "name": "Interview Room 01",
+    "available": true
+  },
+  {
+    "room_id": "R02",
+    "name": "Interview Room 02",
+    "available": true
+  },
+  {
+    "room_id": "R03",
+    "name": "Interview Room 03",
+    "available": true
+  },
+  {
+    "room_id": "R04",
+    "name": "Interview Room 04",
+    "available": true
+  },
+  {
+    "room_id": "R05",
+    "name": "Interview Room 05",
+    "available": true
+  },
+  {
+    "room_id": "R06",
+    "name": "Interview Room 06",
+    "available": true
+  },
+  {
+    "room_id": "R07",
+    "name": "Interview Room 07",
+    "available": true
+  },
+  {
+    "room_id": "R08",
+    "name": "Interview Room 08",
+    "available": true
+  },
+  {
+    "room_id": "R09",
+    "name": "Interview Room 09",
+    "available": true
+  },
+  {
+    "room_id": "R10",
+    "name": "Interview Room 10",
+    "available": true
+  },
+  {
+    "room_id": "R11",
+    "name": "Interview Room 11",
+    "available": true
+  },
+  {
+    "room_id": "R12",
+    "name": "Interview Room 12",
+    "available": true
+  },
+  {
+    "room_id": "R13",
+    "name": "Interview Room 13",
+    "available": true
+  },
+  {
+    "room_id": "R14",
+    "name": "Interview Room 14",
+    "available": true
+  },
+  {
+    "room_id": "R15",
+    "name": "Interview Room 15",
+    "available": true
+  },
+  {
+    "room_id": "R16",
+    "name": "Interview Room 16",
+    "available": true
+  },
+  {
+    "room_id": "R17",
+    "name": "Interview Room 17",
+    "available": true
+  },
+  {
+    "room_id": "R18",
+    "name": "Interview Room 18",
+    "available": true
+  },
+  {
+    "room_id": "R19",
+    "name": "Interview Room 19",
+    "available": true
+  },
+  {
+    "room_id": "R20",
+    "name": "Interview Room 20",
+    "available": true
+  }
+]

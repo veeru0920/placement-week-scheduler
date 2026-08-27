@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Placement Week Scheduler</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header class="header">
+
+        <div>
+            <h1>Placement Week Scheduler</h1>
+
+            <p>
+                Intelligent scheduling and disruption replanning
+            </p>
+        </div>
+
+        <div class="status">
+            <span class="status-dot"></span>
+            System Online
+        </div>
+
+    </header>
+
+
+    <!-- ================= MAIN ================= -->
+
+    <main class="container">
+
+
+        <!-- ================= KPI CARDS ================= -->
+
+        <section class="kpi-grid">
+
+            <div class="card">
+
+                <div class="card-title">
+                    Students
+                </div>
+
+                <div class="card-value" id="studentsCount">
+                    --
+                </div>
+
+                <div class="card-subtitle">
+                    Eligible students
+                </div>
+
+            </div>
+
+
+            <div class="card">
+
+                <div class="card-title">
+                    Companies
+                </div>
+
+                <div class="card-value" id="companiesCount">
+                    --
+                </div>
+
+                <div class="card-subtitle">
+                    Recruiting companies
+                </div>
+
+            </div>
+
+
+            <div class="card">
+
+                <div class="card-title">
+                    Scheduled
+                </div>
+
+                <div class="card-value" id="scheduledCount">
+                    --
+                </div>
+
+                <div class="card-subtitle">
+                    Baseline interviews
+                </div>
+
+            </div>
+
+
+            <div class="card">
+
+                <div class="card-title">
+                    Replanned
+                </div>
+
+                <div class="card-value" id="replannedCount">
+                    --
+                </div>
+
+                <div class="card-subtitle">
+                    After disruption
+                </div>
+
+            </div>
+
+
+            <div class="card">
+
+                <div class="card-title">
+                    Changes
+                </div>
+
+                <div class="card-value" id="changesCount">
+                    --
+                </div>
+
+                <div class="card-subtitle">
+                    Total changes
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= DISRUPTION ================= -->
+
+        <section class="section">
+
+            <div class="section-header">
+
+                <div>
+                    <h2>Disruption Impact</h2>
+
+                    <p>
+                        Effect of the disruption on the placement schedule
+                    </p>
+                </div>
+
+            </div>
+
+
+            <div class="impact-grid">
+
+                <div class="impact-card">
+
+                    <span class="impact-number"
+                          id="rescheduledCount">
+                        --
+                    </span>
+
+                    <span class="impact-label">
+                        Rescheduled
+                    </span>
+
+                </div>
+
+
+                <div class="impact-card">
+
+                    <span class="impact-number"
+                          id="unscheduledCount">
+                        --
+                    </span>
+
+                    <span class="impact-label">
+                        Unscheduled
+                    </span>
+
+                </div>
+
+
+                <div class="impact-card">
+
+                    <span class="impact-number"
+                          id="preservationRate">
+                        --
+                    </span>
+
+                    <span class="impact-label">
+                        Schedule Preservation
+                    </span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= SCHEDULE ================= -->
+
+        <section class="section">
+
+            <div class="section-header">
+
+                <div>
+                    <h2>Placement Schedule</h2>
+
+                    <p>
+                        Replanned interview schedule
+                    </p>
+                </div>
+
+                <div>
+
+                    <select id="dayFilter">
+
+                        <option value="all">
+                            All Days
+                        </option>
+
+                        <option value="Day 1">
+                            Day 1
+                        </option>
+
+                        <option value="Day 2">
+                            Day 2
+                        </option>
+
+                        <option value="Day 3">
+                            Day 3
+                        </option>
+
+                        <option value="Day 4">
+                            Day 4
+                        </option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+
+            <div class="table-container">
+
+                <table>
+
+                    <thead>
+
+                        <tr>
+
+                            <th>Interview</th>
+
+                            <th>Student</th>
+
+                            <th>Company</th>
+
+                            <th>Day</th>
+
+                            <th>Time</th>
+
+                            <th>Room</th>
+
+                            <th>Panel</th>
+
+                        </tr>
+
+                    </thead>
+
+
+                    <tbody id="scheduleTable">
+
+                        <tr>
+
+                            <td colspan="7"
+                                class="loading">
+
+                                Loading schedule...
+
+                            </td>
+
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= CHANGES ================= -->
+
+        <section class="section">
+
+            <div class="section-header">
+
+                <div>
+
+                    <h2>Schedule Changes</h2>
+
+                    <p>
+                        Interviews affected by the disruption
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="table-container">
+
+                <table>
+
+                    <thead>
+
+                        <tr>
+
+                            <th>Interview</th>
+
+                            <th>Student</th>
+
+                            <th>Company</th>
+
+                            <th>Change</th>
+
+                            <th>Reason</th>
+
+                        </tr>
+
+                    </thead>
+
+
+                    <tbody id="changesTable">
+
+                        <tr>
+
+                            <td colspan="5"
+                                class="loading">
+
+                                Loading changes...
+
+                            </td>
+
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <p>
+            Placement Week Scheduler
+            • Powered by FastAPI + OR-Tools
+        </p>
+
+    </footer>
+
+
+    <script src="app.js"></script>
+
+</body>
+
+</html>

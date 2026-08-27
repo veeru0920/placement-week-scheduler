@@ -1,0 +1,740 @@
+[
+  {
+    "company_id": "C01",
+    "name": "Venkataraman, Kant and Sehgal",
+    "priority_tier": "Tier 1",
+    "cgpa_cutoff": 6.62,
+    "interview_duration_minutes": 45,
+    "number_of_panels": 4,
+    "eligible_branches": [
+      "CSE",
+      "ISE",
+      "ECE",
+      "EEE",
+      "ME",
+      "CIVIL"
+    ],
+    "placement_day": "Day 1",
+    "slot": {
+      "start_time": "10:00",
+      "end_time": "17:00"
+    },
+    "arrival_time": "09:00",
+    "shortlist_probability": 0.8408765810225874
+  },
+  {
+    "company_id": "C02",
+    "name": "Raman-Sheth",
+    "priority_tier": "Tier 1",
+    "cgpa_cutoff": 7.13,
+    "interview_duration_minutes": 30,
+    "number_of_panels": 4,
+    "eligible_branches": [
+      "CSE",
+      "ISE",
+      "ECE",
+      "EEE",
+      "ME",
+      "CIVIL"
+    ],
+    "placement_day": "Day 1",
+    "slot": {
+      "start_time": "09:30",
+      "end_time": "17:00"
+    },
+    "arrival_time": "09:15",
+    "shortlist_probability": 0.7102033449094783
+  },
+  {
+    "company_id": "C03",
+    "name": "Tella, Dora and Pai",
+    "priority_tier": "Tier 1",
+    "cgpa_cutoff": 7.36,
+    "interview_duration_minutes": 30,
+    "number_of_panels": 5,
+    "eligible_branches": [
+      "CSE",
+      "ISE",
+      "ECE",
+      "EEE",
+      "ME",
+      "CIVIL"
+    ],
+    "placement_day": "Day 1",
+    "slot": {
+      "start_time": "10:00",
+      "end_time": "17:00"
+    },
+    "arrival_time": "09:15",
+    "shortlist_probability": 0.7534920475195277
+  },
+  {
+    "company_id": "C04",
+    "name": "Subramanian Inc",
+    "priority_tier": "Tier 1",
+    "cgpa_cutoff": 6.69,
+    "interview_duration_minutes": 30,
+    "number_of_panels": 6,
+    "eligible_branches": [
+      "CSE",
+      "ISE",
+      "ECE",
+      "EEE",
+      "ME",
+      "CIVIL"
+    ],
+    "placement_day": "Day 1",
+    "slot": {
+      "start_time": "09:30",
+      "end_time": "17:00"
+    },
+    "arrival_time": "09:00",
+    "shortlist_probability": 0.7008720074462738
+  },
+  {
+    "company_id": "C05",
+    "name": "Sagar-Chada",
+    "priority_tier": "Tier 1",
+    "cgpa_cutoff": 7.23,
+    "interview_duration_minutes": 45,
+    "number_of_panels": 4,
+    "eligible_branches": [
+      "CSE",
+      "ISE",
+      "ECE",
+      "EEE",
+      "ME",
+      "CIVIL"
+    ],
+    "placement_day": "Day 1",
+    "slot": {
+      "start_time": "09:00",
+      "end_time": "17:00"
+    },
+    "arrival_time": "10:00",
+    "shortlist_probability": 0.8119005760178042
+  },
+  {
+    "company_id": "C06",
+    "name": "Dhar LLC",
+    "priority_tier": "Tier 1",
+    "cgpa_cutoff": 6.72,
+    "interview_duration_minutes": 30,
+    "number_of_panels": 3,
+    "eligible_branches": [
+      "CSE",
+      "ISE",
+      "ECE",
+      "EEE",
+      "ME",
+      "CIVIL"
+    ],
+    "placement_day": "Day 2",
+    "slot": {
+      "start_time": "10:00",
+      "end_time": "17:00"
+    },
+    "arrival_time": "09:00",
+    "shortlist_probability": 0.7634202931357003
+  },
+  {
+    "company_id": "C07",
+    "name": "Oza-Shah",
+    "priority_tier": "Tier 1",
+    "cgpa_cutoff": 6.43,
+    "interview_duration_minutes": 30,
+    "number_of_panels": 5,
+    "eligible_branches": [
+      "CSE",
+      "ISE",
+      "ECE",
+      "EEE",
+      "ME",
+      "CIVIL"
+    ],
+    "placement_day": "Day 2",
+    "slot": {
+      "start_time": "10:00",
+      "end_time": "17:00"
+    },
+    "arrival_time": "09:00",
+    "shortlist_probability": 0.6847957661121478
+  },
+  {
+    "company_id": "C08",
+    "name": "Verma Group",
+    "priority_tier": "Tier 1",
+    "cgpa_cutoff": 7.25,
+    "interview_duration_minutes": 30,
+    "number_of_panels": 4,
+    "eligible_branches": [
+      "CSE",
+      "ISE",
+      "ECE",
+      "EEE",
+      "ME",
+      "CIVIL"
+    ],
+    "placement_day": "Day 2",
+    "slot": {
+      "start_time": "09:30",
+      "end_time": "17:00"
+    },
+    "arrival_time": "09:00",
+    "shortlist_probability": 0.7950109767566501
+  },
+  {
+    "company_id": "C09",
+    "name": "Soni-Chatterjee",
+    "priority_tier": "Tier 1",
+    "cgpa_cutoff": 6.62,
+    "interview_duration_minutes": 30,
+    "number_of_panels": 5,
+    "eligible_branches": [
+      "CSE",
+      "ISE",
+      "ECE",
+      "EEE",
+      "ME",
+      "CIVIL"
+    ],
+    "placement_day": "Day 2",
+    "slot": {
+      "start_time": "09:00",
+      "end_time": "17:00"
+    },
+    "arrival_time": "09:00",
+    "shortlist_probability": 0.6207334221590298
+  },
+  {
+    "company_id": "C10",
+    "name": "Sethi-Nagar",
+    "priority_tier": "Tier 1",
+    "cgpa_cutoff": 6.34,
+    "interview_duration_minutes": 30,
+    "number_of_panels": 3,
+    "eligible_branches": [
+      "CSE",
+      "ISE",
+      "ECE",
+      "EEE",
+      "ME",
+      "CIVIL"
+    ],
+    "placement_day": "Day 2",
+    "slot": {
+      "start_time": "10:00",
+      "end_time": "17:00"
+    },
+    "arrival_time": "09:00",
+    "shortlist_probability": 0.8017528862834817
+  },
+  {
+    "company_id": "C11",
+    "name": "Mital Inc",
+    "priority_tier": "Tier 2",
+    "cgpa_cutoff": 7.75,
+    "interview_duration_minutes": 30,
+    "number_of_panels": 2,
+    "eligible_branches": [
+      "CIVIL",
+      "EEE",
+      "ME"
+    ],
+    "placement_day": "Day 2",
+    "slot": {
+      "start_time": "09:30",
+      "end_time": "17:00"
+    },
+    "arrival_time": "10:00",
+    "shortlist_probability": 0.37171984932831703
+  },
+  {
+    "company_id": "C12",
+    "name": "Contractor, Bajaj and Oza",
+    "priority_tier": "Tier 2",
+    "cgpa_cutoff": 7.54,
+    "interview_duration_minutes": 30,
+    "number_of_panels": 2,
+    "eligible_branches": [
+      "ME",
+      "EEE",
+      "CSE",
+      "ISE",
+      "CIVIL",
+      "ECE"
+    ],
+    "placement_day": "Day 2",
+    "slot": {
+      "start_time": "09:00",
+      "end_time": "17:00"
+    },
+    "arrival_time": "09:30",
+    "shortlist_probability": 0.36398098210926116
+  },
+  {
+    "company_id": "C13",
+    "name": "Chopra, Gala and Kohli",
+    "priority_tier": "Tier 2",
+    "cgpa_cutoff": 6.95,
+    "interview_duration_minutes": 30,
+    "number_of_panels": 3,
+    "eligible_branches": [
+      "CSE",
+      "EEE"
+    ],
+    "placement_day": "Day 2",
+    "slot": {
+      "start_time": "10:00",
+      "end_time": "17:00"
+    },
+    "arrival_time": "09:15",
+    "shortlist_probability": 0.4597379330432026
+  },
+  {
+    "company_id": "C14",
+    "name": "Ghosh, Dutta and Narayanan",
+    "priority_tier": "Tier 2",
+    "cgpa_cutoff": 7.52,
+    "interview_duration_minutes": 30,
+    "number_of_panels": 4,
+    "eligible_branches": [
+      "ECE",
+      "EEE",
+      "CSE"
+    ],
+    "placement_day": "Day 2",
+    "slot": {
+      "start_time": "09:00",
+      "end_time": "17:00"
+    },
+    "arrival_time": "10:00",
+    "shortlist_probability": 0.42884393255235154
+  },
+  {
+    "company_id": "C15",
+    "name": "Sandhu, Shere and Kata",
+    "priority_tier": "Tier 2",
+    "cgpa_cutoff": 7.54,
+    "interview_duration_minutes": 30,
+    "number_of_panels": 4,
+    "eligible_branches": [
+      "ME",
+      "ECE"
+    ],
+    "placement_day": "Day 2",
+    "slot": {
+      "start_time": "10:00",
+      "end_time": "17:00"
+    },
+    "arrival_time": "10:00",
+    "shortlist_probability": 0.40414189880213497
+  },
+  {
+    "company_id": "C16",
+    "name": "Gour-Grewal",
+    "priority_tier": "Tier 2",
+    "cgpa_cutoff": 6.88,
+    "interview_duration_minutes": 60,
+    "number_of_panels": 4,
+    "eligible_branches": [
+      "EEE",
+      "CIVIL"
+    ],
+    "placement_day": "Day 2",
+    "slot": {
+      "start_time": "10:00",
+      "end_time": "17:00"
+    },
+    "arrival_time": "09:30",
+    "shortlist_probability": 0.42683192414494664
+  },
+  {
+    "company_id": "C17",
+    "name": "Sankaran, Randhawa and Balakrishnan",
+    "priority_tier": "Tier 2",
+    "cgpa_cutoff": 6.85,
+    "interview_duration_minutes": 45,
+    "number_of_panels": 3,
+    "eligible_branches": [
+      "ECE",
+      "ISE"
+    ],
+    "placement_day": "Day 2",
+    "slot": {
+      "start_time": "09:00",
+      "end_time": "17:00"
+    },
+    "arrival_time": "09:00",
+    "shortlist_probability": 0.3634125652673032
+  },
+  {
+    "company_id": "C18",
+    "name": "Hora, Sengupta and Sanghvi",
+    "priority_tier": "Tier 2",
+    "cgpa_cutoff": 7.68,
+    "interview_duration_minutes": 60,
+    "number_of_panels": 2,
+    "eligible_branches": [
+      "CSE",
+      "ECE",
+      "ME"
+    ],
+    "placement_day": "Day 2",
+    "slot": {
+      "start_time": "10:00",
+      "end_time": "17:00"
+    },
+    "arrival_time": "09:00",
+    "shortlist_probability": 0.4928753435274648
+  },
+  {
+    "company_id": "C19",
+    "name": "Agrawal-Kala",
+    "priority_tier": "Tier 2",
+    "cgpa_cutoff": 7.78,
+    "interview_duration_minutes": 30,
+    "number_of_panels": 4,
+    "eligible_branches": [
+      "ISE",
+      "CSE",
+      "EEE"
+    ],
+    "placement_day": "Day 2",
+    "slot": {
+      "start_time": "10:00",
+      "end_time": "17:00"
+    },
+    "arrival_time": "09:15",
+    "shortlist_probability": 0.41615572493675945
+  },
+  {
+    "company_id": "C20",
+    "name": "Mallick Ltd",
+    "priority_tier": "Tier 2",
+    "cgpa_cutoff": 6.84,
+    "interview_duration_minutes": 30,
+    "number_of_panels": 2,
+    "eligible_branches": [
+      "ME",
+      "EEE",
+      "CIVIL",
+      "ISE"
+    ],
+    "placement_day": "Day 3",
+    "slot": {
+      "start_time": "09:00",
+      "end_time": "17:00"
+    },
+    "arrival_time": "09:00",
+    "shortlist_probability": 0.497777303307261
+  },
+  {
+    "company_id": "C21",
+    "name": "Chaudry PLC",
+    "priority_tier": "Tier 2",
+    "cgpa_cutoff": 6.84,
+    "interview_duration_minutes": 60,
+    "number_of_panels": 2,
+    "eligible_branches": [
+      "ECE",
+      "CSE",
+      "CIVIL",
+      "ISE"
+    ],
+    "placement_day": "Day 3",
+    "slot": {
+      "start_time": "09:00",
+      "end_time": "17:00"
+    },
+    "arrival_time": "10:00",
+    "shortlist_probability": 0.3715277238878872
+  },
+  {
+    "company_id": "C22",
+    "name": "Pau LLC",
+    "priority_tier": "Tier 2",
+    "cgpa_cutoff": 7.87,
+    "interview_duration_minutes": 60,
+    "number_of_panels": 3,
+    "eligible_branches": [
+      "EEE",
+      "CIVIL",
+      "ECE"
+    ],
+    "placement_day": "Day 3",
+    "slot": {
+      "start_time": "09:30",
+      "end_time": "17:00"
+    },
+    "arrival_time": "09:00",
+    "shortlist_probability": 0.5236593737387634
+  },
+  {
+    "company_id": "C23",
+    "name": "Shankar Inc",
+    "priority_tier": "Tier 2",
+    "cgpa_cutoff": 7.91,
+    "interview_duration_minutes": 60,
+    "number_of_panels": 3,
+    "eligible_branches": [
+      "EEE",
+      "ME"
+    ],
+    "placement_day": "Day 3",
+    "slot": {
+      "start_time": "10:00",
+      "end_time": "17:00"
+    },
+    "arrival_time": "09:15",
+    "shortlist_probability": 0.5002870218504435
+  },
+  {
+    "company_id": "C24",
+    "name": "Suri-Wable",
+    "priority_tier": "Tier 2",
+    "cgpa_cutoff": 7.99,
+    "interview_duration_minutes": 30,
+    "number_of_panels": 4,
+    "eligible_branches": [
+      "CIVIL",
+      "ECE",
+      "ME",
+      "ISE"
+    ],
+    "placement_day": "Day 3",
+    "slot": {
+      "start_time": "09:00",
+      "end_time": "17:00"
+    },
+    "arrival_time": "09:00",
+    "shortlist_probability": 0.3734416047506247
+  },
+  {
+    "company_id": "C25",
+    "name": "Munshi, Rama and Ramanathan",
+    "priority_tier": "Tier 2",
+    "cgpa_cutoff": 7.52,
+    "interview_duration_minutes": 45,
+    "number_of_panels": 2,
+    "eligible_branches": [
+      "CIVIL",
+      "ECE"
+    ],
+    "placement_day": "Day 3",
+    "slot": {
+      "start_time": "09:30",
+      "end_time": "17:00"
+    },
+    "arrival_time": "09:15",
+    "shortlist_probability": 0.4724412021113716
+  },
+  {
+    "company_id": "C26",
+    "name": "Comar, Pall and Pandey",
+    "priority_tier": "Tier 3",
+    "cgpa_cutoff": 8.3,
+    "interview_duration_minutes": 60,
+    "number_of_panels": 2,
+    "eligible_branches": [
+      "ECE",
+      "ME",
+      "ISE",
+      "CSE",
+      "CIVIL"
+    ],
+    "placement_day": "Day 3",
+    "slot": {
+      "start_time": "09:00",
+      "end_time": "17:00"
+    },
+    "arrival_time": "09:00",
+    "shortlist_probability": 0.2778938620984961
+  },
+  {
+    "company_id": "C27",
+    "name": "Gera-Mishra",
+    "priority_tier": "Tier 3",
+    "cgpa_cutoff": 8.6,
+    "interview_duration_minutes": 60,
+    "number_of_panels": 1,
+    "eligible_branches": [
+      "ECE",
+      "EEE",
+      "CSE",
+      "CIVIL"
+    ],
+    "placement_day": "Day 3",
+    "slot": {
+      "start_time": "09:00",
+      "end_time": "17:00"
+    },
+    "arrival_time": "10:00",
+    "shortlist_probability": 0.17524600486045083
+  },
+  {
+    "company_id": "C28",
+    "name": "Chad, Desai and Munshi",
+    "priority_tier": "Tier 3",
+    "cgpa_cutoff": 7.7,
+    "interview_duration_minutes": 60,
+    "number_of_panels": 2,
+    "eligible_branches": [
+      "ME",
+      "ECE",
+      "EEE"
+    ],
+    "placement_day": "Day 3",
+    "slot": {
+      "start_time": "09:00",
+      "end_time": "17:00"
+    },
+    "arrival_time": "09:30",
+    "shortlist_probability": 0.22440267569413674
+  },
+  {
+    "company_id": "C29",
+    "name": "Khare LLC",
+    "priority_tier": "Tier 3",
+    "cgpa_cutoff": 7.91,
+    "interview_duration_minutes": 60,
+    "number_of_panels": 1,
+    "eligible_branches": [
+      "EEE",
+      "ME",
+      "CIVIL"
+    ],
+    "placement_day": "Day 4",
+    "slot": {
+      "start_time": "09:00",
+      "end_time": "17:00"
+    },
+    "arrival_time": "10:00",
+    "shortlist_probability": 0.34210401045299854
+  },
+  {
+    "company_id": "C30",
+    "name": "Goswami LLC",
+    "priority_tier": "Tier 3",
+    "cgpa_cutoff": 8.69,
+    "interview_duration_minutes": 45,
+    "number_of_panels": 2,
+    "eligible_branches": [
+      "ME",
+      "ECE",
+      "EEE"
+    ],
+    "placement_day": "Day 4",
+    "slot": {
+      "start_time": "10:00",
+      "end_time": "17:00"
+    },
+    "arrival_time": "09:15",
+    "shortlist_probability": 0.3049928967062976
+  },
+  {
+    "company_id": "C31",
+    "name": "Dhaliwal, Vaidya and Rama",
+    "priority_tier": "Tier 3",
+    "cgpa_cutoff": 7.76,
+    "interview_duration_minutes": 45,
+    "number_of_panels": 1,
+    "eligible_branches": [
+      "CIVIL",
+      "ECE"
+    ],
+    "placement_day": "Day 4",
+    "slot": {
+      "start_time": "10:00",
+      "end_time": "17:00"
+    },
+    "arrival_time": "09:15",
+    "shortlist_probability": 0.24040853704907944
+  },
+  {
+    "company_id": "C32",
+    "name": "Devi-Rajagopal",
+    "priority_tier": "Tier 3",
+    "cgpa_cutoff": 8.37,
+    "interview_duration_minutes": 45,
+    "number_of_panels": 3,
+    "eligible_branches": [
+      "ECE",
+      "ME",
+      "ISE"
+    ],
+    "placement_day": "Day 4",
+    "slot": {
+      "start_time": "09:30",
+      "end_time": "17:00"
+    },
+    "arrival_time": "09:00",
+    "shortlist_probability": 0.25843427224511245
+  },
+  {
+    "company_id": "C33",
+    "name": "Grewal-Sur",
+    "priority_tier": "Tier 3",
+    "cgpa_cutoff": 7.66,
+    "interview_duration_minutes": 45,
+    "number_of_panels": 1,
+    "eligible_branches": [
+      "ME",
+      "CIVIL",
+      "ECE",
+      "ISE"
+    ],
+    "placement_day": "Day 4",
+    "slot": {
+      "start_time": "09:30",
+      "end_time": "17:00"
+    },
+    "arrival_time": "09:00",
+    "shortlist_probability": 0.1973472368573741
+  },
+  {
+    "company_id": "C34",
+    "name": "Yogi, Ghose and Ganesan",
+    "priority_tier": "Tier 3",
+    "cgpa_cutoff": 8.54,
+    "interview_duration_minutes": 45,
+    "number_of_panels": 3,
+    "eligible_branches": [
+      "CIVIL",
+      "EEE",
+      "ME",
+      "ISE",
+      "CSE"
+    ],
+    "placement_day": "Day 4",
+    "slot": {
+      "start_time": "09:00",
+      "end_time": "17:00"
+    },
+    "arrival_time": "09:00",
+    "shortlist_probability": 0.326849289366924
+  },
+  {
+    "company_id": "C35",
+    "name": "Mani-Dey",
+    "priority_tier": "Tier 3",
+    "cgpa_cutoff": 7.66,
+    "interview_duration_minutes": 60,
+    "number_of_panels": 3,
+    "eligible_branches": [
+      "ECE",
+      "ISE",
+      "ME",
+      "CSE",
+      "EEE",
+      "CIVIL"
+    ],
+    "placement_day": "Day 4",
+    "slot": {
+      "start_time": "09:30",
+      "end_time": "17:00"
+    },
+    "arrival_time": "10:00",
+    "shortlist_probability": 0.16483300395306125
+  }
+]

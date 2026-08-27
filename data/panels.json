@@ -1,0 +1,532 @@
+[
+  {
+    "panel_id": "P-C01-1",
+    "company_id": "C01",
+    "available": true
+  },
+  {
+    "panel_id": "P-C01-2",
+    "company_id": "C01",
+    "available": true
+  },
+  {
+    "panel_id": "P-C01-3",
+    "company_id": "C01",
+    "available": true
+  },
+  {
+    "panel_id": "P-C01-4",
+    "company_id": "C01",
+    "available": true
+  },
+  {
+    "panel_id": "P-C02-1",
+    "company_id": "C02",
+    "available": true
+  },
+  {
+    "panel_id": "P-C02-2",
+    "company_id": "C02",
+    "available": true
+  },
+  {
+    "panel_id": "P-C02-3",
+    "company_id": "C02",
+    "available": true
+  },
+  {
+    "panel_id": "P-C02-4",
+    "company_id": "C02",
+    "available": true
+  },
+  {
+    "panel_id": "P-C03-1",
+    "company_id": "C03",
+    "available": true
+  },
+  {
+    "panel_id": "P-C03-2",
+    "company_id": "C03",
+    "available": true
+  },
+  {
+    "panel_id": "P-C03-3",
+    "company_id": "C03",
+    "available": true
+  },
+  {
+    "panel_id": "P-C03-4",
+    "company_id": "C03",
+    "available": true
+  },
+  {
+    "panel_id": "P-C03-5",
+    "company_id": "C03",
+    "available": true
+  },
+  {
+    "panel_id": "P-C04-1",
+    "company_id": "C04",
+    "available": true
+  },
+  {
+    "panel_id": "P-C04-2",
+    "company_id": "C04",
+    "available": true
+  },
+  {
+    "panel_id": "P-C04-3",
+    "company_id": "C04",
+    "available": true
+  },
+  {
+    "panel_id": "P-C04-4",
+    "company_id": "C04",
+    "available": true
+  },
+  {
+    "panel_id": "P-C04-5",
+    "company_id": "C04",
+    "available": true
+  },
+  {
+    "panel_id": "P-C04-6",
+    "company_id": "C04",
+    "available": true
+  },
+  {
+    "panel_id": "P-C05-1",
+    "company_id": "C05",
+    "available": true
+  },
+  {
+    "panel_id": "P-C05-2",
+    "company_id": "C05",
+    "available": true
+  },
+  {
+    "panel_id": "P-C05-3",
+    "company_id": "C05",
+    "available": true
+  },
+  {
+    "panel_id": "P-C05-4",
+    "company_id": "C05",
+    "available": true
+  },
+  {
+    "panel_id": "P-C06-1",
+    "company_id": "C06",
+    "available": true
+  },
+  {
+    "panel_id": "P-C06-2",
+    "company_id": "C06",
+    "available": true
+  },
+  {
+    "panel_id": "P-C06-3",
+    "company_id": "C06",
+    "available": true
+  },
+  {
+    "panel_id": "P-C07-1",
+    "company_id": "C07",
+    "available": true
+  },
+  {
+    "panel_id": "P-C07-2",
+    "company_id": "C07",
+    "available": true
+  },
+  {
+    "panel_id": "P-C07-3",
+    "company_id": "C07",
+    "available": true
+  },
+  {
+    "panel_id": "P-C07-4",
+    "company_id": "C07",
+    "available": true
+  },
+  {
+    "panel_id": "P-C07-5",
+    "company_id": "C07",
+    "available": true
+  },
+  {
+    "panel_id": "P-C08-1",
+    "company_id": "C08",
+    "available": true
+  },
+  {
+    "panel_id": "P-C08-2",
+    "company_id": "C08",
+    "available": true
+  },
+  {
+    "panel_id": "P-C08-3",
+    "company_id": "C08",
+    "available": true
+  },
+  {
+    "panel_id": "P-C08-4",
+    "company_id": "C08",
+    "available": true
+  },
+  {
+    "panel_id": "P-C09-1",
+    "company_id": "C09",
+    "available": true
+  },
+  {
+    "panel_id": "P-C09-2",
+    "company_id": "C09",
+    "available": true
+  },
+  {
+    "panel_id": "P-C09-3",
+    "company_id": "C09",
+    "available": true
+  },
+  {
+    "panel_id": "P-C09-4",
+    "company_id": "C09",
+    "available": true
+  },
+  {
+    "panel_id": "P-C09-5",
+    "company_id": "C09",
+    "available": true
+  },
+  {
+    "panel_id": "P-C10-1",
+    "company_id": "C10",
+    "available": true
+  },
+  {
+    "panel_id": "P-C10-2",
+    "company_id": "C10",
+    "available": true
+  },
+  {
+    "panel_id": "P-C10-3",
+    "company_id": "C10",
+    "available": true
+  },
+  {
+    "panel_id": "P-C11-1",
+    "company_id": "C11",
+    "available": true
+  },
+  {
+    "panel_id": "P-C11-2",
+    "company_id": "C11",
+    "available": true
+  },
+  {
+    "panel_id": "P-C12-1",
+    "company_id": "C12",
+    "available": true
+  },
+  {
+    "panel_id": "P-C12-2",
+    "company_id": "C12",
+    "available": true
+  },
+  {
+    "panel_id": "P-C13-1",
+    "company_id": "C13",
+    "available": true
+  },
+  {
+    "panel_id": "P-C13-2",
+    "company_id": "C13",
+    "available": true
+  },
+  {
+    "panel_id": "P-C13-3",
+    "company_id": "C13",
+    "available": true
+  },
+  {
+    "panel_id": "P-C14-1",
+    "company_id": "C14",
+    "available": true
+  },
+  {
+    "panel_id": "P-C14-2",
+    "company_id": "C14",
+    "available": true
+  },
+  {
+    "panel_id": "P-C14-3",
+    "company_id": "C14",
+    "available": true
+  },
+  {
+    "panel_id": "P-C14-4",
+    "company_id": "C14",
+    "available": true
+  },
+  {
+    "panel_id": "P-C15-1",
+    "company_id": "C15",
+    "available": true
+  },
+  {
+    "panel_id": "P-C15-2",
+    "company_id": "C15",
+    "available": true
+  },
+  {
+    "panel_id": "P-C15-3",
+    "company_id": "C15",
+    "available": true
+  },
+  {
+    "panel_id": "P-C15-4",
+    "company_id": "C15",
+    "available": true
+  },
+  {
+    "panel_id": "P-C16-1",
+    "company_id": "C16",
+    "available": true
+  },
+  {
+    "panel_id": "P-C16-2",
+    "company_id": "C16",
+    "available": true
+  },
+  {
+    "panel_id": "P-C16-3",
+    "company_id": "C16",
+    "available": true
+  },
+  {
+    "panel_id": "P-C16-4",
+    "company_id": "C16",
+    "available": true
+  },
+  {
+    "panel_id": "P-C17-1",
+    "company_id": "C17",
+    "available": true
+  },
+  {
+    "panel_id": "P-C17-2",
+    "company_id": "C17",
+    "available": true
+  },
+  {
+    "panel_id": "P-C17-3",
+    "company_id": "C17",
+    "available": true
+  },
+  {
+    "panel_id": "P-C18-1",
+    "company_id": "C18",
+    "available": true
+  },
+  {
+    "panel_id": "P-C18-2",
+    "company_id": "C18",
+    "available": true
+  },
+  {
+    "panel_id": "P-C19-1",
+    "company_id": "C19",
+    "available": true
+  },
+  {
+    "panel_id": "P-C19-2",
+    "company_id": "C19",
+    "available": true
+  },
+  {
+    "panel_id": "P-C19-3",
+    "company_id": "C19",
+    "available": true
+  },
+  {
+    "panel_id": "P-C19-4",
+    "company_id": "C19",
+    "available": true
+  },
+  {
+    "panel_id": "P-C20-1",
+    "company_id": "C20",
+    "available": true
+  },
+  {
+    "panel_id": "P-C20-2",
+    "company_id": "C20",
+    "available": true
+  },
+  {
+    "panel_id": "P-C21-1",
+    "company_id": "C21",
+    "available": true
+  },
+  {
+    "panel_id": "P-C21-2",
+    "company_id": "C21",
+    "available": true
+  },
+  {
+    "panel_id": "P-C22-1",
+    "company_id": "C22",
+    "available": true
+  },
+  {
+    "panel_id": "P-C22-2",
+    "company_id": "C22",
+    "available": true
+  },
+  {
+    "panel_id": "P-C22-3",
+    "company_id": "C22",
+    "available": true
+  },
+  {
+    "panel_id": "P-C23-1",
+    "company_id": "C23",
+    "available": true
+  },
+  {
+    "panel_id": "P-C23-2",
+    "company_id": "C23",
+    "available": true
+  },
+  {
+    "panel_id": "P-C23-3",
+    "company_id": "C23",
+    "available": true
+  },
+  {
+    "panel_id": "P-C24-1",
+    "company_id": "C24",
+    "available": true
+  },
+  {
+    "panel_id": "P-C24-2",
+    "company_id": "C24",
+    "available": true
+  },
+  {
+    "panel_id": "P-C24-3",
+    "company_id": "C24",
+    "available": true
+  },
+  {
+    "panel_id": "P-C24-4",
+    "company_id": "C24",
+    "available": true
+  },
+  {
+    "panel_id": "P-C25-1",
+    "company_id": "C25",
+    "available": true
+  },
+  {
+    "panel_id": "P-C25-2",
+    "company_id": "C25",
+    "available": true
+  },
+  {
+    "panel_id": "P-C26-1",
+    "company_id": "C26",
+    "available": true
+  },
+  {
+    "panel_id": "P-C26-2",
+    "company_id": "C26",
+    "available": true
+  },
+  {
+    "panel_id": "P-C27-1",
+    "company_id": "C27",
+    "available": true
+  },
+  {
+    "panel_id": "P-C28-1",
+    "company_id": "C28",
+    "available": true
+  },
+  {
+    "panel_id": "P-C28-2",
+    "company_id": "C28",
+    "available": true
+  },
+  {
+    "panel_id": "P-C29-1",
+    "company_id": "C29",
+    "available": true
+  },
+  {
+    "panel_id": "P-C30-1",
+    "company_id": "C30",
+    "available": true
+  },
+  {
+    "panel_id": "P-C30-2",
+    "company_id": "C30",
+    "available": true
+  },
+  {
+    "panel_id": "P-C31-1",
+    "company_id": "C31",
+    "available": true
+  },
+  {
+    "panel_id": "P-C32-1",
+    "company_id": "C32",
+    "available": true
+  },
+  {
+    "panel_id": "P-C32-2",
+    "company_id": "C32",
+    "available": true
+  },
+  {
+    "panel_id": "P-C32-3",
+    "company_id": "C32",
+    "available": true
+  },
+  {
+    "panel_id": "P-C33-1",
+    "company_id": "C33",
+    "available": true
+  },
+  {
+    "panel_id": "P-C34-1",
+    "company_id": "C34",
+    "available": true
+  },
+  {
+    "panel_id": "P-C34-2",
+    "company_id": "C34",
+    "available": true
+  },
+  {
+    "panel_id": "P-C34-3",
+    "company_id": "C34",
+    "available": true
+  },
+  {
+    "panel_id": "P-C35-1",
+    "company_id": "C35",
+    "available": true
+  },
+  {
+    "panel_id": "P-C35-2",
+    "company_id": "C35",
+    "available": true
+  },
+  {
+    "panel_id": "P-C35-3",
+    "company_id": "C35",
+    "available": true
+  }
+]
