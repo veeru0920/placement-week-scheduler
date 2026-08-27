@@ -58,7 +58,7 @@ def main():
 
     print("-" * 35)
 
-    # Check every 30-minute slot after the new arrival.
+                                                       
     for start in range(
         11 * 60,
         17 * 60,

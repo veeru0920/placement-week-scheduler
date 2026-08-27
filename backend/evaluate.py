@@ -2,17 +2,17 @@ import json
 from pathlib import Path
 
 
-# ============================================================
-# PATHS
-# ============================================================
+                                                              
+       
+                                                              
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 
 
-# ============================================================
-# LOAD JSON
-# ============================================================
+                                                              
+           
+                                                              
 
 def load(filename):
     path = DATA / filename
@@ -25,9 +25,9 @@ def load(filename):
         return json.load(f)
 
 
-# ============================================================
-# TIME CONVERSION
-# ============================================================
+                                                              
+                 
+                                                              
 
 def time_to_minutes(value):
     hours, minutes = map(
@@ -38,15 +38,15 @@ def time_to_minutes(value):
     return hours * 60 + minutes
 
 
-# ============================================================
-# MAIN EVALUATION
-# ============================================================
+                                                              
+                 
+                                                              
 
 def main():
 
-    # --------------------------------------------------------
-    # Load files
-    # --------------------------------------------------------
+                                                              
+                
+                                                              
 
     baseline = load(
         "schedule.json"
@@ -60,9 +60,9 @@ def main():
         "changes.json"
     )
 
-    # --------------------------------------------------------
-    # Create lookup dictionaries
-    # --------------------------------------------------------
+                                                              
+                                
+                                                              
 
     baseline_by_id = {
         item["interview_id"]: item
@@ -74,9 +74,9 @@ def main():
         for item in replanned
     }
 
-    # ========================================================
-    # BASIC COUNTS
-    # ========================================================
+                                                              
+                  
+                                                              
 
     baseline_count = len(
         baseline
@@ -91,9 +91,9 @@ def main():
         - replanned_count
     )
 
-    # ========================================================
-    # CHANGE COUNTS
-    # ========================================================
+                                                              
+                   
+                                                              
 
     rescheduled = [
         item
@@ -109,14 +109,14 @@ def main():
         == "UNSCHEDULED"
     ]
 
-    # ========================================================
-    # FIND AFFECTED C04 INTERVIEWS
-    #
-    # C04 arrival changed from 09:00 to 11:00.
-    #
-    # Therefore Day 1 C04 interviews originally starting
-    # before 11:00 are considered affected.
-    # ========================================================
+                                                              
+                                  
+     
+                                              
+     
+                                                        
+                                           
+                                                              
 
     affected = []
 
@@ -152,9 +152,9 @@ def main():
             interview
         )
 
-    # ========================================================
-    # AFFECTED INTERVIEW RESULTS
-    # ========================================================
+                                                              
+                                
+                                                              
 
     affected_rescheduled = 0
     affected_unscheduled = 0
@@ -190,9 +190,9 @@ def main():
 
             affected_rescheduled += 1
 
-    # ========================================================
-    # UNAFFECTED INTERVIEW RESULTS
-    # ========================================================
+                                                              
+                                  
+                                                              
 
     unchanged_unaffected = 0
     changed_unaffected = 0
@@ -204,7 +204,7 @@ def main():
             "interview_id"
         ]
 
-        # Interview disappeared from replanned schedule
+                                                       
         if interview_id not in replanned_by_id:
 
             unaffected_unscheduled += 1
@@ -215,7 +215,7 @@ def main():
             interview_id
         ]
 
-        # Check whether everything stayed the same
+                                                  
         same_start = (
             interview.get("start_time")
             == new_interview.get("start_time")
@@ -249,12 +249,12 @@ def main():
 
             changed_unaffected += 1
 
-    # ========================================================
-    # SCHEDULE PRESERVATION RATE
-    #
-    # This measures the percentage of unaffected interviews
-    # that remained completely unchanged.
-    # ========================================================
+                                                              
+                                
+     
+                                                           
+                                         
+                                                              
 
     total_unaffected = len(
         unaffected
@@ -272,9 +272,9 @@ def main():
 
         preservation_rate = 0
 
-    # ========================================================
-    # TIME MOVEMENT ANALYSIS
-    # ========================================================
+                                                              
+                            
+                                                              
 
     moved_interviews = []
 
@@ -335,17 +335,17 @@ def main():
         average_movement = 0
         maximum_movement = 0
 
-    # ========================================================
-    # PRINT REPORT
-    # ========================================================
+                                                              
+                  
+                                                              
 
     print("=" * 70)
     print("MINIMAL CHANGE EVALUATION")
     print("=" * 70)
 
-    # --------------------------------------------------------
-    # BASELINE
-    # --------------------------------------------------------
+                                                              
+              
+                                                              
 
     print()
     print("BASELINE")
@@ -356,9 +356,9 @@ def main():
         baseline_count
     )
 
-    # --------------------------------------------------------
-    # REPLANNED
-    # --------------------------------------------------------
+                                                              
+               
+                                                              
 
     print()
     print("REPLANNED")
@@ -379,9 +379,9 @@ def main():
         len(rescheduled)
     )
 
-    # --------------------------------------------------------
-    # DISRUPTION
-    # --------------------------------------------------------
+                                                              
+                
+                                                              
 
     print()
     print("DISRUPTION IMPACT")
@@ -407,9 +407,9 @@ def main():
         affected_unscheduled
     )
 
-    # --------------------------------------------------------
-    # MINIMAL CHANGE
-    # --------------------------------------------------------
+                                                              
+                    
+                                                              
 
     print()
     print("MINIMAL CHANGE")
@@ -440,9 +440,9 @@ def main():
         f"{preservation_rate:.2f}%"
     )
 
-    # --------------------------------------------------------
-    # MOVEMENT
-    # --------------------------------------------------------
+                                                              
+              
+                                                              
 
     print()
     print("TIME MOVEMENT")
@@ -463,9 +463,9 @@ def main():
         f"{maximum_movement} minutes"
     )
 
-    # --------------------------------------------------------
-    # CHANGE FILE
-    # --------------------------------------------------------
+                                                              
+                 
+                                                              
 
     print()
     print("CHANGE REPORT")
@@ -486,9 +486,9 @@ def main():
         len(changes)
     )
 
-    # --------------------------------------------------------
-    # FINAL
-    # --------------------------------------------------------
+                                                              
+           
+                                                              
 
     print()
     print("=" * 70)
@@ -496,9 +496,9 @@ def main():
     print("=" * 70)
 
 
-# ============================================================
-# ENTRY POINT
-# ============================================================
+                                                              
+             
+                                                              
 
 if __name__ == "__main__":
     main()

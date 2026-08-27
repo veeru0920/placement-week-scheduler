@@ -27,9 +27,9 @@ from collections import defaultdict
 from ortools.sat.python import cp_model
 
 
-# ============================================================
-# CONFIGURATION
-# ============================================================
+                                                              
+               
+                                                              
 
 DATA_DIR = (
     Path(__file__).resolve().parent.parent / "data"
@@ -48,9 +48,9 @@ SLOT_SIZE = 15
 ROOM_CAPACITY = 20
 
 
-# ============================================================
-# FILE HELPERS
-# ============================================================
+                                                              
+              
+                                                              
 
 def load_json(filename):
 
@@ -84,9 +84,9 @@ def save_json(filename, data):
     return file_path
 
 
-# ============================================================
-# TIME HELPERS
-# ============================================================
+                                                              
+              
+                                                              
 
 def time_to_minutes(value):
 
@@ -107,9 +107,9 @@ def minutes_to_time(minutes):
     return f"{hours:02d}:{mins:02d}"
 
 
-# ============================================================
-# CREATE INTERVIEWS
-# ============================================================
+                                                              
+                   
+                                                              
 
 def create_interviews(
     students,
@@ -175,9 +175,9 @@ def create_interviews(
     return interviews
 
 
-# ============================================================
-# PRIORITY WEIGHT
-# ============================================================
+                                                              
+                 
+                                                              
 
 def priority_weight(interview):
 
@@ -190,9 +190,9 @@ def priority_weight(interview):
     return 30
 
 
-# ============================================================
-# BUILD SCHEDULE
-# ============================================================
+                                                              
+                
+                                                              
 
 def create_schedule(
     interviews,
@@ -217,9 +217,9 @@ def create_schedule(
         for company in companies
     }
 
-    # --------------------------------------------------------
-    # Group interviews by day
-    # --------------------------------------------------------
+                                                              
+                             
+                                                              
 
     interviews_by_day = defaultdict(list)
 
@@ -229,9 +229,9 @@ def create_schedule(
             interview["day"]
         ].append(interview)
 
-    # --------------------------------------------------------
-    # Variables
-    # --------------------------------------------------------
+                                                              
+               
+                                                              
 
     scheduled_vars = {}
 
@@ -245,9 +245,9 @@ def create_schedule(
 
     company_intervals = defaultdict(list)
 
-    # ========================================================
-    # CREATE INTERVALS
-    # ========================================================
+                                                              
+                      
+                                                              
 
     for interview in interviews:
 
@@ -271,9 +271,9 @@ def create_schedule(
             company_id
         ]
 
-        # ----------------------------------------------------
-        # Company availability
-        # ----------------------------------------------------
+                                                              
+                              
+                                                              
 
         company_start = max(
             time_to_minutes(
@@ -299,18 +299,18 @@ def create_schedule(
             - duration
         ) // SLOT_SIZE
 
-        # ----------------------------------------------------
-        # If interview cannot fit at all, don't create
-        # a solver variable.
-        # ----------------------------------------------------
+                                                              
+                                                      
+                            
+                                                              
 
         if latest_slot < earliest_slot:
 
             continue
 
-        # ----------------------------------------------------
-        # Optional scheduling decision
-        # ----------------------------------------------------
+                                                              
+                                      
+                                                              
 
         scheduled = model.NewBoolVar(
             f"scheduled_{interview_id}"
@@ -320,9 +320,9 @@ def create_schedule(
             interview_id
         ] = scheduled
 
-        # ----------------------------------------------------
-        # Start time is represented in 15-minute units.
-        # ----------------------------------------------------
+                                                              
+                                                       
+                                                              
 
         start_slot = model.NewIntVar(
             earliest_slot,
@@ -348,9 +348,9 @@ def create_schedule(
             interview_id
         ] = end_time
 
-        # ----------------------------------------------------
-        # STUDENT INTERVAL
-        # ----------------------------------------------------
+                                                              
+                          
+                                                              
 
         student_interval = (
             model.NewOptionalIntervalVar(
@@ -371,9 +371,9 @@ def create_schedule(
             student_interval
         )
 
-        # ----------------------------------------------------
-        # ROOM CAPACITY INTERVAL
-        # ----------------------------------------------------
+                                                              
+                                
+                                                              
 
         room_interval = (
             model.NewOptionalIntervalVar(
@@ -391,9 +391,9 @@ def create_schedule(
             room_interval
         )
 
-        # ----------------------------------------------------
-        # COMPANY PANEL INTERVAL
-        # ----------------------------------------------------
+                                                              
+                                
+                                                              
 
         company_interval = (
             model.NewOptionalIntervalVar(
@@ -414,9 +414,9 @@ def create_schedule(
             company_interval
         )
 
-    # ========================================================
-    # STUDENT CONSTRAINT
-    # ========================================================
+                                                              
+                        
+                                                              
 
     for intervals in student_intervals.values():
 
@@ -424,11 +424,11 @@ def create_schedule(
             intervals
         )
 
-    # ========================================================
-    # ROOM CAPACITY CONSTRAINT
-    #
-    # Maximum 20 simultaneous interviews.
-    # ========================================================
+                                                              
+                              
+     
+                                         
+                                                              
 
     for day, intervals in room_intervals.items():
 
@@ -438,12 +438,12 @@ def create_schedule(
             ROOM_CAPACITY
         )
 
-    # ========================================================
-    # PANEL CAPACITY CONSTRAINT
-    #
-    # Each company can run as many simultaneous interviews
-    # as it has panels.
-    # ========================================================
+                                                              
+                               
+     
+                                                          
+                       
+                                                              
 
     company_panel_count = defaultdict(int)
 
@@ -470,9 +470,9 @@ def create_schedule(
             capacity
         )
 
-    # ========================================================
-    # OBJECTIVE
-    # ========================================================
+                                                              
+               
+                                                              
 
     objective_terms = []
 
@@ -489,8 +489,8 @@ def create_schedule(
             interview
         )
 
-        # Scheduling a high-priority interview gives
-        # the objective more value.
+                                                    
+                                   
         objective_terms.append(
             weight
             * scheduled_vars[
@@ -502,9 +502,9 @@ def create_schedule(
         sum(objective_terms)
     )
 
-    # ========================================================
-    # SOLVE
-    # ========================================================
+                                                              
+           
+                                                              
 
     print()
     print(
@@ -535,9 +535,9 @@ def create_schedule(
 
         return [], interviews
 
-    # ========================================================
-    # EXTRACT TIMED INTERVIEWS
-    # ========================================================
+                                                              
+                              
+                                                              
 
     timed_schedule = []
 
@@ -607,22 +607,22 @@ def create_schedule(
             interview_id
         )
 
-    # ========================================================
-    # ROOM ASSIGNMENT
-    # ========================================================
+                                                              
+                     
+                                                              
 
     room_ids = [
         room["room_id"]
         for room in rooms
     ]
 
-    # Keep track of which intervals occupy each room.
+                                                     
     room_bookings = {
         room_id: defaultdict(list)
         for room_id in room_ids
     }
 
-    # Process longer interviews first.
+                                      
     timed_schedule.sort(
         key=lambda item: (
             item["day"],
@@ -667,8 +667,8 @@ def create_schedule(
                 assigned_room = room_id
                 break
 
-        # This should normally never happen because CP-SAT
-        # already enforced room capacity.
+                                                          
+                                         
         if assigned_room is None:
             continue
 
@@ -719,9 +719,9 @@ def create_schedule(
                 interview["priority"],
         })
 
-    # ========================================================
-    # PANEL ASSIGNMENT
-    # ========================================================
+                                                              
+                      
+                                                              
 
     panel_ids_by_company = defaultdict(list)
 
@@ -823,9 +823,9 @@ def create_schedule(
             interview
         )
 
-    # ========================================================
-    # UNSCHEDULED INTERVIEWS
-    # ========================================================
+                                                              
+                            
+                                                              
 
     scheduled_ids = {
         item["interview_id"]
@@ -866,9 +866,9 @@ def create_schedule(
     return cleaned_schedule, unscheduled
 
 
-# ============================================================
-# PRINT SUMMARY
-# ============================================================
+                                                              
+               
+                                                              
 
 def print_summary(
     schedule,
@@ -909,9 +909,9 @@ def print_summary(
 
     print("=" * 70)
 
-    # --------------------------------------------------------
-    # Day-wise summary
-    # --------------------------------------------------------
+                                                              
+                      
+                                                              
 
     counts = defaultdict(int)
 
@@ -937,9 +937,9 @@ def print_summary(
         )
 
 
-# ============================================================
-# MAIN
-# ============================================================
+                                                              
+      
+                                                              
 
 def main():
 
@@ -1004,9 +1004,9 @@ def main():
         )
     )
 
-    # --------------------------------------------------------
-    # Save results
-    # --------------------------------------------------------
+                                                              
+                  
+                                                              
 
     save_json(
         "schedule.json",
@@ -1041,9 +1041,9 @@ def main():
     print("=" * 70)
 
 
-# ============================================================
-# ENTRY POINT
-# ============================================================
+                                                              
+             
+                                                              
 
 if __name__ == "__main__":
     main()

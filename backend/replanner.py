@@ -26,9 +26,9 @@ from collections import defaultdict
 from ortools.sat.python import cp_model
 
 
-# ============================================================
-# PATHS
-# ============================================================
+                                                              
+       
+                                                              
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT_DIR / "data"
@@ -42,9 +42,9 @@ REPLANNED_FILE = DATA_DIR / "replanned_schedule.json"
 CHANGES_FILE = DATA_DIR / "changes.json"
 
 
-# ============================================================
-# DISRUPTION
-# ============================================================
+                                                              
+            
+                                                              
 
 DISRUPTED_COMPANY = "C04"
 DELAY_MINUTES = 120
@@ -57,9 +57,9 @@ DAY_END = 17 * 60
 SLOT_SIZE = 15
 
 
-# ============================================================
-# JSON HELPERS
-# ============================================================
+                                                              
+              
+                                                              
 
 def load_json(path):
 
@@ -87,9 +87,9 @@ def save_json(path, data):
         )
 
 
-# ============================================================
-# TIME HELPERS
-# ============================================================
+                                                              
+              
+                                                              
 
 def time_to_minutes(value):
 
@@ -109,9 +109,9 @@ def minutes_to_time(value):
     )
 
 
-# ============================================================
-# DISRUPTION
-# ============================================================
+                                                              
+            
+                                                              
 
 def update_company_arrival(companies):
 
@@ -153,9 +153,9 @@ def update_company_arrival(companies):
     )
 
 
-# ============================================================
-# FIND AFFECTED INTERVIEWS
-# ============================================================
+                                                              
+                          
+                                                              
 
 def find_affected_interviews(
     schedule,
@@ -188,9 +188,9 @@ def find_affected_interviews(
     return affected
 
 
-# ============================================================
-# CP-SAT REPLANNING
-# ============================================================
+                                                              
+                   
+                                                              
 
 def solve_replanning(
     schedule,
@@ -214,10 +214,10 @@ def solve_replanning(
             panel["company_id"]
         ] += 1
 
-    # --------------------------------------------------------
-    # All Day 1 interviews are candidates for optimization.
-    # Interviews on other days remain untouched.
-    # --------------------------------------------------------
+                                                              
+                                                           
+                                                
+                                                              
 
     day1 = [
         interview
@@ -233,9 +233,9 @@ def solve_replanning(
 
     objective_terms = []
 
-    # --------------------------------------------------------
-    # Create variables
-    # --------------------------------------------------------
+                                                              
+                      
+                                                              
 
     for interview in day1:
 
@@ -249,9 +249,9 @@ def solve_replanning(
             "duration_minutes"
         ]
 
-        # ----------------------------------------------------
-        # Company time window
-        # ----------------------------------------------------
+                                                              
+                             
+                                                              
 
         company_start = max(
             DAY_START,
@@ -320,30 +320,30 @@ def solve_replanning(
             )
         )
 
-        # ----------------------------------------------------
-        # Student constraint
-        # ----------------------------------------------------
+                                                              
+                            
+                                                              
 
         student_intervals[
             interview["student_id"]
         ].append(interval)
 
-        # ----------------------------------------------------
-        # Company panel capacity
-        # ----------------------------------------------------
+                                                              
+                                
+                                                              
 
         company_intervals[
             interview["company_id"]
         ].append(interval)
 
-        # ====================================================
-        # OBJECTIVE
-        # ====================================================
+                                                              
+                   
+                                                              
 
-        # ----------------------------------------------------
-        # Highest priority:
-        # schedule affected interviews.
-        # ----------------------------------------------------
+                                                              
+                           
+                                       
+                                                              
 
         if iid in affected_ids:
 
@@ -353,14 +353,14 @@ def solve_replanning(
 
         else:
 
-            # Still strongly prefer keeping other interviews.
+                                                             
             objective_terms.append(
                 1_000_000 * scheduled
             )
 
-        # ----------------------------------------------------
-        # Keep original time.
-        # ----------------------------------------------------
+                                                              
+                             
+                                                              
 
         original_start = time_to_minutes(
             interview["start_time"]
@@ -390,22 +390,22 @@ def solve_replanning(
             same_time <= scheduled
         )
 
-        # Keeping existing interviews unchanged is valuable.
+                                                            
         objective_terms.append(
             10_000 * same_time
         )
 
-        # Give additional preference to preserving
-        # unaffected interviews.
+                                                  
+                                
         if iid not in affected_ids:
 
             objective_terms.append(
                 50_000 * same_time
             )
 
-    # ========================================================
-    # STUDENT NO-OVERLAP
-    # ========================================================
+                                                              
+                        
+                                                              
 
     for intervals in student_intervals.values():
 
@@ -413,12 +413,12 @@ def solve_replanning(
             intervals
         )
 
-    # ========================================================
-    # ROOM CAPACITY
-    #
-    # All rooms have equal scheduling capacity, so a
-    # cumulative capacity constraint is sufficient here.
-    # ========================================================
+                                                              
+                   
+     
+                                                    
+                                                        
+                                                              
 
     all_intervals = []
 
@@ -432,9 +432,9 @@ def solve_replanning(
         20
     )
 
-    # ========================================================
-    # PANEL CAPACITY
-    # ========================================================
+                                                              
+                    
+                                                              
 
     for company_id, intervals in (
         company_intervals.items()
@@ -450,9 +450,9 @@ def solve_replanning(
             capacity
         )
 
-    # ========================================================
-    # SOLVE
-    # ========================================================
+                                                              
+           
+                                                              
 
     model.Maximize(
         sum(objective_terms)
@@ -485,9 +485,9 @@ def solve_replanning(
 
         return None
 
-    # ========================================================
-    # EXTRACT DAY 1
-    # ========================================================
+                                                              
+                   
+                                                              
 
     result = []
 
@@ -533,9 +533,9 @@ def solve_replanning(
 
         result.append(item)
 
-    # --------------------------------------------------------
-    # Keep non-Day-1 interviews unchanged.
-    # --------------------------------------------------------
+                                                              
+                                          
+                                                              
 
     for interview in schedule:
 
@@ -548,9 +548,9 @@ def solve_replanning(
     return result
 
 
-# ============================================================
-# RESOURCE ASSIGNMENT
-# ============================================================
+                                                              
+                     
+                                                              
 
 def assign_resources(
     schedule,
@@ -577,9 +577,9 @@ def assign_resources(
 
     panel_bookings = defaultdict(list)
 
-    # --------------------------------------------------------
-    # Schedule earliest interviews first.
-    # --------------------------------------------------------
+                                                              
+                                         
+                                                              
 
     schedule.sort(
         key=lambda item: (
@@ -591,9 +591,9 @@ def assign_resources(
         )
     )
 
-    # ========================================================
-    # ROOM ASSIGNMENT
-    # ========================================================
+                                                              
+                     
+                                                              
 
     for interview in schedule:
 
@@ -664,9 +664,9 @@ def assign_resources(
 
         })
 
-    # ========================================================
-    # PANEL ASSIGNMENT
-    # ========================================================
+                                                              
+                      
+                                                              
 
     for interview in schedule:
 
@@ -748,9 +748,9 @@ def assign_resources(
     return schedule
 
 
-# ============================================================
-# CHANGE REPORT
-# ============================================================
+                                                              
+               
+                                                              
 
 def build_change_report(
     original,
@@ -873,9 +873,9 @@ def build_change_report(
     return changes
 
 
-# ============================================================
-# MAIN
-# ============================================================
+                                                              
+      
+                                                              
 
 def main():
 
@@ -883,9 +883,9 @@ def main():
     print("MIRAI LABS - MINIMAL CHANGE REPLANNER")
     print("=" * 70)
 
-    # --------------------------------------------------------
-    # Load
-    # --------------------------------------------------------
+                                                              
+          
+                                                              
 
     schedule = load_json(
         SCHEDULE_FILE
@@ -909,9 +909,9 @@ def main():
         len(schedule)
     )
 
-    # --------------------------------------------------------
-    # Apply disruption
-    # --------------------------------------------------------
+                                                              
+                      
+                                                              
 
     (
         updated_companies,
@@ -940,9 +940,9 @@ def main():
         f"{minutes_to_time(new_arrival)}"
     )
 
-    # --------------------------------------------------------
-    # Find affected interviews
-    # --------------------------------------------------------
+                                                              
+                              
+                                                              
 
     affected = find_affected_interviews(
         schedule,
@@ -960,9 +960,9 @@ def main():
         len(affected)
     )
 
-    # --------------------------------------------------------
-    # Optimize
-    # --------------------------------------------------------
+                                                              
+              
+                                                              
 
     replanned = solve_replanning(
         schedule,
@@ -980,9 +980,9 @@ def main():
 
         return
 
-    # --------------------------------------------------------
-    # Assign rooms and panels.
-    # --------------------------------------------------------
+                                                              
+                              
+                                                              
 
     replanned = assign_resources(
         replanned,
@@ -999,9 +999,9 @@ def main():
 
         return
 
-    # --------------------------------------------------------
-    # Change report
-    # --------------------------------------------------------
+                                                              
+                   
+                                                              
 
     changes = build_change_report(
         schedule,
@@ -1009,9 +1009,9 @@ def main():
         affected_ids
     )
 
-    # --------------------------------------------------------
-    # Statistics
-    # --------------------------------------------------------
+                                                              
+                
+                                                              
 
     original_ids = {
         item["interview_id"]
@@ -1050,9 +1050,9 @@ def main():
         ]
     ]
 
-    # --------------------------------------------------------
-    # Save
-    # --------------------------------------------------------
+                                                              
+          
+                                                              
 
     save_json(
         REPLANNED_FILE,
@@ -1064,9 +1064,9 @@ def main():
         changes
     )
 
-    # --------------------------------------------------------
-    # Final report
-    # --------------------------------------------------------
+                                                              
+                  
+                                                              
 
     print()
     print("=" * 70)

@@ -18,18 +18,18 @@ from pathlib import Path
 from collections import Counter, defaultdict
 
 
-# ============================================================
-# PATHS
-# ============================================================
+                                                              
+       
+                                                              
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
 
 DATA_DIR = ROOT_DIR / "data"
 
 
-# ============================================================
-# LOAD JSON
-# ============================================================
+                                                              
+           
+                                                              
 
 def load_json(filename):
 
@@ -42,9 +42,9 @@ def load_json(filename):
         return json.load(file)
 
 
-# ============================================================
-# TIME HELPER
-# ============================================================
+                                                              
+             
+                                                              
 
 def time_to_minutes(value):
 
@@ -56,9 +56,9 @@ def time_to_minutes(value):
     return hours * 60 + minutes
 
 
-# ============================================================
-# MAIN REPORT
-# ============================================================
+                                                              
+             
+                                                              
 
 def generate_report():
 
@@ -86,18 +86,18 @@ def generate_report():
         "unscheduled.json"
     )
 
-    # --------------------------------------------------------
-    # Lookups
-    # --------------------------------------------------------
+                                                              
+             
+                                                              
 
     company_lookup = {
         company["company_id"]: company
         for company in companies
     }
 
-    # ========================================================
-    # OVERALL
-    # ========================================================
+                                                              
+             
+                                                              
 
     total_interviews = (
         len(schedule)
@@ -159,9 +159,9 @@ def generate_report():
         f"Schedule rate:        {percentage:.2f}%"
     )
 
-    # ========================================================
-    # DAY-WISE
-    # ========================================================
+                                                              
+              
+                                                              
 
     print()
     print("DAY-WISE PERFORMANCE")
@@ -211,9 +211,9 @@ def generate_report():
             f" Rate: {rate:.2f}%"
         )
 
-    # ========================================================
-    # COMPANY-WISE
-    # ========================================================
+                                                              
+                  
+                                                              
 
     print()
     print("COMPANY-WISE PERFORMANCE")
@@ -285,9 +285,9 @@ def generate_report():
             f"{rate:.2f}%"
         )
 
-    # ========================================================
-    # TIER-WISE
-    # ========================================================
+                                                              
+               
+                                                              
 
     print()
     print("TIER-WISE PERFORMANCE")
@@ -348,9 +348,9 @@ def generate_report():
             f" Rate: {rate:.2f}%"
         )
 
-    # ========================================================
-    # ROOM UTILIZATION
-    # ========================================================
+                                                              
+                      
+                                                              
 
     print()
     print("ROOM UTILIZATION")
@@ -400,9 +400,9 @@ def generate_report():
             f" Utilization: {utilization:.2f}%"
         )
 
-    # ========================================================
-    # PANEL UTILIZATION
-    # ========================================================
+                                                              
+                       
+                                                              
 
     print()
     print("PANEL UTILIZATION")
@@ -470,9 +470,9 @@ def generate_report():
         f"{average_panel_utilization:.2f}%"
     )
 
-    # ========================================================
-    # UNSCHEDULED SUMMARY
-    # ========================================================
+                                                              
+                         
+                                                              
 
     print()
     print("UNSCHEDULED INTERVIEW SUMMARY")
@@ -496,9 +496,9 @@ def generate_report():
             f" unscheduled"
         )
 
-    # ========================================================
-    # COMPLETE
-    # ========================================================
+                                                              
+              
+                                                              
 
     print()
     print("=" * 70)
@@ -506,9 +506,9 @@ def generate_report():
     print("=" * 70)
 
 
-# ============================================================
-# ENTRY POINT
-# ============================================================
+                                                              
+             
+                                                              
 
 if __name__ == "__main__":
 

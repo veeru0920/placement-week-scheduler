@@ -27,9 +27,9 @@ from pathlib import Path
 from faker import Faker
 
 
-# ============================================================
-# 1. CONFIGURATION
-# ============================================================
+                                                              
+                  
+                                                              
 
 SEED = 42
 
@@ -44,9 +44,9 @@ DAY_END = "17:00"
 OUTPUT_DIR = Path(__file__).resolve().parent.parent / "data"
 
 
-# ============================================================
-# 2. RANDOM DATA SETUP
-# ============================================================
+                                                              
+                      
+                                                              
 
 random.seed(SEED)
 
@@ -54,9 +54,9 @@ fake = Faker("en_IN")
 fake.seed_instance(SEED)
 
 
-# ============================================================
-# 3. CONSTANTS
-# ============================================================
+                                                              
+              
+                                                              
 
 BRANCHES = [
     "CSE",
@@ -77,9 +77,9 @@ PLACEMENT_DAYS = [
 ]
 
 
-# ============================================================
-# 4. COMPANY PROFILE
-# ============================================================
+                                                              
+                    
+                                                              
 
 def get_company_profile(company_number):
     """
@@ -164,9 +164,9 @@ def get_company_profile(company_number):
     }
 
 
-# ============================================================
-# 5. GENERATE STUDENTS
-# ============================================================
+                                                              
+                      
+                                                              
 
 def generate_students():
     """
@@ -182,7 +182,7 @@ def generate_students():
 
     for i in range(1, NUM_STUDENTS + 1):
 
-        # Weighted CGPA generation.
+                                   
         cgpa = random.triangular(
             6.0,
             10.0,
@@ -202,9 +202,9 @@ def generate_students():
     return students
 
 
-# ============================================================
-# 6. GENERATE COMPANIES
-# ============================================================
+                                                              
+                       
+                                                              
 
 def generate_companies():
     """
@@ -222,9 +222,9 @@ def generate_companies():
 
         profile = get_company_profile(i)
 
-        # Placement day distribution.
+                                     
         if i <= 5:
-            # Tier 1 / mass recruiters
+                                      
             day = "Day 1"
 
         elif i <= 10:
@@ -239,7 +239,7 @@ def generate_companies():
         else:
             day = "Day 4"
 
-        # Companies don't all start at exactly the same time.
+                                                             
         possible_start_times = [
             "09:00",
             "09:30",
@@ -250,11 +250,11 @@ def generate_companies():
             possible_start_times
         )
 
-        # Simulate realistic arrival times.
-        #
-        # Most companies arrive on time.
-        # Some companies arrive later, which will later
-        # allow us to test the disruption/replanning system.
+                                           
+         
+                                        
+                                                       
+                                                            
 
         arrival_options = [
             "09:00",
@@ -269,10 +269,10 @@ def generate_companies():
             arrival_options
         )
 
-        # Select branches this company accepts.
-        #
-        # Some companies accept all branches.
-        # Others are more selective.
+                                               
+         
+                                             
+                                    
 
         if profile["priority_tier"] == "Tier 1":
 
@@ -316,9 +316,9 @@ def generate_companies():
     return companies
 
 
-# ============================================================
-# 7. GENERATE ROOMS
-# ============================================================
+                                                              
+                   
+                                                              
 
 def generate_rooms():
 
@@ -337,9 +337,9 @@ def generate_rooms():
     return rooms
 
 
-# ============================================================
-# 8. GENERATE PANELS
-# ============================================================
+                                                              
+                    
+                                                              
 
 def generate_panels(companies):
 
@@ -365,13 +365,13 @@ def generate_panels(companies):
     return panels
 
 
-# ============================================================
-# 9. GENERATE REALISTIC SHORTLISTS
-# ============================================================
+                                                              
+                                  
+                                                              
 
-# ============================================================
-# 9. GENERATE REALISTIC SHORTLISTS
-# ============================================================
+                                                              
+                                  
+                                                              
 
 def generate_shortlists(
     students,
@@ -403,34 +403,34 @@ def generate_shortlists(
     making them more likely to appear on multiple lists.
     """
 
-    # --------------------------------------------------------
-    # Create a lookup so we can easily access students.
-    # --------------------------------------------------------
+                                                              
+                                                       
+                                                              
 
     student_lookup = {
         student["student_id"]: student
         for student in students
     }
 
-    # --------------------------------------------------------
-    # Start with empty shortlists.
-    # --------------------------------------------------------
+                                                              
+                                  
+                                                              
 
     for student in students:
         student["shortlisted_companies"] = []
 
-    # --------------------------------------------------------
-    # Process each company independently.
-    # --------------------------------------------------------
+                                                              
+                                         
+                                                              
 
     for company in companies:
 
         company_id = company["company_id"]
         tier = company["priority_tier"]
 
-        # ----------------------------------------------------
-        # Decide how many students this company wants.
-        # ----------------------------------------------------
+                                                              
+                                                      
+                                                              
 
         if tier == "Tier 1":
 
@@ -453,9 +453,9 @@ def generate_shortlists(
                 25
             )
 
-        # ----------------------------------------------------
-        # Find students who are actually eligible.
-        # ----------------------------------------------------
+                                                              
+                                                  
+                                                              
 
         eligible_students = []
 
@@ -474,10 +474,10 @@ def generate_shortlists(
             if cgpa_ok and branch_ok:
                 eligible_students.append(student)
 
-        # ----------------------------------------------------
-        # If there are fewer eligible students than the
-        # target, use all eligible students.
-        # ----------------------------------------------------
+                                                              
+                                                       
+                                            
+                                                              
 
         target_count = min(
             target_count,
@@ -487,12 +487,12 @@ def generate_shortlists(
         if target_count == 0:
             continue
 
-        # ----------------------------------------------------
-        # Create weighted selection.
-        #
-        # Higher-CGPA students have a higher probability
-        # of being selected.
-        # ----------------------------------------------------
+                                                              
+                                    
+         
+                                                        
+                            
+                                                              
 
         weighted_students = []
 
@@ -522,12 +522,12 @@ def generate_shortlists(
                 )
             )
 
-        # ----------------------------------------------------
-        # Weighted sampling without replacement.
-        #
-        # We repeatedly select one student based on weight,
-        # then remove that student from the pool.
-        # ----------------------------------------------------
+                                                              
+                                                
+         
+                                                           
+                                                 
+                                                              
 
         selected_students = []
 
@@ -579,9 +579,9 @@ def generate_shortlists(
                 selected_student
             )
 
-        # ----------------------------------------------------
-        # Add company to each selected student's shortlist.
-        # ----------------------------------------------------
+                                                              
+                                                           
+                                                              
 
         for student in selected_students:
 
@@ -590,9 +590,9 @@ def generate_shortlists(
             ].append(company_id)
 
 
-# ============================================================
-# 10. SAVE JSON
-# ============================================================
+                                                              
+               
+                                                              
 
 def save_json(
     filename,
@@ -624,9 +624,9 @@ def save_json(
     )
 
 
-# ============================================================
-# 11. PRINT COMPANY STATISTICS
-# ============================================================
+                                                              
+                              
+                                                              
 
 def print_company_statistics(
     students,
@@ -658,9 +658,9 @@ def print_company_statistics(
         )
 
 
-# ============================================================
-# 12. MAIN
-# ============================================================
+                                                              
+          
+                                                              
 
 def main():
 
@@ -694,7 +694,7 @@ def main():
         companies
     )
 
-    # Save all datasets.
+                        
 
     save_json(
         "students.json",
@@ -716,7 +716,7 @@ def main():
         panels
     )
 
-    # Calculate statistics.
+                           
 
     total_shortlists = sum(
         len(student["shortlisted_companies"])
@@ -811,9 +811,9 @@ def main():
     print("=" * 70)
 
 
-# ============================================================
-# PROGRAM ENTRY POINT
-# ============================================================
+                                                              
+                     
+                                                              
 
 if __name__ == "__main__":
     main()

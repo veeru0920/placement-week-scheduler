@@ -20,9 +20,9 @@ from pathlib import Path
 from collections import defaultdict
 
 
-# ============================================================
-# PATHS
-# ============================================================
+                                                              
+       
+                                                              
 
 ROOT_DIR = (
     Path(__file__).resolve().parent.parent
@@ -47,9 +47,9 @@ PANELS_FILE = (
 )
 
 
-# ============================================================
-# LOAD JSON
-# ============================================================
+                                                              
+           
+                                                              
 
 def load_json(path):
 
@@ -62,9 +62,9 @@ def load_json(path):
         return json.load(file)
 
 
-# ============================================================
-# TIME CONVERSION
-# ============================================================
+                                                              
+                 
+                                                              
 
 def time_to_minutes(time_string):
 
@@ -76,9 +76,9 @@ def time_to_minutes(time_string):
     return hours * 60 + minutes
 
 
-# ============================================================
-# OVERLAP CHECK
-# ============================================================
+                                                              
+               
+                                                              
 
 def overlaps(
     start_a,
@@ -94,9 +94,9 @@ def overlaps(
     )
 
 
-# ============================================================
-# MAIN VALIDATION
-# ============================================================
+                                                              
+                 
+                                                              
 
 def validate_schedule():
 
@@ -104,9 +104,9 @@ def validate_schedule():
     print("PLACEMENT SCHEDULE VALIDATION")
     print("=" * 70)
 
-    # --------------------------------------------------------
-    # Load files
-    # --------------------------------------------------------
+                                                              
+                
+                                                              
 
     schedule = load_json(
         SCHEDULE_FILE
@@ -129,9 +129,9 @@ def validate_schedule():
         f"Schedule entries: {len(schedule)}"
     )
 
-    # --------------------------------------------------------
-    # Lookup tables
-    # --------------------------------------------------------
+                                                              
+                   
+                                                              
 
     company_lookup = {
         company["company_id"]: company
@@ -148,9 +148,9 @@ def validate_schedule():
         for panel in panels
     }
 
-    # --------------------------------------------------------
-    # Error collections
-    # --------------------------------------------------------
+                                                              
+                       
+                                                              
 
     errors = []
 
@@ -160,9 +160,9 @@ def validate_schedule():
 
     panel_bookings = defaultdict(list)
 
-    # ========================================================
-    # BASIC VALIDATION
-    # ========================================================
+                                                              
+                      
+                                                              
 
     for interview in schedule:
 
@@ -198,9 +198,9 @@ def validate_schedule():
             interview["end_time"]
         )
 
-        # ----------------------------------------------------
-        # Check company exists
-        # ----------------------------------------------------
+                                                              
+                              
+                                                              
 
         if company_id not in company_lookup:
 
@@ -215,9 +215,9 @@ def validate_schedule():
             company_id
         ]
 
-        # ----------------------------------------------------
-        # Check room
-        # ----------------------------------------------------
+                                                              
+                    
+                                                              
 
         if room_id not in valid_room_ids:
 
@@ -226,9 +226,9 @@ def validate_schedule():
                 f"Invalid room {room_id}"
             )
 
-        # ----------------------------------------------------
-        # Check panel
-        # ----------------------------------------------------
+                                                              
+                     
+                                                              
 
         if panel_id not in valid_panel_ids:
 
@@ -237,9 +237,9 @@ def validate_schedule():
                 f"Invalid panel {panel_id}"
             )
 
-        # ----------------------------------------------------
-        # Check time
-        # ----------------------------------------------------
+                                                              
+                    
+                                                              
 
         if end <= start:
 
@@ -250,9 +250,9 @@ def validate_schedule():
                 f"{interview['end_time']}"
             )
 
-        # ----------------------------------------------------
-        # Check company day
-        # ----------------------------------------------------
+                                                              
+                           
+                                                              
 
         if day != company[
             "placement_day"
@@ -265,9 +265,9 @@ def validate_schedule():
                 f"{company['placement_day']}"
             )
 
-        # ----------------------------------------------------
-        # Company operating slot
-        # ----------------------------------------------------
+                                                              
+                                
+                                                              
 
         slot_start = time_to_minutes(
             company["slot"]["start_time"]
@@ -291,9 +291,9 @@ def validate_schedule():
                 f"Ends after company slot"
             )
 
-        # ----------------------------------------------------
-        # Company arrival
-        # ----------------------------------------------------
+                                                              
+                         
+                                                              
 
         arrival = time_to_minutes(
             company["arrival_time"]
@@ -307,9 +307,9 @@ def validate_schedule():
                 f"({company['arrival_time']})"
             )
 
-        # ----------------------------------------------------
-        # Store booking for overlap checks
-        # ----------------------------------------------------
+                                                              
+                                          
+                                                              
 
         student_bookings[
             (
@@ -356,9 +356,9 @@ def validate_schedule():
 
         })
 
-    # ========================================================
-    # CHECK STUDENT CONFLICTS
-    # ========================================================
+                                                              
+                             
+                                                              
 
     student_conflicts = 0
 
@@ -394,9 +394,9 @@ def validate_schedule():
                         f"{second['id']}"
                     )
 
-    # ========================================================
-    # CHECK ROOM CONFLICTS
-    # ========================================================
+                                                              
+                          
+                                                              
 
     room_conflicts = 0
 
@@ -432,9 +432,9 @@ def validate_schedule():
                         f"{second['id']}"
                     )
 
-    # ========================================================
-    # CHECK PANEL CONFLICTS
-    # ========================================================
+                                                              
+                           
+                                                              
 
     panel_conflicts = 0
 
@@ -470,9 +470,9 @@ def validate_schedule():
                         f"{second['id']}"
                     )
 
-    # ========================================================
-    # RESULTS
-    # ========================================================
+                                                              
+             
+                                                              
 
     print()
     print("=" * 70)
@@ -509,7 +509,7 @@ def validate_schedule():
 
         print()
 
-        # Show first 20 errors.
+                               
         for error in errors[:20]:
 
             print(
@@ -574,9 +574,9 @@ def validate_schedule():
         return True
 
 
-# ============================================================
-# ENTRY POINT
-# ============================================================
+                                                              
+             
+                                                              
 
 if __name__ == "__main__":
 

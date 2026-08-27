@@ -1,21 +1,21 @@
-// ============================================================
-// API CONFIGURATION
-// ============================================================
+ 
+ 
+ 
 
 const API_BASE = "http://127.0.0.1:8000";
 
 
-// ============================================================
-// GLOBAL DATA
-// ============================================================
+ 
+ 
+ 
 
 let scheduleData = [];
 let changesData = [];
 
 
-// ============================================================
-// API HELPER
-// ============================================================
+ 
+ 
+ 
 
 async function fetchAPI(endpoint) {
 
@@ -35,15 +35,15 @@ async function fetchAPI(endpoint) {
 }
 
 
-// ============================================================
-// LOAD DASHBOARD
-// ============================================================
+ 
+ 
+ 
 
 async function loadDashboard() {
 
     try {
 
-        // Load all required data
+         
         const [
             students,
             companies,
@@ -65,12 +65,12 @@ async function loadDashboard() {
         ]);
 
 
-        // Store globally
+         
         scheduleData = schedule;
         changesData = changes;
 
 
-        // Update KPI cards
+         
         updateKPIs(
             students,
             companies,
@@ -78,13 +78,13 @@ async function loadDashboard() {
         );
 
 
-        // Display schedule
+         
         renderSchedule(
             scheduleData
         );
 
 
-        // Display changes
+         
         renderChanges(
             changesData
         );
@@ -104,9 +104,9 @@ async function loadDashboard() {
 }
 
 
-// ============================================================
-// UPDATE KPI CARDS
-// ============================================================
+ 
+ 
+ 
 
 function updateKPIs(
     students,
@@ -162,9 +162,9 @@ function updateKPIs(
 }
 
 
-// ============================================================
-// RENDER SCHEDULE
-// ============================================================
+ 
+ 
+ 
 
 function renderSchedule(
     data
@@ -212,8 +212,8 @@ function renderSchedule(
     }
 
 
-    // Display first 100 records
-    // to keep the dashboard fast.
+     
+     
     const displayData =
         filteredData.slice(0, 100);
 
@@ -297,9 +297,9 @@ function renderSchedule(
 }
 
 
-// ============================================================
-// RENDER CHANGES
-// ============================================================
+ 
+ 
+ 
 
 function renderChanges(
     data
@@ -327,7 +327,7 @@ function renderChanges(
     }
 
 
-    // Show first 100 changes
+     
     const displayData =
         data.slice(0, 100);
 
@@ -422,9 +422,9 @@ function renderChanges(
 }
 
 
-// ============================================================
-// HTML SAFETY
-// ============================================================
+ 
+ 
+ 
 
 function escapeHTML(
     value
